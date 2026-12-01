@@ -1,31 +1,31 @@
 {
   "fundCd": "K55101DZ9039",
   "fundNm": "ACE 미국30년국채선물레버리지(합성 H)",
-  "stdDt": "2026-11-30",
+  "stdDt": "2026-12-01",
   "holdings": [
     {
       "rank": 1,
       "name": "스왑(미래에셋증권)",
       "ticker": "SWAP00000005",
-      "weight": 78.91,
-      "value": 2413737,
-      "qty": 2413737
+      "weight": 83.33,
+      "value": -128777,
+      "qty": -128777
     },
     {
       "rank": 2,
       "name": "스왑(키움증권)",
       "ticker": "SWAP00000011",
-      "weight": 67.19,
-      "value": 2047336,
-      "qty": 2047336
+      "weight": 66.67,
+      "value": -108697,
+      "qty": -108697
     },
     {
       "rank": 3,
       "name": "스왑(KB증권)",
       "ticker": "SWAP00000002",
-      "weight": 53.91,
-      "value": 1656977,
-      "qty": 1656977
+      "weight": 50,
+      "value": -88403,
+      "qty": -88403
     }
   ],
   "sectors": []
