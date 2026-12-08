@@ -1,610 +1,650 @@
 {
   "fundCd": "KR5101A62068",
   "fundNm": "ACE 레버리지",
-  "stdDt": "2026-12-07",
+  "stdDt": "2026-12-08",
   "holdings": [
     {
       "rank": 1,
       "name": "2026-12 코스피200지수선물",
       "ticker": "A016C0",
-      "weight": 107.07,
-      "value": 2265040500,
-      "qty": 11.14
+      "weight": 81.76,
+      "value": 1700331000,
+      "qty": 8.43
     },
     {
       "rank": 2,
-      "name": "삼성전자",
-      "ticker": "005930",
-      "weight": 22.01,
-      "value": 465580800,
-      "qty": 2466
+      "name": "2027-03 코스피200지수선물",
+      "ticker": "A01730",
+      "weight": 26.05,
+      "value": 542000000,
+      "qty": 2.71
     },
     {
       "rank": 3,
-      "name": "KODEX 레버리지",
-      "ticker": "122630",
-      "weight": 20.74,
-      "value": 438849460,
-      "qty": 7714
+      "name": "삼성전자",
+      "ticker": "005930",
+      "weight": 22,
+      "value": 457443000,
+      "qty": 2466
     },
     {
       "rank": 4,
-      "name": "SK하이닉스",
-      "ticker": "000660",
-      "weight": 16.41,
-      "value": 347081000,
-      "qty": 277
+      "name": "KODEX 레버리지",
+      "ticker": "122630",
+      "weight": 20.8,
+      "value": 432485410,
+      "qty": 7714
     },
     {
       "rank": 5,
-      "name": "ACE 200",
-      "ticker": "105190",
-      "weight": 6.87,
-      "value": 145356190,
-      "qty": 1762
+      "name": "SK하이닉스",
+      "ticker": "000660",
+      "weight": 16.43,
+      "value": 341818000,
+      "qty": 277
     },
     {
       "rank": 6,
-      "name": "SK스퀘어",
-      "ticker": "402340",
-      "weight": 1.72,
-      "value": 36478000,
-      "qty": 46
+      "name": "ACE 200",
+      "ticker": "105190",
+      "weight": 5.36,
+      "value": 111540990,
+      "qty": 1362
     },
     {
       "rank": 7,
+      "name": "SK스퀘어",
+      "ticker": "402340",
+      "weight": 1.69,
+      "value": 35282000,
+      "qty": 46
+    },
+    {
+      "rank": 8,
       "name": "삼성전기",
       "ticker": "009150",
-      "weight": 1.28,
-      "value": 27020000,
+      "weight": 1.29,
+      "value": 26852000,
       "qty": 28
     },
     {
       "rank": 8,
       "name": "KB금융",
       "ticker": "105560",
-      "weight": 1.26,
+      "weight": 1.29,
       "value": 26874000,
       "qty": 180
     },
     {
-      "rank": 9,
-      "name": "현대차",
-      "ticker": "005380",
-      "weight": 0.88,
-      "value": 18595500,
-      "qty": 69
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "name": "신한지주",
       "ticker": "055550",
-      "weight": 0.88,
-      "value": 18748000,
+      "weight": 0.91,
+      "value": 19092000,
       "qty": 215
     },
     {
       "rank": 11,
-      "name": "셀트리온",
-      "ticker": "068270",
-      "weight": 0.83,
-      "value": 17658000,
-      "qty": 81
+      "name": "현대차",
+      "ticker": "005380",
+      "weight": 0.89,
+      "value": 18492000,
+      "qty": 69
     },
     {
       "rank": 12,
-      "name": "하나금융지주",
-      "ticker": "086790",
-      "weight": 0.78,
-      "value": 16492000,
-      "qty": 133
+      "name": "셀트리온",
+      "ticker": "068270",
+      "weight": 0.84,
+      "value": 17617500,
+      "qty": 81
     },
     {
       "rank": 13,
-      "name": "NAVER",
-      "ticker": "035420",
-      "weight": 0.71,
-      "value": 15084600,
-      "qty": 93
+      "name": "하나금융지주",
+      "ticker": "086790",
+      "weight": 0.79,
+      "value": 16438800,
+      "qty": 133
     },
     {
       "rank": 14,
-      "name": "삼성물산",
-      "ticker": "028260",
-      "weight": 0.65,
-      "value": 13848000,
-      "qty": 48
+      "name": "NAVER",
+      "ticker": "035420",
+      "weight": 0.71,
+      "value": 15000900,
+      "qty": 93
     },
     {
       "rank": 15,
-      "name": "삼성SDI",
-      "ticker": "006400",
-      "weight": 0.63,
-      "value": 13530000,
-      "qty": 30
+      "name": "삼성물산",
+      "ticker": "028260",
+      "weight": 0.68,
+      "value": 14208000,
+      "qty": 48
     },
     {
       "rank": 16,
-      "name": "기아",
-      "ticker": "000270",
-      "weight": 0.57,
-      "value": 12139600,
-      "qty": 124
+      "name": "삼성SDI",
+      "ticker": "006400",
+      "weight": 0.63,
+      "value": 13245000,
+      "qty": 30
     },
     {
       "rank": 17,
+      "name": "기아",
+      "ticker": "000270",
+      "weight": 0.59,
+      "value": 12400000,
+      "qty": 124
+    },
+    {
+      "rank": 18,
       "name": "삼성생명",
       "ticker": "032830",
-      "weight": 0.54,
-      "value": 11653000,
+      "weight": 0.56,
+      "value": 11631500,
       "qty": 43
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "현대모비스",
       "ticker": "012330",
-      "weight": 0.51,
-      "value": 10992000,
+      "weight": 0.52,
+      "value": 10976000,
       "qty": 32
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "우리금융지주",
       "ticker": "316140",
-      "weight": 0.51,
-      "value": 10804500,
+      "weight": 0.52,
+      "value": 10941700,
       "qty": 343
     },
     {
-      "rank": 18,
-      "name": "두산에너빌리티",
-      "ticker": "034020",
-      "weight": 0.51,
-      "value": 10840500,
-      "qty": 219
-    },
-    {
-      "rank": 18,
+      "rank": 21,
       "name": "한화에어로스페이스",
       "ticker": "012450",
       "weight": 0.51,
-      "value": 10815000,
+      "value": 10635000,
       "qty": 15
     },
     {
-      "rank": 22,
-      "name": "KT&G",
-      "ticker": "033780",
-      "weight": 0.48,
-      "value": 10230000,
-      "qty": 60
+      "rank": 21,
+      "name": "두산에너빌리티",
+      "ticker": "034020",
+      "weight": 0.51,
+      "value": 10851450,
+      "qty": 219
     },
     {
       "rank": 23,
       "name": "SK",
       "ticker": "034730",
-      "weight": 0.47,
-      "value": 9972000,
+      "weight": 0.5,
+      "value": 10476000,
       "qty": 18
     },
     {
       "rank": 24,
-      "name": "삼성화재",
-      "ticker": "000810",
-      "weight": 0.42,
-      "value": 8960000,
-      "qty": 16
+      "name": "KT&G",
+      "ticker": "033780",
+      "weight": 0.49,
+      "value": 10200000,
+      "qty": 60
     },
     {
       "rank": 25,
-      "name": "POSCO홀딩스",
-      "ticker": "005490",
-      "weight": 0.4,
-      "value": 8596500,
-      "qty": 33
+      "name": "삼성화재",
+      "ticker": "000810",
+      "weight": 0.43,
+      "value": 9040000,
+      "qty": 16
     },
     {
       "rank": 26,
-      "name": "LG전자",
-      "ticker": "066570",
-      "weight": 0.39,
-      "value": 8387500,
-      "qty": 55
+      "name": "POSCO홀딩스",
+      "ticker": "005490",
+      "weight": 0.42,
+      "value": 8811000,
+      "qty": 33
     },
     {
       "rank": 27,
-      "name": "LG에너지솔루션",
-      "ticker": "373220",
-      "weight": 0.37,
-      "value": 7762500,
-      "qty": 25
+      "name": "LG전자",
+      "ticker": "066570",
+      "weight": 0.39,
+      "value": 8255500,
+      "qty": 55
     },
     {
       "rank": 28,
-      "name": "LS ELECTRIC",
-      "ticker": "010120",
-      "weight": 0.32,
-      "value": 6850800,
-      "qty": 44
+      "name": "LG에너지솔루션",
+      "ticker": "373220",
+      "weight": 0.36,
+      "value": 7550000,
+      "qty": 25
     },
     {
       "rank": 29,
+      "name": "LS ELECTRIC",
+      "ticker": "010120",
+      "weight": 0.32,
+      "value": 6732000,
+      "qty": 44
+    },
+    {
+      "rank": 30,
       "name": "삼성바이오로직스",
       "ticker": "207940",
-      "weight": 0.3,
-      "value": 6570000,
+      "weight": 0.31,
+      "value": 6690000,
       "qty": 5
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "HD한국조선해양",
       "ticker": "009540",
-      "weight": 0.27,
-      "value": 5820000,
+      "weight": 0.29,
+      "value": 6048000,
       "qty": 24
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "HD현대일렉트릭",
       "ticker": "267260",
-      "weight": 0.27,
-      "value": 5808000,
+      "weight": 0.29,
+      "value": 6116000,
       "qty": 11
     },
     {
-      "rank": 32,
-      "name": "삼성중공업",
-      "ticker": "010140",
-      "weight": 0.24,
-      "value": 5213820,
-      "qty": 339
-    },
-    {
-      "rank": 32,
-      "name": "한진칼",
-      "ticker": "180640",
-      "weight": 0.24,
-      "value": 5364000,
-      "qty": 24
-    },
-    {
-      "rank": 32,
-      "name": "카카오",
-      "ticker": "035720",
-      "weight": 0.24,
-      "value": 5267850,
-      "qty": 173
-    },
-    {
-      "rank": 32,
-      "name": "삼성E&A",
-      "ticker": "028050",
-      "weight": 0.24,
-      "value": 5296000,
-      "qty": 80
-    },
-    {
-      "rank": 32,
+      "rank": 33,
       "name": "SK텔레콤",
       "ticker": "017670",
-      "weight": 0.24,
-      "value": 5265000,
+      "weight": 0.26,
+      "value": 5407500,
       "qty": 75
     },
     {
-      "rank": 37,
-      "name": "KT",
-      "ticker": "030200",
-      "weight": 0.23,
-      "value": 4967200,
-      "qty": 112
+      "rank": 33,
+      "name": "카카오",
+      "ticker": "035720",
+      "weight": 0.26,
+      "value": 5337050,
+      "qty": 173
     },
     {
-      "rank": 37,
+      "rank": 33,
+      "name": "삼성E&A",
+      "ticker": "028050",
+      "weight": 0.26,
+      "value": 5392000,
+      "qty": 80
+    },
+    {
+      "rank": 36,
+      "name": "삼성중공업",
+      "ticker": "010140",
+      "weight": 0.24,
+      "value": 5193480,
+      "qty": 339
+    },
+    {
+      "rank": 36,
+      "name": "한진칼",
+      "ticker": "180640",
+      "weight": 0.24,
+      "value": 5124000,
+      "qty": 24
+    },
+    {
+      "rank": 36,
       "name": "LG화학",
       "ticker": "051910",
-      "weight": 0.23,
-      "value": 5083000,
+      "weight": 0.24,
+      "value": 5175000,
       "qty": 23
     },
     {
       "rank": 39,
-      "name": "메리츠금융지주",
-      "ticker": "138040",
-      "weight": 0.22,
-      "value": 4909900,
-      "qty": 37
+      "name": "KT",
+      "ticker": "030200",
+      "weight": 0.23,
+      "value": 5028800,
+      "qty": 112
     },
     {
       "rank": 40,
       "name": "LG",
       "ticker": "003550",
-      "weight": 0.2,
-      "value": 4333500,
+      "weight": 0.22,
+      "value": 4644000,
       "qty": 45
     },
     {
       "rank": 40,
-      "name": "효성중공업",
-      "ticker": "298040",
-      "weight": 0.2,
-      "value": 4334000,
-      "qty": 2
+      "name": "메리츠금융지주",
+      "ticker": "138040",
+      "weight": 0.22,
+      "value": 4758200,
+      "qty": 37
     },
     {
       "rank": 40,
       "name": "삼성에스디에스",
       "ticker": "018260",
-      "weight": 0.2,
-      "value": 4284000,
+      "weight": 0.22,
+      "value": 4716000,
       "qty": 18
     },
     {
       "rank": 43,
+      "name": "효성중공업",
+      "ticker": "298040",
+      "weight": 0.21,
+      "value": 4396000,
+      "qty": 2
+    },
+    {
+      "rank": 44,
       "name": "대한항공",
       "ticker": "003490",
-      "weight": 0.19,
-      "value": 4015150,
+      "weight": 0.2,
+      "value": 4178900,
       "qty": 131
-    },
-    {
-      "rank": 43,
-      "name": "한국전력",
-      "ticker": "015760",
-      "weight": 0.19,
-      "value": 4080000,
-      "qty": 160
-    },
-    {
-      "rank": 45,
-      "name": "2026-12 카카오뱅크개별선물",
-      "ticker": "AF66C0",
-      "weight": 0.18,
-      "value": 3842000,
-      "qty": 17
-    },
-    {
-      "rank": 45,
-      "name": "HD현대중공업",
-      "ticker": "329180",
-      "weight": 0.18,
-      "value": 3802500,
-      "qty": 15
-    },
-    {
-      "rank": 45,
-      "name": "현대글로비스",
-      "ticker": "086280",
-      "weight": 0.18,
-      "value": 3885500,
-      "qty": 19
-    },
-    {
-      "rank": 45,
-      "name": "한국항공우주",
-      "ticker": "047810",
-      "weight": 0.18,
-      "value": 3818500,
-      "qty": 35
     },
     {
       "rank": 45,
       "name": "DB손해보험",
       "ticker": "005830",
-      "weight": 0.18,
-      "value": 3783500,
+      "weight": 0.19,
+      "value": 3939900,
       "qty": 23
     },
     {
-      "rank": 50,
-      "name": "고려아연",
-      "ticker": "010130",
-      "weight": 0.17,
-      "value": 3580000,
-      "qty": 4
-    },
-    {
-      "rank": 50,
-      "name": "에이피알",
-      "ticker": "278470",
-      "weight": 0.17,
-      "value": 3690000,
-      "qty": 12
-    },
-    {
-      "rank": 50,
-      "name": "HMM",
-      "ticker": "011200",
-      "weight": 0.17,
-      "value": 3736000,
+      "rank": 45,
+      "name": "한국전력",
+      "ticker": "015760",
+      "weight": 0.19,
+      "value": 4136000,
       "qty": 160
     },
     {
-      "rank": 53,
-      "name": "미래에셋증권",
-      "ticker": "006800",
-      "weight": 0.16,
-      "value": 3437100,
-      "qty": 134
+      "rank": 45,
+      "name": "고려아연",
+      "ticker": "010130",
+      "weight": 0.19,
+      "value": 4016000,
+      "qty": 4
+    },
+    {
+      "rank": 48,
+      "name": "2026-12 카카오뱅크개별선물",
+      "ticker": "AF66C0",
+      "weight": 0.18,
+      "value": 3901500,
+      "qty": 17
+    },
+    {
+      "rank": 48,
+      "name": "HD현대중공업",
+      "ticker": "329180",
+      "weight": 0.18,
+      "value": 3780000,
+      "qty": 15
+    },
+    {
+      "rank": 48,
+      "name": "현대글로비스",
+      "ticker": "086280",
+      "weight": 0.18,
+      "value": 3923500,
+      "qty": 19
+    },
+    {
+      "rank": 48,
+      "name": "한국항공우주",
+      "ticker": "047810",
+      "weight": 0.18,
+      "value": 3787000,
+      "qty": 35
+    },
+    {
+      "rank": 48,
+      "name": "HMM",
+      "ticker": "011200",
+      "weight": 0.18,
+      "value": 3920000,
+      "qty": 160
     },
     {
       "rank": 53,
       "name": "SK이노베이션",
       "ticker": "096770",
-      "weight": 0.16,
-      "value": 3518700,
+      "weight": 0.17,
+      "value": 3585300,
       "qty": 37
     },
     {
       "rank": 53,
-      "name": "한미반도체",
-      "ticker": "042700",
+      "name": "에이피알",
+      "ticker": "278470",
+      "weight": 0.17,
+      "value": 3642000,
+      "qty": 12
+    },
+    {
+      "rank": 55,
+      "name": "미래에셋증권",
+      "ticker": "006800",
       "weight": 0.16,
-      "value": 3382000,
-      "qty": 20
+      "value": 3350000,
+      "qty": 134
     },
     {
-      "rank": 53,
-      "name": "한화오션",
-      "ticker": "042660",
-      "weight": 0.16,
-      "value": 3315000,
-      "qty": 68
-    },
-    {
-      "rank": 57,
-      "name": "포스코퓨처엠",
-      "ticker": "003670",
-      "weight": 0.14,
-      "value": 3213000,
-      "qty": 18
-    },
-    {
-      "rank": 57,
-      "name": "LIG디펜스앤에어로스페이스",
-      "ticker": "079550",
-      "weight": 0.14,
-      "value": 3164000,
-      "qty": 7
-    },
-    {
-      "rank": 57,
-      "name": "한국금융지주",
-      "ticker": "071050",
-      "weight": 0.14,
-      "value": 3150000,
-      "qty": 20
-    },
-    {
-      "rank": 60,
-      "name": "현대건설",
-      "ticker": "000720",
-      "weight": 0.13,
-      "value": 2941500,
-      "qty": 37
-    },
-    {
-      "rank": 60,
+      "rank": 55,
       "name": "HD현대",
       "ticker": "267250",
-      "weight": 0.13,
-      "value": 2950900,
+      "weight": 0.16,
+      "value": 3298200,
       "qty": 23
     },
     {
-      "rank": 62,
-      "name": "두산",
-      "ticker": "000150",
-      "weight": 0.12,
-      "value": 2632000,
-      "qty": 4
+      "rank": 55,
+      "name": "한미반도체",
+      "ticker": "042700",
+      "weight": 0.16,
+      "value": 3350000,
+      "qty": 20
     },
     {
-      "rank": 62,
-      "name": "크래프톤",
-      "ticker": "259960",
-      "weight": 0.12,
-      "value": 2714600,
-      "qty": 14
+      "rank": 55,
+      "name": "한화오션",
+      "ticker": "042660",
+      "weight": 0.16,
+      "value": 3321800,
+      "qty": 68
     },
     {
-      "rank": 62,
-      "name": "기업은행",
-      "ticker": "024110",
-      "weight": 0.12,
-      "value": 2604060,
-      "qty": 138
+      "rank": 59,
+      "name": "포스코퓨처엠",
+      "ticker": "003670",
+      "weight": 0.14,
+      "value": 3105000,
+      "qty": 18
     },
     {
-      "rank": 62,
-      "name": "코웨이",
-      "ticker": "021240",
-      "weight": 0.12,
-      "value": 2689200,
-      "qty": 27
-    },
-    {
-      "rank": 66,
-      "name": "유한양행",
-      "ticker": "000100",
-      "weight": 0.11,
-      "value": 2547600,
-      "qty": 33
-    },
-    {
-      "rank": 66,
-      "name": "현대로템",
-      "ticker": "064350",
-      "weight": 0.11,
-      "value": 2494800,
-      "qty": 36
-    },
-    {
-      "rank": 66,
-      "name": "삼성증권",
-      "ticker": "016360",
-      "weight": 0.11,
-      "value": 2358000,
-      "qty": 30
-    },
-    {
-      "rank": 66,
-      "name": "삼양식품",
-      "ticker": "003230",
-      "weight": 0.11,
-      "value": 2526000,
-      "qty": 2
-    },
-    {
-      "rank": 70,
-      "name": "이수페타시스",
-      "ticker": "007660",
-      "weight": 0.1,
-      "value": 2150400,
-      "qty": 28
-    },
-    {
-      "rank": 70,
-      "name": "하이브",
-      "ticker": "352820",
-      "weight": 0.1,
-      "value": 2301000,
-      "qty": 13
-    },
-    {
-      "rank": 70,
-      "name": "한화시스템",
-      "ticker": "272210",
-      "weight": 0.1,
-      "value": 2125000,
-      "qty": 34
-    },
-    {
-      "rank": 70,
-      "name": "아모레퍼시픽",
-      "ticker": "090430",
-      "weight": 0.1,
-      "value": 2249600,
-      "qty": 16
-    },
-    {
-      "rank": 70,
-      "name": "LG이노텍",
-      "ticker": "011070",
-      "weight": 0.1,
-      "value": 2170000,
+      "rank": 59,
+      "name": "LIG디펜스앤에어로스페이스",
+      "ticker": "079550",
+      "weight": 0.14,
+      "value": 3041500,
       "qty": 7
     },
     {
-      "rank": 75,
+      "rank": 59,
+      "name": "한국금융지주",
+      "ticker": "071050",
+      "weight": 0.14,
+      "value": 3060000,
+      "qty": 20
+    },
+    {
+      "rank": 62,
+      "name": "현대건설",
+      "ticker": "000720",
+      "weight": 0.13,
+      "value": 2989600,
+      "qty": 37
+    },
+    {
+      "rank": 63,
+      "name": "유한양행",
+      "ticker": "000100",
+      "weight": 0.12,
+      "value": 2554200,
+      "qty": 33
+    },
+    {
+      "rank": 63,
+      "name": "크래프톤",
+      "ticker": "259960",
+      "weight": 0.12,
+      "value": 2742600,
+      "qty": 14
+    },
+    {
+      "rank": 63,
+      "name": "기업은행",
+      "ticker": "024110",
+      "weight": 0.12,
+      "value": 2633040,
+      "qty": 138
+    },
+    {
+      "rank": 63,
+      "name": "코웨이",
+      "ticker": "021240",
+      "weight": 0.12,
+      "value": 2767500,
+      "qty": 27
+    },
+    {
+      "rank": 63,
+      "name": "두산",
+      "ticker": "000150",
+      "weight": 0.12,
+      "value": 2544000,
+      "qty": 4
+    },
+    {
+      "rank": 68,
+      "name": "삼양식품",
+      "ticker": "003230",
+      "weight": 0.11,
+      "value": 2512000,
+      "qty": 2
+    },
+    {
+      "rank": 68,
+      "name": "현대로템",
+      "ticker": "064350",
+      "weight": 0.11,
+      "value": 2505600,
+      "qty": 36
+    },
+    {
+      "rank": 68,
+      "name": "삼성증권",
+      "ticker": "016360",
+      "weight": 0.11,
+      "value": 2385000,
+      "qty": 30
+    },
+    {
+      "rank": 71,
+      "name": "이수페타시스",
+      "ticker": "007660",
+      "weight": 0.1,
+      "value": 2130800,
+      "qty": 28
+    },
+    {
+      "rank": 71,
+      "name": "하이브",
+      "ticker": "352820",
+      "weight": 0.1,
+      "value": 2259400,
+      "qty": 13
+    },
+    {
+      "rank": 71,
+      "name": "한화시스템",
+      "ticker": "272210",
+      "weight": 0.1,
+      "value": 2145400,
+      "qty": 34
+    },
+    {
+      "rank": 71,
+      "name": "한국타이어앤테크놀로지",
+      "ticker": "161390",
+      "weight": 0.1,
+      "value": 2146000,
+      "qty": 37
+    },
+    {
+      "rank": 71,
+      "name": "아모레퍼시픽",
+      "ticker": "090430",
+      "weight": 0.1,
+      "value": 2276800,
+      "qty": 16
+    },
+    {
+      "rank": 71,
+      "name": "LG유플러스",
+      "ticker": "032640",
+      "weight": 0.1,
+      "value": 2205000,
+      "qty": 140
+    },
+    {
+      "rank": 71,
+      "name": "LG이노텍",
+      "ticker": "011070",
+      "weight": 0.1,
+      "value": 2177000,
+      "qty": 7
+    },
+    {
+      "rank": 71,
+      "name": "S-Oil",
+      "ticker": "010950",
+      "weight": 0.1,
+      "value": 2116800,
+      "qty": 21
+    },
+    {
+      "rank": 79,
       "name": "LS",
       "ticker": "006260",
       "weight": 0.09,
-      "value": 1921500,
+      "value": 2029500,
       "qty": 9
     },
     {
-      "rank": 75,
+      "rank": 79,
+      "name": "HD현대마린솔루션",
+      "ticker": "443060",
+      "weight": 0.09,
+      "value": 1934000,
+      "qty": 10
+    },
+    {
+      "rank": 79,
       "name": "JB금융지주",
       "ticker": "175330",
       "weight": 0.09,
@@ -612,111 +652,79 @@
       "qty": 81
     },
     {
-      "rank": 75,
-      "name": "한국타이어앤테크놀로지",
-      "ticker": "161390",
-      "weight": 0.09,
-      "value": 2068300,
-      "qty": 37
-    },
-    {
-      "rank": 75,
-      "name": "LG씨엔에스",
-      "ticker": "064400",
-      "weight": 0.09,
-      "value": 1955000,
-      "qty": 23
-    },
-    {
-      "rank": 75,
-      "name": "LG유플러스",
-      "ticker": "032640",
-      "weight": 0.09,
-      "value": 2063600,
-      "qty": 140
-    },
-    {
-      "rank": 75,
-      "name": "S-Oil",
-      "ticker": "010950",
-      "weight": 0.09,
-      "value": 2093700,
-      "qty": 21
-    },
-    {
-      "rank": 81,
-      "name": "NH투자증권",
-      "ticker": "005940",
-      "weight": 0.08,
-      "value": 1803750,
-      "qty": 75
-    },
-    {
-      "rank": 81,
-      "name": "HD현대마린솔루션",
-      "ticker": "443060",
-      "weight": 0.08,
-      "value": 1874000,
-      "qty": 10
-    },
-    {
-      "rank": 81,
-      "name": "SK바이오팜",
-      "ticker": "326030",
-      "weight": 0.08,
-      "value": 1715700,
-      "qty": 19
-    },
-    {
-      "rank": 81,
-      "name": "BNK금융지주",
-      "ticker": "138930",
-      "weight": 0.08,
-      "value": 1768000,
-      "qty": 136
-    },
-    {
-      "rank": 81,
+      "rank": 79,
       "name": "GS",
       "ticker": "078930",
-      "weight": 0.08,
-      "value": 1760000,
+      "weight": 0.09,
+      "value": 1958000,
       "qty": 22
     },
     {
-      "rank": 86,
-      "name": "한화솔루션",
-      "ticker": "009830",
-      "weight": 0.07,
-      "value": 1450800,
-      "qty": 62
+      "rank": 79,
+      "name": "LG씨엔에스",
+      "ticker": "064400",
+      "weight": 0.09,
+      "value": 1978000,
+      "qty": 23
     },
     {
-      "rank": 86,
-      "name": "한미약품",
-      "ticker": "128940",
-      "weight": 0.07,
-      "value": 1431000,
-      "qty": 3
+      "rank": 84,
+      "name": "NH투자증권",
+      "ticker": "005940",
+      "weight": 0.08,
+      "value": 1815000,
+      "qty": 75
     },
     {
-      "rank": 86,
-      "name": "키움증권",
-      "ticker": "039490",
-      "weight": 0.07,
-      "value": 1557500,
-      "qty": 7
+      "rank": 84,
+      "name": "SK바이오팜",
+      "ticker": "326030",
+      "weight": 0.08,
+      "value": 1736600,
+      "qty": 19
     },
     {
-      "rank": 86,
+      "rank": 84,
+      "name": "BNK금융지주",
+      "ticker": "138930",
+      "weight": 0.08,
+      "value": 1799280,
+      "qty": 136
+    },
+    {
+      "rank": 84,
       "name": "NC",
       "ticker": "036570",
-      "weight": 0.07,
-      "value": 1639800,
+      "weight": 0.08,
+      "value": 1676700,
       "qty": 9
     },
     {
-      "rank": 90,
+      "rank": 88,
+      "name": "한화솔루션",
+      "ticker": "009830",
+      "weight": 0.07,
+      "value": 1391900,
+      "qty": 62
+    },
+    {
+      "rank": 88,
+      "name": "한미약품",
+      "ticker": "128940",
+      "weight": 0.07,
+      "value": 1443000,
+      "qty": 3
+    },
+    {
+      "rank": 88,
+      "name": "키움증권",
+      "ticker": "039490",
+      "weight": 0.07,
+      "value": 1568000,
+      "qty": 7
+    },
+    {
+      "rank": 91,
       "name": "DB하이텍",
       "ticker": "000990",
       "weight": 0.06,
@@ -724,7 +732,15 @@
       "qty": 16
     },
     {
-      "rank": 90,
+      "rank": 91,
+      "name": "오리온",
+      "ticker": "271560",
+      "weight": 0.06,
+      "value": 1167000,
+      "qty": 10
+    },
+    {
+      "rank": 91,
       "name": "HD건설기계",
       "ticker": "267270",
       "weight": 0.06,
@@ -732,15 +748,15 @@
       "qty": 15
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "두산밥캣",
       "ticker": "241560",
       "weight": 0.06,
-      "value": 1236300,
+      "value": 1254500,
       "qty": 26
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "코스맥스",
       "ticker": "192820",
       "weight": 0.06,
@@ -748,867 +764,859 @@
       "qty": 4
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "한국콜마",
       "ticker": "161890",
       "weight": 0.06,
-      "value": 1242900,
+      "value": 1226700,
       "qty": 9
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "산일전기",
       "ticker": "062040",
       "weight": 0.06,
-      "value": 1340000,
+      "value": 1334000,
       "qty": 10
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "포스코인터내셔널",
       "ticker": "047050",
       "weight": 0.06,
-      "value": 1175300,
+      "value": 1223600,
       "qty": 23
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "에스원",
       "ticker": "012750",
       "weight": 0.06,
-      "value": 1272000,
+      "value": 1317600,
       "qty": 12
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "OCI홀딩스",
       "ticker": "010060",
       "weight": 0.06,
-      "value": 1367100,
+      "value": 1260700,
       "qty": 7
     },
     {
-      "rank": 99,
-      "name": "대한전선",
-      "ticker": "001440",
-      "weight": 0.04,
-      "value": 1047500,
-      "qty": 50
-    },
-    {
-      "rank": 99,
-      "name": "현대오토에버",
-      "ticker": "307950",
-      "weight": 0.04,
-      "value": 1131000,
-      "qty": 3
-    },
-    {
-      "rank": 99,
-      "name": "오리온",
-      "ticker": "271560",
-      "weight": 0.04,
-      "value": 1138000,
-      "qty": 10
-    },
-    {
-      "rank": 99,
-      "name": "iM금융지주",
-      "ticker": "139130",
-      "weight": 0.04,
-      "value": 1115040,
-      "qty": 69
-    },
-    {
-      "rank": 99,
-      "name": "엘앤에프",
-      "ticker": "066970",
-      "weight": 0.04,
-      "value": 1110400,
-      "qty": 16
-    },
-    {
-      "rank": 99,
-      "name": "LG생활건강",
-      "ticker": "051900",
-      "weight": 0.04,
-      "value": 976000,
-      "qty": 4
-    },
-    {
-      "rank": 99,
-      "name": "대우건설",
-      "ticker": "047040",
-      "weight": 0.04,
-      "value": 1148000,
-      "qty": 100
-    },
-    {
-      "rank": 99,
-      "name": "LG디스플레이",
-      "ticker": "034220",
-      "weight": 0.04,
-      "value": 1081920,
-      "qty": 161
-    },
-    {
-      "rank": 99,
-      "name": "삼성에피스홀딩스",
-      "ticker": "0126Z0",
-      "weight": 0.04,
-      "value": 1110000,
-      "qty": 3
-    },
-    {
-      "rank": 99,
+      "rank": 91,
       "name": "한올바이오파마",
       "ticker": "009420",
-      "weight": 0.04,
-      "value": 1125000,
+      "weight": 0.06,
+      "value": 1159200,
       "qty": 18
     },
     {
-      "rank": 99,
+      "rank": 91,
       "name": "현대제철",
       "ticker": "004020",
-      "weight": 0.04,
-      "value": 1127700,
+      "weight": 0.06,
+      "value": 1182300,
       "qty": 42
     },
     {
-      "rank": 99,
+      "rank": 103,
+      "name": "한화",
+      "ticker": "000880",
+      "weight": 0.04,
+      "value": 987800,
+      "qty": 11
+    },
+    {
+      "rank": 103,
+      "name": "현대오토에버",
+      "ticker": "307950",
+      "weight": 0.04,
+      "value": 1119000,
+      "qty": 3
+    },
+    {
+      "rank": 103,
+      "name": "iM금융지주",
+      "ticker": "139130",
+      "weight": 0.04,
+      "value": 1118490,
+      "qty": 69
+    },
+    {
+      "rank": 103,
+      "name": "엘앤에프",
+      "ticker": "066970",
+      "weight": 0.04,
+      "value": 1115200,
+      "qty": 16
+    },
+    {
+      "rank": 103,
+      "name": "LG생활건강",
+      "ticker": "051900",
+      "weight": 0.04,
+      "value": 996000,
+      "qty": 4
+    },
+    {
+      "rank": 103,
+      "name": "대우건설",
+      "ticker": "047040",
+      "weight": 0.04,
+      "value": 1154000,
+      "qty": 100
+    },
+    {
+      "rank": 103,
+      "name": "LG디스플레이",
+      "ticker": "034220",
+      "weight": 0.04,
+      "value": 1093190,
+      "qty": 161
+    },
+    {
+      "rank": 103,
+      "name": "삼성에피스홀딩스",
+      "ticker": "0126Z0",
+      "weight": 0.04,
+      "value": 1119000,
+      "qty": 3
+    },
+    {
+      "rank": 103,
       "name": "현대해상",
       "ticker": "001450",
       "weight": 0.04,
-      "value": 996800,
+      "value": 1076600,
       "qty": 28
     },
     {
-      "rank": 111,
-      "name": "한화",
-      "ticker": "000880",
-      "weight": 0.03,
-      "value": 907500,
-      "qty": 11
+      "rank": 103,
+      "name": "대한전선",
+      "ticker": "001440",
+      "weight": 0.04,
+      "value": 1060000,
+      "qty": 50
     },
     {
-      "rank": 111,
-      "name": "이수스페셜티케미컬",
-      "ticker": "457190",
-      "weight": 0.03,
-      "value": 751000,
-      "qty": 10
-    },
-    {
-      "rank": 111,
-      "name": "두산로보틱스",
-      "ticker": "454910",
-      "weight": 0.03,
-      "value": 894400,
-      "qty": 16
-    },
-    {
-      "rank": 111,
-      "name": "영원무역",
-      "ticker": "111770",
-      "weight": 0.03,
-      "value": 761200,
-      "qty": 11
-    },
-    {
-      "rank": 111,
-      "name": "CJ제일제당",
-      "ticker": "097950",
-      "weight": 0.03,
-      "value": 754000,
-      "qty": 4
-    },
-    {
-      "rank": 111,
-      "name": "한전기술",
-      "ticker": "052690",
-      "weight": 0.03,
-      "value": 761000,
-      "qty": 10
-    },
-    {
-      "rank": 111,
-      "name": "강원랜드",
-      "ticker": "035250",
-      "weight": 0.03,
-      "value": 784110,
-      "qty": 59
-    },
-    {
-      "rank": 111,
-      "name": "현대엘리베이터",
-      "ticker": "017800",
-      "weight": 0.03,
-      "value": 877500,
-      "qty": 13
-    },
-    {
-      "rank": 111,
-      "name": "SKC",
-      "ticker": "011790",
-      "weight": 0.03,
-      "value": 848400,
-      "qty": 12
-    },
-    {
-      "rank": 111,
-      "name": "금호석유화학",
-      "ticker": "011780",
-      "weight": 0.03,
-      "value": 748000,
-      "qty": 8
-    },
-    {
-      "rank": 111,
-      "name": "한미사이언스",
-      "ticker": "008930",
-      "weight": 0.03,
-      "value": 782600,
-      "qty": 14
-    },
-    {
-      "rank": 111,
-      "name": "농심",
-      "ticker": "004370",
-      "weight": 0.03,
-      "value": 707000,
-      "qty": 2
-    },
-    {
-      "rank": 111,
-      "name": "KCC",
-      "ticker": "002380",
-      "weight": 0.03,
-      "value": 745000,
-      "qty": 2
-    },
-    {
-      "rank": 111,
+      "rank": 113,
       "name": "CJ",
       "ticker": "001040",
       "weight": 0.03,
-      "value": 767400,
+      "value": 839400,
       "qty": 6
     },
     {
-      "rank": 125,
-      "name": "신세계",
-      "ticker": "004170",
-      "weight": 0.02,
-      "value": 510000,
-      "qty": 2
-    },
-    {
-      "rank": 125,
-      "name": "달바글로벌",
-      "ticker": "483650",
-      "weight": 0.02,
-      "value": 679500,
-      "qty": 5
-    },
-    {
-      "rank": 125,
-      "name": "에코프로머티",
-      "ticker": "450080",
-      "weight": 0.02,
-      "value": 590000,
-      "qty": 20
-    },
-    {
-      "rank": 125,
-      "name": "카카오페이",
-      "ticker": "377300",
-      "weight": 0.02,
-      "value": 603000,
-      "qty": 18
-    },
-    {
-      "rank": 125,
-      "name": "DL이앤씨",
-      "ticker": "375500",
-      "weight": 0.02,
-      "value": 695250,
-      "qty": 15
-    },
-    {
-      "rank": 125,
-      "name": "BGF리테일",
-      "ticker": "282330",
-      "weight": 0.02,
-      "value": 658000,
-      "qty": 5
-    },
-    {
-      "rank": 125,
-      "name": "넷마블",
-      "ticker": "251270",
-      "weight": 0.02,
-      "value": 490400,
-      "qty": 16
-    },
-    {
-      "rank": 125,
-      "name": "HL만도",
-      "ticker": "204320",
-      "weight": 0.02,
-      "value": 629000,
-      "qty": 17
-    },
-    {
-      "rank": 125,
-      "name": "이마트",
-      "ticker": "139480",
-      "weight": 0.02,
-      "value": 587700,
-      "qty": 9
-    },
-    {
-      "rank": 125,
-      "name": "씨에스윈드",
-      "ticker": "112610",
-      "weight": 0.02,
-      "value": 516000,
-      "qty": 12
-    },
-    {
-      "rank": 125,
-      "name": "한화생명",
-      "ticker": "088350",
-      "weight": 0.02,
-      "value": 645580,
-      "qty": 169
-    },
-    {
-      "rank": 125,
-      "name": "한화엔진",
-      "ticker": "082740",
-      "weight": 0.02,
-      "value": 700650,
-      "qty": 27
-    },
-    {
-      "rank": 125,
-      "name": "미스토홀딩스",
-      "ticker": "081660",
-      "weight": 0.02,
-      "value": 495000,
-      "qty": 15
-    },
-    {
-      "rank": 125,
-      "name": "한국가스공사",
-      "ticker": "036460",
-      "weight": 0.02,
-      "value": 669750,
-      "qty": 19
-    },
-    {
-      "rank": 125,
-      "name": "제일기획",
-      "ticker": "030000",
-      "weight": 0.02,
-      "value": 594890,
-      "qty": 31
-    },
-    {
-      "rank": 125,
-      "name": "삼성카드",
-      "ticker": "029780",
-      "weight": 0.02,
-      "value": 590800,
-      "qty": 14
-    },
-    {
-      "rank": 125,
-      "name": "팬오션",
-      "ticker": "028670",
-      "weight": 0.02,
-      "value": 604900,
-      "qty": 115
-    },
-    {
-      "rank": 125,
-      "name": "포스코DX",
-      "ticker": "022100",
-      "weight": 0.02,
-      "value": 570000,
-      "qty": 25
-    },
-    {
-      "rank": 125,
-      "name": "한온시스템",
-      "ticker": "018880",
-      "weight": 0.02,
-      "value": 619440,
-      "qty": 178
-    },
-    {
-      "rank": 125,
-      "name": "한솔케미칼",
-      "ticker": "014680",
-      "weight": 0.02,
-      "value": 570900,
-      "qty": 3
-    },
-    {
-      "rank": 125,
-      "name": "호텔신라",
-      "ticker": "008770",
-      "weight": 0.02,
-      "value": 495600,
-      "qty": 14
-    },
-    {
-      "rank": 146,
-      "name": "하이트진로",
-      "ticker": "000080",
-      "weight": 0.01,
-      "value": 265280,
-      "qty": 16
-    },
-    {
-      "rank": 146,
-      "name": "F&F",
-      "ticker": "383220",
-      "weight": 0.01,
-      "value": 309000,
-      "qty": 5
-    },
-    {
-      "rank": 146,
-      "name": "SK바이오사이언스",
-      "ticker": "302440",
-      "weight": 0.01,
-      "value": 452400,
-      "qty": 12
-    },
-    {
-      "rank": 146,
-      "name": "효성티앤씨",
-      "ticker": "298020",
-      "weight": 0.01,
-      "value": 268500,
-      "qty": 1
-    },
-    {
-      "rank": 146,
-      "name": "더블유게임즈",
-      "ticker": "192080",
-      "weight": 0.01,
-      "value": 274000,
-      "qty": 5
-    },
-    {
-      "rank": 146,
-      "name": "종근당",
-      "ticker": "185750",
-      "weight": 0.01,
-      "value": 247600,
-      "qty": 4
-    },
-    {
-      "rank": 146,
-      "name": "코오롱인더",
-      "ticker": "120110",
-      "weight": 0.01,
-      "value": 315450,
-      "qty": 9
-    },
-    {
-      "rank": 146,
-      "name": "풍산",
-      "ticker": "103140",
-      "weight": 0.01,
-      "value": 467100,
-      "qty": 9
-    },
-    {
-      "rank": 146,
-      "name": "후성",
-      "ticker": "093370",
-      "weight": 0.01,
-      "value": 244620,
-      "qty": 27
-    },
-    {
-      "rank": 146,
-      "name": "금호타이어",
-      "ticker": "073240",
-      "weight": 0.01,
-      "value": 274680,
-      "qty": 56
-    },
-    {
-      "rank": 146,
-      "name": "HD현대마린엔진",
-      "ticker": "071970",
-      "weight": 0.01,
-      "value": 410300,
-      "qty": 11
-    },
-    {
-      "rank": 146,
-      "name": "현대백화점",
-      "ticker": "069960",
-      "weight": 0.01,
-      "value": 406500,
-      "qty": 5
-    },
-    {
-      "rank": 146,
-      "name": "한전KPS",
-      "ticker": "051600",
-      "weight": 0.01,
-      "value": 382250,
-      "qty": 11
-    },
-    {
-      "rank": 146,
-      "name": "동서",
-      "ticker": "026960",
-      "weight": 0.01,
-      "value": 413600,
-      "qty": 16
-    },
-    {
-      "rank": 146,
-      "name": "롯데쇼핑",
-      "ticker": "023530",
-      "weight": 0.01,
-      "value": 389000,
-      "qty": 5
-    },
-    {
-      "rank": 146,
-      "name": "현대위아",
-      "ticker": "011210",
-      "weight": 0.01,
-      "value": 400800,
-      "qty": 8
-    },
-    {
-      "rank": 146,
-      "name": "롯데케미칼",
-      "ticker": "011170",
-      "weight": 0.01,
-      "value": 396450,
-      "qty": 9
-    },
-    {
-      "rank": 146,
-      "name": "영원무역홀딩스",
-      "ticker": "009970",
-      "weight": 0.01,
-      "value": 317800,
-      "qty": 2
-    },
-    {
-      "rank": 146,
-      "name": "DN오토모티브",
-      "ticker": "007340",
-      "weight": 0.01,
-      "value": 404500,
+      "rank": 113,
+      "name": "이수스페셜티케미컬",
+      "ticker": "457190",
+      "weight": 0.03,
+      "value": 727000,
       "qty": 10
     },
     {
-      "rank": 146,
-      "name": "오뚜기",
-      "ticker": "007310",
-      "weight": 0.01,
-      "value": 291000,
-      "qty": 1
-    },
-    {
-      "rank": 146,
-      "name": "GS리테일",
-      "ticker": "007070",
-      "weight": 0.01,
-      "value": 355300,
-      "qty": 17
-    },
-    {
-      "rank": 146,
-      "name": "녹십자",
-      "ticker": "006280",
-      "weight": 0.01,
-      "value": 367500,
-      "qty": 3
-    },
-    {
-      "rank": 146,
-      "name": "에스엘",
-      "ticker": "005850",
-      "weight": 0.01,
-      "value": 286300,
-      "qty": 7
-    },
-    {
-      "rank": 146,
-      "name": "롯데지주",
-      "ticker": "004990",
-      "weight": 0.01,
-      "value": 312200,
-      "qty": 14
-    },
-    {
-      "rank": 146,
-      "name": "아모레퍼시픽홀딩스",
-      "ticker": "002790",
-      "weight": 0.01,
-      "value": 347400,
-      "qty": 12
-    },
-    {
-      "rank": 146,
-      "name": "오리온홀딩스",
-      "ticker": "001800",
-      "weight": 0.01,
-      "value": 246400,
-      "qty": 11
-    },
-    {
-      "rank": 146,
-      "name": "CJ대한통운",
-      "ticker": "000120",
-      "weight": 0.01,
-      "value": 357500,
-      "qty": 5
-    },
-    {
-      "rank": 173,
-      "name": "DL",
-      "ticker": "000210",
-      "weight": 0,
-      "value": 199000,
-      "qty": 5
-    },
-    {
-      "rank": 173,
-      "name": "한국앤컴퍼니",
-      "ticker": "000240",
-      "weight": 0,
-      "value": 219120,
-      "qty": 11
-    },
-    {
-      "rank": 173,
-      "name": "영풍",
-      "ticker": "000670",
-      "weight": 0,
-      "value": 54400,
-      "qty": 2
-    },
-    {
-      "rank": 173,
-      "name": "세아베스틸지주",
-      "ticker": "001430",
-      "weight": 0,
-      "value": 213300,
-      "qty": 6
-    },
-    {
-      "rank": 173,
-      "name": "대상",
-      "ticker": "001680",
-      "weight": 0,
-      "value": 142920,
-      "qty": 9
-    },
-    {
-      "rank": 173,
-      "name": "미원상사",
-      "ticker": "002840",
-      "weight": 0,
-      "value": 136100,
-      "qty": 1
-    },
-    {
-      "rank": 173,
-      "name": "세아제강지주",
-      "ticker": "003030",
-      "weight": 0,
-      "value": 107800,
-      "qty": 1
-    },
-    {
-      "rank": 173,
-      "name": "대웅",
-      "ticker": "003090",
-      "weight": 0,
-      "value": 134720,
-      "qty": 8
-    },
-    {
-      "rank": 173,
-      "name": "롯데정밀화학",
-      "ticker": "004000",
-      "weight": 0,
-      "value": 184200,
-      "qty": 6
-    },
-    {
-      "rank": 173,
-      "name": "롯데칠성",
-      "ticker": "005300",
-      "weight": 0,
-      "value": 211400,
-      "qty": 2
-    },
-    {
-      "rank": 173,
-      "name": "코스모화학",
-      "ticker": "005420",
-      "weight": 0,
-      "value": 105300,
-      "qty": 13
-    },
-    {
-      "rank": 173,
-      "name": "동원산업",
-      "ticker": "006040",
-      "weight": 0,
-      "value": 160000,
-      "qty": 5
-    },
-    {
-      "rank": 173,
-      "name": "대한유화",
-      "ticker": "006650",
-      "weight": 0,
-      "value": 160400,
-      "qty": 2
-    },
-    {
-      "rank": 173,
-      "name": "율촌화학",
-      "ticker": "008730",
-      "weight": 0,
-      "value": 34880,
-      "qty": 4
-    },
-    {
-      "rank": 173,
-      "name": "한샘",
-      "ticker": "009240",
-      "weight": 0,
-      "value": 119200,
-      "qty": 4
-    },
-    {
-      "rank": 173,
-      "name": "동원시스템즈",
-      "ticker": "014820",
-      "weight": 0,
-      "value": 61200,
-      "qty": 3
-    },
-    {
-      "rank": 173,
-      "name": "한국카본",
-      "ticker": "017960",
-      "weight": 0,
-      "value": 208160,
+      "rank": 113,
+      "name": "두산로보틱스",
+      "ticker": "454910",
+      "weight": 0.03,
+      "value": 878400,
       "qty": 16
     },
     {
-      "rank": 173,
-      "name": "한화머시너리앤서비스홀딩스",
-      "ticker": "0220W0",
-      "weight": 0,
-      "value": 131940,
-      "qty": 18
+      "rank": 113,
+      "name": "DL이앤씨",
+      "ticker": "375500",
+      "weight": 0.03,
+      "value": 729000,
+      "qty": 15
     },
     {
-      "rank": 173,
-      "name": "파라다이스",
-      "ticker": "034230",
-      "weight": 0,
-      "value": 210760,
-      "qty": 22
-    },
-    {
-      "rank": 173,
-      "name": "TKG휴켐스",
-      "ticker": "069260",
-      "weight": 0,
-      "value": 115720,
+      "rank": 113,
+      "name": "영원무역",
+      "ticker": "111770",
+      "weight": 0.03,
+      "value": 798600,
       "qty": 11
     },
     {
-      "rank": 173,
-      "name": "대웅제약",
-      "ticker": "069620",
-      "weight": 0,
-      "value": 183000,
+      "rank": 113,
+      "name": "CJ제일제당",
+      "ticker": "097950",
+      "weight": 0.03,
+      "value": 770400,
+      "qty": 4
+    },
+    {
+      "rank": 113,
+      "name": "한화엔진",
+      "ticker": "082740",
+      "weight": 0.03,
+      "value": 704700,
+      "qty": 27
+    },
+    {
+      "rank": 113,
+      "name": "한전기술",
+      "ticker": "052690",
+      "weight": 0.03,
+      "value": 760000,
+      "qty": 10
+    },
+    {
+      "rank": 113,
+      "name": "강원랜드",
+      "ticker": "035250",
+      "weight": 0.03,
+      "value": 798860,
+      "qty": 59
+    },
+    {
+      "rank": 113,
+      "name": "현대엘리베이터",
+      "ticker": "017800",
+      "weight": 0.03,
+      "value": 898300,
+      "qty": 13
+    },
+    {
+      "rank": 113,
+      "name": "SKC",
+      "ticker": "011790",
+      "weight": 0.03,
+      "value": 841200,
+      "qty": 12
+    },
+    {
+      "rank": 113,
+      "name": "금호석유화학",
+      "ticker": "011780",
+      "weight": 0.03,
+      "value": 768000,
+      "qty": 8
+    },
+    {
+      "rank": 113,
+      "name": "한미사이언스",
+      "ticker": "008930",
+      "weight": 0.03,
+      "value": 805000,
+      "qty": 14
+    },
+    {
+      "rank": 113,
+      "name": "농심",
+      "ticker": "004370",
+      "weight": 0.03,
+      "value": 713000,
       "qty": 2
     },
     {
-      "rank": 173,
-      "name": "지역난방공사",
-      "ticker": "071320",
-      "weight": 0,
-      "value": 64700,
-      "qty": 1
+      "rank": 113,
+      "name": "KCC",
+      "ticker": "002380",
+      "weight": 0.03,
+      "value": 808000,
+      "qty": 2
     },
     {
-      "rank": 173,
-      "name": "에스디바이오센서",
-      "ticker": "137310",
-      "weight": 0,
-      "value": 118260,
-      "qty": 18
+      "rank": 128,
+      "name": "신세계",
+      "ticker": "004170",
+      "weight": 0.02,
+      "value": 519000,
+      "qty": 2
     },
     {
-      "rank": 173,
-      "name": "롯데웰푸드",
-      "ticker": "280360",
-      "weight": 0,
-      "value": 133500,
-      "qty": 1
-    },
-    {
-      "rank": 173,
-      "name": "SK케미칼",
-      "ticker": "285130",
-      "weight": 0,
-      "value": 200000,
+      "rank": 128,
+      "name": "달바글로벌",
+      "ticker": "483650",
+      "weight": 0.02,
+      "value": 666000,
       "qty": 5
     },
     {
-      "rank": 173,
-      "name": "HS효성첨단소재",
-      "ticker": "298050",
-      "weight": 0,
-      "value": 173700,
-      "qty": 1
+      "rank": 128,
+      "name": "에코프로머티",
+      "ticker": "450080",
+      "weight": 0.02,
+      "value": 568000,
+      "qty": 20
     },
     {
-      "rank": 173,
-      "name": "한일시멘트",
-      "ticker": "300720",
-      "weight": 0,
-      "value": 175340,
-      "qty": 11
+      "rank": 128,
+      "name": "카카오페이",
+      "ticker": "377300",
+      "weight": 0.02,
+      "value": 615600,
+      "qty": 18
     },
     {
-      "rank": 173,
-      "name": "SK아이이테크놀로지",
-      "ticker": "361610",
-      "weight": 0,
-      "value": 211470,
+      "rank": 128,
+      "name": "SK바이오사이언스",
+      "ticker": "302440",
+      "weight": 0.02,
+      "value": 466800,
+      "qty": 12
+    },
+    {
+      "rank": 128,
+      "name": "BGF리테일",
+      "ticker": "282330",
+      "weight": 0.02,
+      "value": 676000,
+      "qty": 5
+    },
+    {
+      "rank": 128,
+      "name": "넷마블",
+      "ticker": "251270",
+      "weight": 0.02,
+      "value": 500000,
+      "qty": 16
+    },
+    {
+      "rank": 128,
+      "name": "HL만도",
+      "ticker": "204320",
+      "weight": 0.02,
+      "value": 638350,
+      "qty": 17
+    },
+    {
+      "rank": 128,
+      "name": "이마트",
+      "ticker": "139480",
+      "weight": 0.02,
+      "value": 615600,
+      "qty": 9
+    },
+    {
+      "rank": 128,
+      "name": "씨에스윈드",
+      "ticker": "112610",
+      "weight": 0.02,
+      "value": 502800,
+      "qty": 12
+    },
+    {
+      "rank": 128,
+      "name": "풍산",
+      "ticker": "103140",
+      "weight": 0.02,
+      "value": 480600,
+      "qty": 9
+    },
+    {
+      "rank": 128,
+      "name": "한화생명",
+      "ticker": "088350",
+      "weight": 0.02,
+      "value": 655720,
+      "qty": 169
+    },
+    {
+      "rank": 128,
+      "name": "미스토홀딩스",
+      "ticker": "081660",
+      "weight": 0.02,
+      "value": 510750,
+      "qty": 15
+    },
+    {
+      "rank": 128,
+      "name": "한국가스공사",
+      "ticker": "036460",
+      "weight": 0.02,
+      "value": 682100,
       "qty": 19
     },
     {
-      "rank": 173,
+      "rank": 128,
+      "name": "제일기획",
+      "ticker": "030000",
+      "weight": 0.02,
+      "value": 602640,
+      "qty": 31
+    },
+    {
+      "rank": 128,
+      "name": "삼성카드",
+      "ticker": "029780",
+      "weight": 0.02,
+      "value": 601300,
+      "qty": 14
+    },
+    {
+      "rank": 128,
+      "name": "팬오션",
+      "ticker": "028670",
+      "weight": 0.02,
+      "value": 638250,
+      "qty": 115
+    },
+    {
+      "rank": 128,
+      "name": "포스코DX",
+      "ticker": "022100",
+      "weight": 0.02,
+      "value": 605000,
+      "qty": 25
+    },
+    {
+      "rank": 128,
+      "name": "한온시스템",
+      "ticker": "018880",
+      "weight": 0.02,
+      "value": 624780,
+      "qty": 178
+    },
+    {
+      "rank": 128,
+      "name": "한솔케미칼",
+      "ticker": "014680",
+      "weight": 0.02,
+      "value": 574500,
+      "qty": 3
+    },
+    {
+      "rank": 128,
+      "name": "호텔신라",
+      "ticker": "008770",
+      "weight": 0.02,
+      "value": 497700,
+      "qty": 14
+    },
+    {
+      "rank": 149,
+      "name": "하이트진로",
+      "ticker": "000080",
+      "weight": 0.01,
+      "value": 271040,
+      "qty": 16
+    },
+    {
+      "rank": 149,
+      "name": "F&F",
+      "ticker": "383220",
+      "weight": 0.01,
+      "value": 325500,
+      "qty": 5
+    },
+    {
+      "rank": 149,
+      "name": "효성티앤씨",
+      "ticker": "298020",
+      "weight": 0.01,
+      "value": 272000,
+      "qty": 1
+    },
+    {
+      "rank": 149,
+      "name": "더블유게임즈",
+      "ticker": "192080",
+      "weight": 0.01,
+      "value": 282000,
+      "qty": 5
+    },
+    {
+      "rank": 149,
+      "name": "종근당",
+      "ticker": "185750",
+      "weight": 0.01,
+      "value": 249600,
+      "qty": 4
+    },
+    {
+      "rank": 149,
+      "name": "코오롱인더",
+      "ticker": "120110",
+      "weight": 0.01,
+      "value": 324000,
+      "qty": 9
+    },
+    {
+      "rank": 149,
+      "name": "후성",
+      "ticker": "093370",
+      "weight": 0.01,
+      "value": 245700,
+      "qty": 27
+    },
+    {
+      "rank": 149,
+      "name": "금호타이어",
+      "ticker": "073240",
+      "weight": 0.01,
+      "value": 281120,
+      "qty": 56
+    },
+    {
+      "rank": 149,
+      "name": "HD현대마린엔진",
+      "ticker": "071970",
+      "weight": 0.01,
+      "value": 414700,
+      "qty": 11
+    },
+    {
+      "rank": 149,
+      "name": "현대백화점",
+      "ticker": "069960",
+      "weight": 0.01,
+      "value": 419500,
+      "qty": 5
+    },
+    {
+      "rank": 149,
+      "name": "한전KPS",
+      "ticker": "051600",
+      "weight": 0.01,
+      "value": 391050,
+      "qty": 11
+    },
+    {
+      "rank": 149,
+      "name": "동서",
+      "ticker": "026960",
+      "weight": 0.01,
+      "value": 420800,
+      "qty": 16
+    },
+    {
+      "rank": 149,
+      "name": "롯데쇼핑",
+      "ticker": "023530",
+      "weight": 0.01,
+      "value": 408500,
+      "qty": 5
+    },
+    {
+      "rank": 149,
+      "name": "현대위아",
+      "ticker": "011210",
+      "weight": 0.01,
+      "value": 406400,
+      "qty": 8
+    },
+    {
+      "rank": 149,
+      "name": "롯데케미칼",
+      "ticker": "011170",
+      "weight": 0.01,
+      "value": 409500,
+      "qty": 9
+    },
+    {
+      "rank": 149,
+      "name": "영원무역홀딩스",
+      "ticker": "009970",
+      "weight": 0.01,
+      "value": 327000,
+      "qty": 2
+    },
+    {
+      "rank": 149,
+      "name": "DN오토모티브",
+      "ticker": "007340",
+      "weight": 0.01,
+      "value": 432000,
+      "qty": 10
+    },
+    {
+      "rank": 149,
+      "name": "오뚜기",
+      "ticker": "007310",
+      "weight": 0.01,
+      "value": 304000,
+      "qty": 1
+    },
+    {
+      "rank": 149,
+      "name": "GS리테일",
+      "ticker": "007070",
+      "weight": 0.01,
+      "value": 365500,
+      "qty": 17
+    },
+    {
+      "rank": 149,
+      "name": "녹십자",
+      "ticker": "006280",
+      "weight": 0.01,
+      "value": 375600,
+      "qty": 3
+    },
+    {
+      "rank": 149,
+      "name": "에스엘",
+      "ticker": "005850",
+      "weight": 0.01,
+      "value": 308000,
+      "qty": 7
+    },
+    {
+      "rank": 149,
+      "name": "롯데지주",
+      "ticker": "004990",
+      "weight": 0.01,
+      "value": 354200,
+      "qty": 14
+    },
+    {
+      "rank": 149,
+      "name": "아모레퍼시픽홀딩스",
+      "ticker": "002790",
+      "weight": 0.01,
+      "value": 357000,
+      "qty": 12
+    },
+    {
+      "rank": 149,
+      "name": "오리온홀딩스",
+      "ticker": "001800",
+      "weight": 0.01,
+      "value": 265100,
+      "qty": 11
+    },
+    {
+      "rank": 149,
+      "name": "CJ대한통운",
+      "ticker": "000120",
+      "weight": 0.01,
+      "value": 371000,
+      "qty": 5
+    },
+    {
+      "rank": 149,
+      "name": "DL",
+      "ticker": "000210",
+      "weight": 0.01,
+      "value": 232500,
+      "qty": 5
+    },
+    {
+      "rank": 149,
+      "name": "한국앤컴퍼니",
+      "ticker": "000240",
+      "weight": 0.01,
+      "value": 232650,
+      "qty": 11
+    },
+    {
+      "rank": 176,
+      "name": "영풍",
+      "ticker": "000670",
+      "weight": 0,
+      "value": 58400,
+      "qty": 2
+    },
+    {
+      "rank": 176,
+      "name": "세아베스틸지주",
+      "ticker": "001430",
+      "weight": 0,
+      "value": 225900,
+      "qty": 6
+    },
+    {
+      "rank": 176,
+      "name": "대상",
+      "ticker": "001680",
+      "weight": 0,
+      "value": 146250,
+      "qty": 9
+    },
+    {
+      "rank": 176,
+      "name": "미원상사",
+      "ticker": "002840",
+      "weight": 0,
+      "value": 140100,
+      "qty": 1
+    },
+    {
+      "rank": 176,
+      "name": "세아제강지주",
+      "ticker": "003030",
+      "weight": 0,
+      "value": 116300,
+      "qty": 1
+    },
+    {
+      "rank": 176,
+      "name": "대웅",
+      "ticker": "003090",
+      "weight": 0,
+      "value": 138240,
+      "qty": 8
+    },
+    {
+      "rank": 176,
+      "name": "롯데정밀화학",
+      "ticker": "004000",
+      "weight": 0,
+      "value": 188700,
+      "qty": 6
+    },
+    {
+      "rank": 176,
+      "name": "롯데칠성",
+      "ticker": "005300",
+      "weight": 0,
+      "value": 216600,
+      "qty": 2
+    },
+    {
+      "rank": 176,
+      "name": "코스모화학",
+      "ticker": "005420",
+      "weight": 0,
+      "value": 103090,
+      "qty": 13
+    },
+    {
+      "rank": 176,
+      "name": "동원산업",
+      "ticker": "006040",
+      "weight": 0,
+      "value": 170500,
+      "qty": 5
+    },
+    {
+      "rank": 176,
+      "name": "대한유화",
+      "ticker": "006650",
+      "weight": 0,
+      "value": 162000,
+      "qty": 2
+    },
+    {
+      "rank": 176,
+      "name": "율촌화학",
+      "ticker": "008730",
+      "weight": 0,
+      "value": 35360,
+      "qty": 4
+    },
+    {
+      "rank": 176,
+      "name": "한샘",
+      "ticker": "009240",
+      "weight": 0,
+      "value": 120600,
+      "qty": 4
+    },
+    {
+      "rank": 176,
+      "name": "동원시스템즈",
+      "ticker": "014820",
+      "weight": 0,
+      "value": 64050,
+      "qty": 3
+    },
+    {
+      "rank": 176,
+      "name": "한국카본",
+      "ticker": "017960",
+      "weight": 0,
+      "value": 209920,
+      "qty": 16
+    },
+    {
+      "rank": 176,
+      "name": "한화머시너리앤서비스홀딩스",
+      "ticker": "0220W0",
+      "weight": 0,
+      "value": 134100,
+      "qty": 18
+    },
+    {
+      "rank": 176,
+      "name": "파라다이스",
+      "ticker": "034230",
+      "weight": 0,
+      "value": 211860,
+      "qty": 22
+    },
+    {
+      "rank": 176,
+      "name": "TKG휴켐스",
+      "ticker": "069260",
+      "weight": 0,
+      "value": 116490,
+      "qty": 11
+    },
+    {
+      "rank": 176,
+      "name": "대웅제약",
+      "ticker": "069620",
+      "weight": 0,
+      "value": 190000,
+      "qty": 2
+    },
+    {
+      "rank": 176,
+      "name": "지역난방공사",
+      "ticker": "071320",
+      "weight": 0,
+      "value": 66000,
+      "qty": 1
+    },
+    {
+      "rank": 176,
+      "name": "에스디바이오센서",
+      "ticker": "137310",
+      "weight": 0,
+      "value": 124740,
+      "qty": 18
+    },
+    {
+      "rank": 176,
+      "name": "롯데웰푸드",
+      "ticker": "280360",
+      "weight": 0,
+      "value": 140700,
+      "qty": 1
+    },
+    {
+      "rank": 176,
+      "name": "SK케미칼",
+      "ticker": "285130",
+      "weight": 0,
+      "value": 213000,
+      "qty": 5
+    },
+    {
+      "rank": 176,
+      "name": "HS효성첨단소재",
+      "ticker": "298050",
+      "weight": 0,
+      "value": 181000,
+      "qty": 1
+    },
+    {
+      "rank": 176,
+      "name": "한일시멘트",
+      "ticker": "300720",
+      "weight": 0,
+      "value": 179520,
+      "qty": 11
+    },
+    {
+      "rank": 176,
+      "name": "SK아이이테크놀로지",
+      "ticker": "361610",
+      "weight": 0,
+      "value": 216030,
+      "qty": 19
+    },
+    {
+      "rank": 176,
       "name": "OCI",
       "ticker": "456040",
       "weight": 0,
-      "value": 106000,
+      "value": 106200,
       "qty": 2
     }
   ],
@@ -1616,52 +1624,52 @@
     {
       "rank": 1,
       "name": "IT",
-      "weight": 62.17
+      "weight": 61.64
     },
     {
       "rank": 2,
       "name": "산업재",
-      "weight": 13.61
+      "weight": 13.78
     },
     {
       "rank": 3,
       "name": "금융",
-      "weight": 8.91
+      "weight": 9.01
     },
     {
       "rank": 4,
       "name": "경기소비재",
-      "weight": 4.86
+      "weight": 4.91
     },
     {
       "rank": 5,
       "name": "커뮤니케이션서비스",
-      "weight": 2.88
+      "weight": 2.93
     },
     {
       "rank": 6,
       "name": "헬스케어",
-      "weight": 2.46
+      "weight": 2.49
     },
     {
       "rank": 7,
-      "name": "필수소비재",
-      "weight": 2.09
+      "name": "소재",
+      "weight": 2.13
     },
     {
       "rank": 8,
-      "name": "소재",
-      "weight": 2.06
+      "name": "필수소비재",
+      "weight": 2.12
     },
     {
       "rank": 9,
       "name": "에너지",
-      "weight": 0.61
+      "weight": 0.65
     },
     {
       "rank": 10,
       "name": "유틸리티",
-      "weight": 0.34
+      "weight": 0.35
     }
   ]
 }
