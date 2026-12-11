@@ -1,86 +1,86 @@
 {
   "fundCd": "K55101DU0363",
   "fundNm": "ACE 원자력TOP10",
-  "stdDt": "2026-12-10",
+  "stdDt": "2026-12-11",
   "holdings": [
+    {
+      "rank": 1,
+      "name": "현대건설",
+      "ticker": "000720",
+      "weight": 23.31,
+      "value": 866712000,
+      "qty": 10780
+    },
     {
       "rank": 1,
       "name": "두산에너빌리티",
       "ticker": "034020",
-      "weight": 23.58,
-      "value": 864797800,
+      "weight": 23.31,
+      "value": 866532600,
       "qty": 17348
-    },
-    {
-      "rank": 2,
-      "name": "현대건설",
-      "ticker": "000720",
-      "weight": 23.34,
-      "value": 855932000,
-      "qty": 10780
     },
     {
       "rank": 3,
       "name": "비에이치아이",
       "ticker": "083650",
-      "weight": 9.68,
-      "value": 355039500,
+      "weight": 9.53,
+      "value": 354568000,
       "qty": 9430
     },
     {
       "rank": 4,
       "name": "우리기술",
       "ticker": "032820",
-      "weight": 8.17,
-      "value": 299601890,
+      "weight": 8.27,
+      "value": 307353120,
       "qty": 33701
     },
     {
       "rank": 5,
       "name": "대우건설",
       "ticker": "047040",
-      "weight": 7.39,
-      "value": 270904660,
+      "weight": 7.62,
+      "value": 283323040,
       "qty": 22997
     },
     {
       "rank": 6,
-      "name": "한전기술",
-      "ticker": "052690",
-      "weight": 7.13,
-      "value": 261823200,
-      "qty": 3436
+      "name": "두산",
+      "ticker": "000150",
+      "weight": 7.27,
+      "value": 270633000,
+      "qty": 417
     },
     {
       "rank": 7,
-      "name": "두산",
-      "ticker": "000150",
+      "name": "한전기술",
+      "ticker": "052690",
       "weight": 7.1,
-      "value": 260625000,
-      "qty": 417
+      "value": 264228400,
+      "qty": 3436
     },
     {
       "rank": 8,
       "name": "한국전력",
       "ticker": "015760",
-      "weight": 5.56,
-      "value": 203867600,
+      "weight": 5.58,
+      "value": 207290750,
       "qty": 7607
     },
     {
       "rank": 9,
       "name": "한전KPS",
       "ticker": "051600",
-      "weight": 5.01,
-      "value": 183929500,
+      "weight": 4.95,
+      "value": 184184250,
       "qty": 5095
     },
     {
       "rank": 10,
       "name": "삼성물산",
       "ticker": "028260",
-      "weight": 3.03,
-      "value": 111384500,
+      "weight": 3.06,
+      "value": 114137000,
       "qty": 367
     }
   ],
@@ -88,17 +88,17 @@
     {
       "rank": 1,
       "name": "산업재",
-      "weight": 86.27
+      "weight": 86.16
     },
     {
       "rank": 2,
       "name": "IT",
-      "weight": 8.17
+      "weight": 8.26
     },
     {
       "rank": 3,
       "name": "유틸리티",
-      "weight": 5.56
+      "weight": 5.57
     }
   ]
 }
