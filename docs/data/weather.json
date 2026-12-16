@@ -1,37 +1,31 @@
 {
-  "updatedAt": "2026-12-15T11:54:34.802Z",
+  "updatedAt": "2026-12-16T05:46:00.155Z",
   "location": "중구 을지로1가",
   "current": {
-    "temp": "6.6",
-    "feelsLike": "4.6",
-    "condition": "흐림",
-    "humidity": "58",
-    "wind": "2.7"
+    "temp": "5.6",
+    "feelsLike": "4.2",
+    "condition": "비",
+    "humidity": "91",
+    "wind": "1.9"
   },
   "forecast": [
     {
       "day": "오늘",
-      "condition": "흐림",
-      "low": "2",
-      "high": "9"
+      "condition": "흐리고 한때 비",
+      "low": "4",
+      "high": "7"
     },
     {
       "day": "내일",
-      "condition": "흐림",
-      "low": "4",
-      "high": "6"
-    },
-    {
-      "day": "목",
       "condition": "흐리고 한때 비",
-      "low": "2",
+      "low": "3",
       "high": "5"
     },
     {
       "day": "금",
       "condition": "맑음",
-      "low": "-2",
-      "high": "2"
+      "low": "-1",
+      "high": "3"
     },
     {
       "day": "토",
@@ -68,6 +62,12 @@
       "condition": "구름많음",
       "low": "-1",
       "high": "4"
+    },
+    {
+      "day": "금",
+      "condition": "맑음",
+      "low": "-3",
+      "high": "3"
     }
   ]
 }
