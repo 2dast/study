@@ -1,119 +1,119 @@
 {
   "fundCd": "K55101DU3912",
   "fundNm": "ACE 글로벌브랜드TOP10",
-  "stdDt": "2026-12-18",
+  "stdDt": "2026-12-21",
   "holdings": [
+    {
+      "rank": 1,
+      "name": "NETFLIX",
+      "ticker": "NFLX US",
+      "weight": 10.69,
+      "value": 93634029,
+      "qty": 1157
+    },
     {
       "rank": 1,
       "name": "PROCTER & GAMBLE CO/THE",
       "ticker": "PG US",
-      "weight": 10.99,
-      "value": 94568299,
+      "weight": 10.69,
+      "value": 93617891,
       "qty": 407
     },
     {
-      "rank": 2,
-      "name": "NETFLIX",
-      "ticker": "NFLX US",
-      "weight": 10.78,
-      "value": 92733642,
-      "qty": 1157
-    },
-    {
       "rank": 3,
-      "name": "ELI LILLY & CO",
-      "ticker": "LLY US",
-      "weight": 10.4,
-      "value": 89503836,
-      "qty": 50
+      "name": "TESLA MOTORS",
+      "ticker": "TSLA US",
+      "weight": 10.34,
+      "value": 90569833,
+      "qty": 180
     },
     {
       "rank": 4,
-      "name": "COCA-COLA CO/THE",
-      "ticker": "KO US",
-      "weight": 10.28,
-      "value": 88429798,
-      "qty": 706
+      "name": "ELI LILLY & CO",
+      "ticker": "LLY US",
+      "weight": 10.12,
+      "value": 88649125,
+      "qty": 50
     },
     {
       "rank": 5,
-      "name": "TESLA MOTORS",
-      "ticker": "TSLA US",
-      "weight": 10.23,
-      "value": 88004787,
-      "qty": 180
+      "name": "COCA-COLA CO/THE",
+      "ticker": "KO US",
+      "weight": 10.01,
+      "value": 87658583,
+      "qty": 706
     },
     {
       "rank": 6,
       "name": "APPLE Inc",
       "ticker": "AAPL US",
-      "weight": 10,
-      "value": 86077581,
+      "weight": 9.85,
+      "value": 86215228,
       "qty": 196
     },
     {
       "rank": 7,
       "name": "JPMORGAN CHASE & CO",
       "ticker": "JPM US",
-      "weight": 9.77,
-      "value": 84036740,
+      "weight": 9.84,
+      "value": 86163738,
       "qty": 214
     },
     {
       "rank": 8,
       "name": "Cie Financiere Richemont SA",
       "ticker": "CFR SW",
-      "weight": 9.71,
-      "value": 83528115,
+      "weight": 9.66,
+      "value": 84595502,
       "qty": 333
     },
     {
-      "rank": 9,
-      "name": "MICROSOFT",
-      "ticker": "MSFT US",
-      "weight": 8.97,
-      "value": 77233800,
-      "qty": 136
+      "rank": 8,
+      "name": "NVIDIA Corp",
+      "ticker": "NVDA US",
+      "weight": 9.66,
+      "value": 84616666,
+      "qty": 459
     },
     {
       "rank": 10,
-      "name": "NVIDIA Corp",
-      "ticker": "NVDA US",
-      "weight": 8.84,
-      "value": 76096207,
-      "qty": 459
+      "name": "MICROSOFT",
+      "ticker": "MSFT US",
+      "weight": 9.13,
+      "value": 79926318,
+      "qty": 136
     }
   ],
   "sectors": [
     {
       "rank": 1,
       "name": "IT",
-      "weight": 27.83
+      "weight": 28.64
     },
     {
       "rank": 2,
       "name": "필수소비재",
-      "weight": 21.27
+      "weight": 20.7
     },
     {
       "rank": 3,
       "name": "경기소비재",
-      "weight": 19.94
+      "weight": 20
     },
     {
       "rank": 4,
       "name": "커뮤니케이션서비스",
-      "weight": 10.78
+      "weight": 10.69
     },
     {
       "rank": 5,
       "name": "헬스케어",
-      "weight": 10.4
+      "weight": 10.12
     },
     {
       "rank": 6,
       "name": "금융",
-      "weight": 9.77
+      "weight": 9.84
     }
   ]
 }
