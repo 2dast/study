@@ -1,104 +1,104 @@
 {
   "fundCd": "K55101E54012",
   "fundNm": "ACE 미국주식베스트셀러",
-  "stdDt": "2026-12-21",
+  "stdDt": "2026-12-22",
   "holdings": [
     {
       "rank": 1,
-      "name": "ALPHABET INC-CL A",
-      "ticker": "GOOGL US",
-      "weight": 19.53,
-      "value": 160686648,
-      "qty": 429
+      "name": "NVIDIA Corp",
+      "ticker": "NVDA US",
+      "weight": 21.1,
+      "value": 174802059,
+      "qty": 929
     },
     {
       "rank": 2,
-      "name": "Space Exploration Technologies Corp",
-      "ticker": "SPCX US",
-      "weight": 18.81,
-      "value": 154790324,
-      "qty": 759
+      "name": "ALPHABET INC-CL A",
+      "ticker": "GOOGL US",
+      "weight": 17.58,
+      "value": 145662804,
+      "qty": 387
     },
     {
       "rank": 3,
-      "name": "BROADCOM LTD",
-      "ticker": "AVGO US",
-      "weight": 17.33,
-      "value": 142641058,
-      "qty": 274
+      "name": "Space Exploration Technologies Corp",
+      "ticker": "SPCX US",
+      "weight": 15.41,
+      "value": 127627931,
+      "qty": 622
     },
     {
       "rank": 4,
-      "name": "IREN Ltd",
-      "ticker": "IREN US",
-      "weight": 11.92,
-      "value": 98131436,
-      "qty": 5560
+      "name": "ADVANCED MICRO DEVICES",
+      "ticker": "AMD US",
+      "weight": 14.52,
+      "value": 120262210,
+      "qty": 176
     },
     {
       "rank": 5,
-      "name": "Amazon.com Inc",
-      "ticker": "AMZN US",
-      "weight": 11.43,
-      "value": 94075829,
-      "qty": 271
+      "name": "TAIWAN SEMICONDUCTOR-SP ADR",
+      "ticker": "TSM US",
+      "weight": 11.77,
+      "value": 97454880,
+      "qty": 206
     },
     {
       "rank": 6,
       "name": "Palantir Technologies Inc",
       "ticker": "PLTR US",
-      "weight": 4.91,
-      "value": 40402591,
-      "qty": 155
+      "weight": 4.1,
+      "value": 34019503,
+      "qty": 125
     },
     {
       "rank": 7,
-      "name": "MICRON TECH",
-      "ticker": "MU US",
-      "weight": 4.75,
-      "value": 39117399,
-      "qty": 34
-    },
-    {
-      "rank": 8,
-      "name": "TAIWAN SEMICONDUCTOR-SP ADR",
-      "ticker": "TSM US",
-      "weight": 3.89,
-      "value": 32012289,
-      "qty": 67
-    },
-    {
-      "rank": 9,
       "name": "TESLA MOTORS",
       "ticker": "TSLA US",
-      "weight": 3.85,
-      "value": 31699441,
+      "weight": 3.98,
+      "value": 33016592,
       "qty": 63
     },
     {
+      "rank": 8,
+      "name": "PALO ALTO NETWORKS INC",
+      "ticker": "PANW US",
+      "weight": 3.91,
+      "value": 32473919,
+      "qty": 50
+    },
+    {
+      "rank": 9,
+      "name": "Amazon.com Inc",
+      "ticker": "AMZN US",
+      "weight": 3.86,
+      "value": 32055651,
+      "qty": 91
+    },
+    {
       "rank": 10,
-      "name": "NVIDIA Corp",
-      "ticker": "NVDA US",
-      "weight": 3.58,
-      "value": 29496005,
-      "qty": 160
+      "name": "MICRON TECH",
+      "ticker": "MU US",
+      "weight": 3.76,
+      "value": 31157814,
+      "qty": 29
     }
   ],
   "sectors": [
     {
       "rank": 1,
       "name": "IT",
-      "weight": 46.39
+      "weight": 59.16
     },
     {
       "rank": 2,
       "name": "커뮤니케이션서비스",
-      "weight": 38.33
+      "weight": 32.98
     },
     {
       "rank": 3,
       "name": "경기소비재",
-      "weight": 15.28
+      "weight": 7.85
     }
   ]
 }
