@@ -1,31 +1,31 @@
 {
   "fundCd": "K55101B26297",
   "fundNm": "ACE 중국본토CSI300레버리지(합성)",
-  "stdDt": "2026-12-29",
+  "stdDt": "2026-12-30",
   "holdings": [
     {
       "rank": 1,
-      "name": "CHINAAMC CSI 300 IDX ETF-HKD",
-      "ticker": "HK0000123577",
-      "weight": 83.94,
-      "value": 42841298,
-      "qty": 5266.67
+      "name": "스왑(NH투자증권)",
+      "ticker": "SWAP00000004",
+      "weight": 108.26,
+      "value": -41792209,
+      "qty": -41792209
     },
     {
       "rank": 2,
-      "name": "스왑(NH투자증권)",
-      "ticker": "SWAP00000004",
-      "weight": 79.39,
-      "value": -40493226,
-      "qty": -40493226
+      "name": "스왑(키움증권)",
+      "ticker": "SWAP00000011",
+      "weight": 50,
+      "value": -19313823,
+      "qty": -19313823
     },
     {
       "rank": 3,
-      "name": "스왑(키움증권)",
-      "ticker": "SWAP00000011",
-      "weight": 36.67,
-      "value": -18713001,
-      "qty": -18713001
+      "name": "CHINAAMC CSI 300 IDX ETF-HKD",
+      "ticker": "HK0000123577",
+      "weight": 41.74,
+      "value": 16117560,
+      "qty": 2000
     }
   ],
   "sectors": []

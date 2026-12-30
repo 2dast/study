@@ -1,70 +1,70 @@
 {
   "fundCd": "K55101DU8887",
   "fundNm": "ACE 미국S&P500미국채혼합50액티브",
-  "stdDt": "2026-12-29",
+  "stdDt": "2026-12-30",
   "holdings": [
     {
       "rank": 1,
       "name": "ACE 미국S&P500",
       "ticker": "360200",
-      "weight": 25.95,
-      "value": 347480000,
-      "qty": 14000
+      "weight": 25.94,
+      "value": 347035210,
+      "qty": 13999
     },
     {
       "rank": 2,
       "name": "USD현금",
       "ticker": "USDZZ0000001",
-      "weight": 4.61,
-      "value": 61712544,
-      "qty": 46198.94
+      "weight": 4.74,
+      "value": 63462600,
+      "qty": 47705.48
     },
     {
       "rank": 3,
       "name": "State Street SPDR S&P 500 ETF Trust",
       "ticker": "US78462F1030",
-      "weight": 2.12,
-      "value": 28418089,
-      "qty": 28.74
+      "weight": 2.11,
+      "value": 28247823,
+      "qty": 28.75
     },
     {
       "rank": 4,
       "name": "APPLE Inc",
       "ticker": "AAPL US",
-      "weight": 1.65,
-      "value": 22048370,
+      "weight": 1.63,
+      "value": 21836262,
       "qty": 47.75
     },
     {
       "rank": 5,
       "name": "MICROSOFT",
       "ticker": "MSFT US",
-      "weight": 1.14,
-      "value": 15209114,
+      "weight": 1.12,
+      "value": 15052360,
       "qty": 24.4
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "NVIDIA Corp",
       "ticker": "NVDA US",
       "weight": 1.12,
-      "value": 15003061,
+      "value": 14943394,
       "qty": 79.19
     },
     {
       "rank": 7,
       "name": "원화현금",
       "ticker": "010010",
-      "weight": 0.92,
-      "value": -12341383,
-      "qty": -12341383
+      "weight": 1.06,
+      "value": -14167886,
+      "qty": -14167886
     },
     {
       "rank": 8,
       "name": "Amazon.com Inc",
       "ticker": "AMZN US",
       "weight": 0.88,
-      "value": 11842146,
+      "value": 11786076,
       "qty": 32.33
     },
     {
@@ -72,7 +72,7 @@
       "name": "T 4 12/15/27",
       "ticker": "US91282CMB45",
       "weight": 0.88,
-      "value": 11799441,
+      "value": 11748158,
       "qty": 8896.03
     },
     {
@@ -80,7 +80,7 @@
       "name": "B 01/19/27",
       "ticker": "US912797WQ64",
       "weight": 0.85,
-      "value": 11424937,
+      "value": 11379266,
       "qty": 8574.49
     },
     {
@@ -88,7 +88,7 @@
       "name": "T 4 1/8 07/31/28",
       "ticker": "US91282CHQ78",
       "weight": 0.79,
-      "value": 10621172,
+      "value": 10573623,
       "qty": 8038.59
     },
     {
@@ -96,39 +96,39 @@
       "name": "T 3 7/8 12/31/27",
       "ticker": "US91282CGC91",
       "weight": 0.76,
-      "value": 10217547,
+      "value": 10173455,
       "qty": 7717.04
     },
     {
-      "rank": 12,
-      "name": "T 4 02/29/28",
-      "ticker": "US91282CGP05",
-      "weight": 0.76,
-      "value": 10128356,
-      "qty": 7652.73
-    },
-    {
-      "rank": 14,
+      "rank": 13,
       "name": "T 0 5/8 11/30/27",
       "ticker": "US91282CAY75",
       "weight": 0.75,
-      "value": 10065907,
+      "value": 10023930,
       "qty": 7824.22
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "T 4 1/2 04/15/27",
       "ticker": "US91282CKJ98",
       "weight": 0.75,
-      "value": 10024030,
+      "value": 9982291,
       "qty": 7502.68
+    },
+    {
+      "rank": 13,
+      "name": "T 4 02/29/28",
+      "ticker": "US91282CGP05",
+      "weight": 0.75,
+      "value": 10084698,
+      "qty": 7652.73
     },
     {
       "rank": 16,
       "name": "T 4 1/4 01/15/28",
       "ticker": "US91282CMF58",
       "weight": 0.74,
-      "value": 9966457,
+      "value": 9923998,
       "qty": 7502.68
     },
     {
@@ -136,31 +136,31 @@
       "name": "T 2 1/4 11/15/27",
       "ticker": "US9128283F58",
       "weight": 0.73,
-      "value": 9808298,
+      "value": 9767794,
       "qty": 7502.68
     },
     {
-      "rank": 17,
-      "name": "T 3 7/8 03/31/27",
-      "ticker": "US91282CMV09",
-      "weight": 0.73,
-      "value": 9721738,
-      "qty": 7288.32
-    },
-    {
-      "rank": 17,
+      "rank": 18,
       "name": "T 0 3/4 01/31/28",
       "ticker": "US91282CBJ99",
-      "weight": 0.73,
-      "value": 9733106,
+      "weight": 0.72,
+      "value": 9693164,
       "qty": 7609.86
+    },
+    {
+      "rank": 18,
+      "name": "T 3 7/8 03/31/27",
+      "ticker": "US91282CMV09",
+      "weight": 0.72,
+      "value": 9681550,
+      "qty": 7288.32
     },
     {
       "rank": 20,
       "name": "T 3.25 06/30/27",
       "ticker": "US91282CEW73",
       "weight": 0.7,
-      "value": 9388550,
+      "value": 9349015,
       "qty": 7073.95
     },
     {
@@ -168,7 +168,7 @@
       "name": "T 3 3/4 05/15/28",
       "ticker": "US91282CND91",
       "weight": 0.68,
-      "value": 9172310,
+      "value": 9132057,
       "qty": 6966.77
     },
     {
@@ -176,7 +176,7 @@
       "name": "T 4 3/8 07/15/27",
       "ticker": "US91282CKZ31",
       "weight": 0.67,
-      "value": 9011560,
+      "value": 8974922,
       "qty": 6752.41
     },
     {
@@ -184,7 +184,7 @@
       "name": "EIBKOR 5 1/8 09/18/28",
       "ticker": "US302154DY27",
       "weight": 0.64,
-      "value": 8603380,
+      "value": 8563779,
       "qty": 6430.87
     },
     {
@@ -192,95 +192,95 @@
       "name": "T 3 7/8 07/31/27",
       "ticker": "US91282CNP22",
       "weight": 0.64,
-      "value": 8550469,
+      "value": 8514837,
       "qty": 6430.87
     },
     {
-      "rank": 23,
-      "name": "T 4 3/8 08/31/28",
-      "ticker": "US91282CHX20",
-      "weight": 0.64,
-      "value": 8525062,
-      "qty": 6430.87
-    },
-    {
-      "rank": 26,
-      "name": "T 3 1/2 10/31/27",
-      "ticker": "US91282CPE56",
-      "weight": 0.63,
-      "value": 8501899,
-      "qty": 6430.87
-    },
-    {
-      "rank": 27,
+      "rank": 25,
       "name": "BROADCOM LTD",
       "ticker": "AVGO US",
-      "weight": 0.62,
-      "value": 8349527,
+      "weight": 0.63,
+      "value": 8434957,
       "qty": 15.69
     },
     {
-      "rank": 27,
+      "rank": 25,
+      "name": "T 3 1/2 10/31/27",
+      "ticker": "US91282CPE56",
+      "weight": 0.63,
+      "value": 8466295,
+      "qty": 6430.87
+    },
+    {
+      "rank": 25,
+      "name": "T 4 3/8 08/31/28",
+      "ticker": "US91282CHX20",
+      "weight": 0.63,
+      "value": 8486728,
+      "qty": 6430.87
+    },
+    {
+      "rank": 28,
       "name": "T 2 7/8 08/15/28",
       "ticker": "US9128284V99",
       "weight": 0.62,
-      "value": 8325974,
+      "value": 8289032,
       "qty": 6430.87
     },
     {
-      "rank": 27,
+      "rank": 29,
       "name": "T 2 3/4 02/15/28",
       "ticker": "US9128283W81",
-      "weight": 0.62,
-      "value": 8256820,
+      "weight": 0.61,
+      "value": 8221905,
       "qty": 6323.69
     },
     {
-      "rank": 30,
-      "name": "T 1 1/4 03/31/28",
-      "ticker": "US91282CBS98",
-      "weight": 0.61,
-      "value": 8220433,
-      "qty": 6430.87
-    },
-    {
-      "rank": 30,
+      "rank": 29,
       "name": "T 3 7/8 03/15/28",
       "ticker": "US91282CMS79",
       "weight": 0.61,
-      "value": 8213406,
+      "value": 8177699,
       "qty": 6216.51
     },
     {
-      "rank": 32,
-      "name": "T 2 1/4 02/15/27",
-      "ticker": "US912828V988",
-      "weight": 0.59,
-      "value": 7852727,
-      "qty": 5894.96
+      "rank": 29,
+      "name": "T 1 1/4 03/31/28",
+      "ticker": "US91282CBS98",
+      "weight": 0.61,
+      "value": 8185774,
+      "qty": 6430.87
     },
     {
       "rank": 32,
       "name": "T 4 1/4 03/15/27",
       "ticker": "US91282CKE02",
       "weight": 0.59,
-      "value": 7873245,
+      "value": 7841120,
+      "qty": 5894.96
+    },
+    {
+      "rank": 33,
+      "name": "T 2 1/4 02/15/27",
+      "ticker": "US912828V988",
+      "weight": 0.58,
+      "value": 7820647,
       "qty": 5894.96
     },
     {
       "rank": 34,
-      "name": "ALPHABET INC-CL A",
-      "ticker": "GOOGL US",
+      "name": "T 2.75 04/30/27",
+      "ticker": "US91282CEN74",
       "weight": 0.57,
-      "value": 7571058,
-      "qty": 19.35
+      "value": 7654825,
+      "qty": 5787.78
     },
     {
       "rank": 34,
       "name": "T 3 5/8 08/31/27",
       "ticker": "US91282CNV99",
       "weight": 0.57,
-      "value": 7678859,
+      "value": 7646883,
       "qty": 5787.78
     },
     {
@@ -288,135 +288,135 @@
       "name": "T 3 3/4 04/15/28",
       "ticker": "US91282CMW81",
       "weight": 0.57,
-      "value": 7626255,
+      "value": 7593498,
       "qty": 5787.78
     },
     {
-      "rank": 34,
-      "name": "T 2.75 04/30/27",
-      "ticker": "US91282CEN74",
-      "weight": 0.57,
-      "value": 7685177,
-      "qty": 5787.78
-    },
-    {
-      "rank": 38,
-      "name": "Meta Platforms Inc-CL A",
-      "ticker": "META US",
-      "weight": 0.54,
-      "value": 7165978,
-      "qty": 7.28
+      "rank": 37,
+      "name": "ALPHABET INC-CL A",
+      "ticker": "GOOGL US",
+      "weight": 0.56,
+      "value": 7469097,
+      "qty": 19.35
     },
     {
       "rank": 38,
       "name": "INDKOR 5 3/8 10/04/28",
       "ticker": "US45604HAN70",
       "weight": 0.54,
-      "value": 7197223,
+      "value": 7164849,
       "qty": 5359.06
     },
     {
-      "rank": 40,
-      "name": "KORGAS 3 7/8 07/13/27",
-      "ticker": "US50066CAT62",
+      "rank": 39,
+      "name": "Meta Platforms Inc-CL A",
+      "ticker": "META US",
       "weight": 0.53,
-      "value": 7118985,
-      "qty": 5359.06
+      "value": 7061127,
+      "qty": 7.28
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "KOLAHO 4 1/4 10/22/27",
       "ticker": "XS2917896685",
       "weight": 0.53,
-      "value": 7113909,
+      "value": 7083967,
       "qty": 5359.06
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "SHINFN 5 07/24/28",
       "ticker": "USY7749XBA82",
       "weight": 0.53,
-      "value": 7117489,
+      "value": 7085576,
       "qty": 5359.06
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "KOROIL 4 1/8 09/30/27",
       "ticker": "USY4938AAM19",
       "weight": 0.53,
-      "value": 7109848,
+      "value": 7080202,
       "qty": 5359.06
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "KOHNPW 5 07/18/28",
       "ticker": "USY4899GGB33",
       "weight": 0.53,
-      "value": 7136818,
+      "value": 7104693,
       "qty": 5359.06
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "KHFC 4.125 03/12/28 REGS",
       "ticker": "USY4841PAA04",
       "weight": 0.53,
-      "value": 7082932,
+      "value": 7051906,
       "qty": 5359.06
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "KHFC 4.625 02/24/28 REGS",
       "ticker": "USY4841MWD73",
       "weight": 0.53,
-      "value": 7128977,
+      "value": 7097935,
       "qty": 5359.06
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "T 3 1/2 09/30/27",
       "ticker": "US91282CPB18",
       "weight": 0.53,
-      "value": 7096357,
+      "value": 7066952,
       "qty": 5359.06
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "T 3 7/8 10/15/27",
       "ticker": "US91282CLQ23",
       "weight": 0.53,
-      "value": 7111892,
+      "value": 7081971,
       "qty": 5359.06
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "T 3 3/4 08/15/27",
       "ticker": "US91282CLG41",
       "weight": 0.53,
-      "value": 7117342,
+      "value": 7087944,
       "qty": 5359.06
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "T 4 5/8 06/15/27",
       "ticker": "US91282CKV27",
       "weight": 0.53,
-      "value": 7160729,
+      "value": 7130594,
       "qty": 5359.06
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "T 2.625 05/31/27",
       "ticker": "US91282CET45",
       "weight": 0.53,
-      "value": 7100097,
+      "value": 7071063,
       "qty": 5359.06
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "T 2 3/8 05/15/27",
       "ticker": "US912828X885",
       "weight": 0.53,
-      "value": 7099670,
+      "value": 7070744,
+      "qty": 5359.06
+    },
+    {
+      "rank": 39,
+      "name": "KORGAS 3 7/8 07/13/27",
+      "ticker": "US50066CAT62",
+      "weight": 0.53,
+      "value": 7089581,
       "qty": 5359.06
     },
     {
@@ -424,7 +424,7 @@
       "name": "AMZN 3.9 11/20/28",
       "ticker": "US023135CS30",
       "weight": 0.52,
-      "value": 7006244,
+      "value": 6976106,
       "qty": 5359.06
     },
     {
@@ -432,7 +432,7 @@
       "name": "T 1 1/4 05/31/28",
       "ticker": "US91282CCE93",
       "weight": 0.51,
-      "value": 6809561,
+      "value": 6779993,
       "qty": 5359.06
     },
     {
@@ -440,7 +440,7 @@
       "name": "KRA 5 07/15/27",
       "ticker": "USU5010CAA54",
       "weight": 0.51,
-      "value": 6867240,
+      "value": 6838832,
       "qty": 5144.69
     },
     {
@@ -448,39 +448,39 @@
       "name": "T 3 3/8 09/15/27",
       "ticker": "US91282CLL36",
       "weight": 0.51,
-      "value": 6809614,
+      "value": 6781310,
       "qty": 5144.69
-    },
-    {
-      "rank": 57,
-      "name": "T 4 06/30/28",
-      "ticker": "US91282CHK09",
-      "weight": 0.48,
-      "value": 6365314,
-      "qty": 4823.15
-    },
-    {
-      "rank": 57,
-      "name": "KORAIL 4 3/8 05/27/28",
-      "ticker": "XS3056037321",
-      "weight": 0.48,
-      "value": 6370670,
-      "qty": 4823.15
     },
     {
       "rank": 57,
       "name": "KDB 4 3/4 06/26/27",
       "ticker": "XS2846982234",
       "weight": 0.48,
-      "value": 6436953,
+      "value": 6410077,
       "qty": 4823.15
     },
     {
-      "rank": 60,
+      "rank": 58,
+      "name": "T 4 06/30/28",
+      "ticker": "US91282CHK09",
+      "weight": 0.47,
+      "value": 6336870,
+      "qty": 4823.15
+    },
+    {
+      "rank": 58,
+      "name": "KORAIL 4 3/8 05/27/28",
+      "ticker": "XS3056037321",
+      "weight": 0.47,
+      "value": 6342005,
+      "qty": 4823.15
+    },
+    {
+      "rank": 58,
       "name": "T 3 7/8 07/15/28",
       "ticker": "US91282CNM90",
       "weight": 0.47,
-      "value": 6350313,
+      "value": 6321904,
       "qty": 4823.15
     },
     {
@@ -488,7 +488,7 @@
       "name": "T 1 1/4 04/30/28",
       "ticker": "US91282CBZ32",
       "weight": 0.46,
-      "value": 6146282,
+      "value": 6120470,
       "qty": 4823.15
     },
     {
@@ -496,79 +496,79 @@
       "name": "ALPHABET INC-CL C",
       "ticker": "GOOG US",
       "weight": 0.45,
-      "value": 6092161,
+      "value": 5994910,
       "qty": 15.77
-    },
-    {
-      "rank": 63,
-      "name": "EIBKOR 4.25 09/15/27",
-      "ticker": "US302154DR75",
-      "weight": 0.43,
-      "value": 5698629,
-      "qty": 4287.25
     },
     {
       "rank": 63,
       "name": "KOBCOP 5 3/8 05/02/27",
       "ticker": "XS2803406698",
       "weight": 0.43,
-      "value": 5732866,
+      "value": 5708942,
       "qty": 4287.25
     },
     {
-      "rank": 63,
-      "name": "KOEWPW 4 7/8 07/12/28",
-      "ticker": "XS2643259786",
-      "weight": 0.43,
-      "value": 5692925,
-      "qty": 4287.25
-    },
-    {
-      "rank": 63,
-      "name": "CITNAT 2 3/8 02/15/27",
-      "ticker": "US50050HAR75",
-      "weight": 0.43,
-      "value": 5708113,
-      "qty": 4287.25
-    },
-    {
-      "rank": 67,
-      "name": "KDB 4 3/8 02/15/28",
-      "ticker": "US500630DW55",
+      "rank": 64,
+      "name": "EIBKOR 4.25 09/15/27",
+      "ticker": "US302154DR75",
       "weight": 0.42,
-      "value": 5686527,
+      "value": 5674594,
       "qty": 4287.25
     },
     {
-      "rank": 67,
+      "rank": 64,
       "name": "MOMPER 4 1/8 10/22/28",
       "ticker": "XS3202735364",
       "weight": 0.42,
-      "value": 5596387,
+      "value": 5570418,
       "qty": 4287.25
     },
     {
-      "rank": 67,
+      "rank": 64,
+      "name": "KOEWPW 4 7/8 07/12/28",
+      "ticker": "XS2643259786",
+      "weight": 0.42,
+      "value": 5667516,
+      "qty": 4287.25
+    },
+    {
+      "rank": 64,
       "name": "KOREAT 4 1/8 02/02/28",
       "ticker": "USY49915BC76",
       "weight": 0.42,
-      "value": 5661227,
+      "value": 5636627,
       "qty": 4287.25
     },
     {
-      "rank": 67,
+      "rank": 64,
       "name": "KOROIL 4.625 03/31/28 REGS",
       "ticker": "USY4938AAQ23",
       "weight": 0.42,
-      "value": 5687449,
+      "value": 5662435,
+      "qty": 4287.25
+    },
+    {
+      "rank": 64,
+      "name": "KDB 4 3/8 02/15/28",
+      "ticker": "US500630DW55",
+      "weight": 0.42,
+      "value": 5661623,
+      "qty": 4287.25
+    },
+    {
+      "rank": 64,
+      "name": "CITNAT 2 3/8 02/15/27",
+      "ticker": "US50050HAR75",
+      "weight": 0.42,
+      "value": 5684837,
       "qty": 4287.25
     },
     {
       "rank": 71,
       "name": "KORELE 4 7/8 01/31/27",
       "ticker": "USY4907LAJ18",
-      "weight": 0.4,
-      "value": 5296700,
+      "weight": 0.39,
+      "value": 5274785,
       "qty": 3965.7
     },
     {
@@ -576,7 +576,7 @@
       "name": "KOROIL 4 09/29/28 REGS",
       "ticker": "USY4938AAT61",
       "weight": 0.37,
-      "value": 4907542,
+      "value": 4885752,
       "qty": 3751.34
     },
     {
@@ -584,7 +584,7 @@
       "name": "SHINCA 2 1/2 01/27/27",
       "ticker": "XS2427995001",
       "weight": 0.37,
-      "value": 5000781,
+      "value": 4980284,
       "qty": 3751.34
     },
     {
@@ -592,7 +592,7 @@
       "name": "BERKSHIRE HATHWAY CL B ORD.",
       "ticker": "BRK/B US",
       "weight": 0.36,
-      "value": 4766386,
+      "value": 4757662,
       "qty": 6.07
     },
     {
@@ -600,7 +600,7 @@
       "name": "TESLA MOTORS",
       "ticker": "TSLA US",
       "weight": 0.36,
-      "value": 4872905,
+      "value": 4758009,
       "qty": 9.27
     },
     {
@@ -608,7 +608,7 @@
       "name": "ELI LILLY & CO",
       "ticker": "LLY US",
       "weight": 0.35,
-      "value": 4742090,
+      "value": 4710075,
       "qty": 2.63
     },
     {
@@ -616,7 +616,7 @@
       "name": "KTGC 5 05/02/28",
       "ticker": "XS3037681908",
       "weight": 0.34,
-      "value": 4563573,
+      "value": 4543160,
       "qty": 3429.8
     },
     {
@@ -624,7 +624,7 @@
       "name": "HYNMTR 4.3 09/24/27",
       "ticker": "US44891CDF77",
       "weight": 0.32,
-      "value": 4266785,
+      "value": 4249523,
       "qty": 3215.43
     },
     {
@@ -632,15 +632,7 @@
       "name": "NHSECS 4 5/8 07/10/28",
       "ticker": "XS3109629702",
       "weight": 0.32,
-      "value": 4239415,
-      "qty": 3215.43
-    },
-    {
-      "rank": 78,
-      "name": "LOTCOR 4 3/8 07/14/28",
-      "ticker": "XS3108588032",
-      "weight": 0.32,
-      "value": 4230825,
+      "value": 4220257,
       "qty": 3215.43
     },
     {
@@ -648,7 +640,7 @@
       "name": "KORWAT 4 3/8 05/21/27",
       "ticker": "XS3037640037",
       "weight": 0.32,
-      "value": 4283149,
+      "value": 4265207,
       "qty": 3215.43
     },
     {
@@ -656,7 +648,7 @@
       "name": "SKBTAM 4 7/8 01/23/27",
       "ticker": "XS2747557416",
       "weight": 0.32,
-      "value": 4294236,
+      "value": 4276581,
       "qty": 3215.43
     },
     {
@@ -664,7 +656,7 @@
       "name": "SKM 6 5/8 07/20/27",
       "ticker": "USY4935NAS37",
       "weight": 0.32,
-      "value": 4328993,
+      "value": 4310411,
       "qty": 3215.43
     },
     {
@@ -672,7 +664,7 @@
       "name": "KORELE 4 06/14/27",
       "ticker": "USY4907LAD48",
       "weight": 0.32,
-      "value": 4276470,
+      "value": 4258942,
       "qty": 3215.43
     },
     {
@@ -680,7 +672,7 @@
       "name": "HIGHWY 5 05/14/27",
       "ticker": "USY4872AMX28",
       "weight": 0.32,
-      "value": 4295638,
+      "value": 4277805,
       "qty": 3215.43
     },
     {
@@ -688,7 +680,7 @@
       "name": "HYUCAP 5 1/8 02/05/27",
       "ticker": "USY3815NBG52",
       "weight": 0.32,
-      "value": 4295037,
+      "value": 4277140,
       "qty": 3215.43
     },
     {
@@ -696,7 +688,7 @@
       "name": "HWQCUS 5 07/27/28",
       "ticker": "USU3822UAA89",
       "weight": 0.32,
-      "value": 4274573,
+      "value": 4255523,
       "qty": 3215.43
     },
     {
@@ -704,7 +696,7 @@
       "name": "TD 4.693 09/15/27",
       "ticker": "US89115A2H42",
       "weight": 0.32,
-      "value": 4286315,
+      "value": 4268653,
       "qty": 3215.43
     },
     {
@@ -712,7 +704,7 @@
       "name": "NACF 4 1/4 07/06/27",
       "ticker": "US65540KAJ43",
       "weight": 0.32,
-      "value": 4277578,
+      "value": 4259580,
       "qty": 3215.43
     },
     {
@@ -720,23 +712,31 @@
       "name": "KDB 5 3/8 10/23/28",
       "ticker": "US500630EA27",
       "weight": 0.32,
-      "value": 4319669,
+      "value": 4299902,
       "qty": 3215.43
     },
     {
-      "rank": 91,
+      "rank": 90,
       "name": "LGELEC 5 5/8 04/24/27",
       "ticker": "USY5S80VAA44",
       "weight": 0.31,
-      "value": 4157690,
+      "value": 4140292,
       "qty": 3108.25
+    },
+    {
+      "rank": 90,
+      "name": "LOTCOR 4 3/8 07/14/28",
+      "ticker": "XS3108588032",
+      "weight": 0.31,
+      "value": 4211929,
+      "qty": 3215.43
     },
     {
       "rank": 92,
       "name": "EIBKOR 1 3/4 10/19/28",
       "ticker": "US30217G2C30",
       "weight": 0.3,
-      "value": 4053030,
+      "value": 4034680,
       "qty": 3215.43
     },
     {
@@ -744,7 +744,7 @@
       "name": "MICRON TECH",
       "ticker": "MU US",
       "weight": 0.28,
-      "value": 3777517,
+      "value": 3693028,
       "qty": 3.72
     },
     {
@@ -752,7 +752,7 @@
       "name": "KOREAT 1 3/8 01/21/27",
       "ticker": "XS2357433536",
       "weight": 0.28,
-      "value": 3714138,
+      "value": 3698952,
       "qty": 2786.71
     },
     {
@@ -760,7 +760,7 @@
       "name": "JPMORGAN CHASE & CO",
       "ticker": "JPM US",
       "weight": 0.27,
-      "value": 3632567,
+      "value": 3616682,
       "qty": 8.73
     },
     {
@@ -768,7 +768,7 @@
       "name": "HYUNHI 3.179 03/28/27",
       "ticker": "XS2454246989",
       "weight": 0.27,
-      "value": 3561135,
+      "value": 3546154,
       "qty": 2679.53
     },
     {
@@ -776,7 +776,7 @@
       "name": "ADVANCED MICRO DEVICES",
       "ticker": "AMD US",
       "weight": 0.26,
-      "value": 3463901,
+      "value": 3471365,
       "qty": 5.39
     },
     {
@@ -784,7 +784,7 @@
       "name": "CITNAT 5 3/8 05/08/27",
       "ticker": "US50050HAW60",
       "weight": 0.26,
-      "value": 3440152,
+      "value": 3425801,
       "qty": 2572.35
     },
     {
@@ -792,7 +792,7 @@
       "name": "KORGAS 3 1/8 07/20/27",
       "ticker": "US50066CAN92",
       "weight": 0.25,
-      "value": 3318193,
+      "value": 3304372,
       "qty": 2509.11
     },
     {
@@ -800,127 +800,127 @@
       "name": "VISA INC-CLASS A SHARES",
       "ticker": "V US",
       "weight": 0.25,
-      "value": 3388677,
+      "value": 3372235,
       "qty": 5.67
     },
     {
       "rank": 101,
       "name": "EXXON MOBIL CORP",
       "ticker": "XOM US",
-      "weight": 0.21,
-      "value": 2866819,
+      "weight": 0.22,
+      "value": 2877119,
       "qty": 13.4
     },
     {
-      "rank": 101,
-      "name": "DAESEC 5 1/2 07/31/27",
-      "ticker": "XS2861753924",
-      "weight": 0.21,
-      "value": 2865705,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
-      "name": "KOCRGF 5.357 05/29/27",
-      "ticker": "XS2826568250",
-      "weight": 0.21,
-      "value": 2866065,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
-      "name": "DAESEC 5 7/8 01/26/27",
-      "ticker": "XS2739009939",
-      "weight": 0.21,
-      "value": 2864609,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
-      "name": "KOMIPW 3 5/8 04/21/27",
-      "ticker": "XS2463548045",
-      "weight": 0.21,
-      "value": 2850984,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
-      "name": "KORELE 4.75 02/13/28 REGS",
-      "ticker": "USY4907LAL63",
-      "weight": 0.21,
-      "value": 2851371,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
-      "name": "KOHNPW 4 1/4 07/27/27",
-      "ticker": "USY4899GFA68",
-      "weight": 0.21,
-      "value": 2851892,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
-      "name": "KHFC 4 7/8 08/27/27",
-      "ticker": "USY4841M6A22",
-      "weight": 0.21,
-      "value": 2862178,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
-      "name": "HYUCAP 2 1/2 01/24/27",
-      "ticker": "USY3815NBF79",
-      "weight": 0.21,
-      "value": 2858077,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
-      "name": "HWFPCO 4 3/4 04/30/28",
-      "ticker": "USU3790AAA08",
-      "weight": 0.21,
-      "value": 2843864,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
-      "name": "TD 3.913 01/13/28",
-      "ticker": "US89115KAK60",
-      "weight": 0.21,
-      "value": 2827568,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
-      "name": "TD 4.574 06/02/28",
-      "ticker": "US89115KAD28",
-      "weight": 0.21,
-      "value": 2835809,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
-      "name": "MUFG 3.677 02/22/27",
-      "ticker": "US606822AN45",
-      "weight": 0.21,
-      "value": 2858224,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
-      "name": "KORGAS 4.875 07/05/28 REGS",
-      "ticker": "US50066CAU36",
-      "weight": 0.21,
-      "value": 2851558,
-      "qty": 2143.62
-    },
-    {
-      "rank": 101,
+      "rank": 102,
       "name": "HYNMTR 4.9 06/23/28",
       "ticker": "US44891CDV28",
       "weight": 0.21,
-      "value": 2834447,
+      "value": 2821898,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "DAESEC 5 1/2 07/31/27",
+      "ticker": "XS2861753924",
+      "weight": 0.21,
+      "value": 2853426,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "KOCRGF 5.357 05/29/27",
+      "ticker": "XS2826568250",
+      "weight": 0.21,
+      "value": 2853932,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "DAESEC 5 7/8 01/26/27",
+      "ticker": "XS2739009939",
+      "weight": 0.21,
+      "value": 2852735,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "KOMIPW 3 5/8 04/21/27",
+      "ticker": "XS2463548045",
+      "weight": 0.21,
+      "value": 2839166,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "KORELE 4.75 02/13/28 REGS",
+      "ticker": "USY4907LAL63",
+      "weight": 0.21,
+      "value": 2838873,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "KOHNPW 4 1/4 07/27/27",
+      "ticker": "USY4899GFA68",
+      "weight": 0.21,
+      "value": 2840030,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "KHFC 4 7/8 08/27/27",
+      "ticker": "USY4841M6A22",
+      "weight": 0.21,
+      "value": 2850194,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "HYUCAP 2 1/2 01/24/27",
+      "ticker": "USY3815NBF79",
+      "weight": 0.21,
+      "value": 2846469,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "HWFPCO 4 3/4 04/30/28",
+      "ticker": "USU3790AAA08",
+      "weight": 0.21,
+      "value": 2831530,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "TD 3.913 01/13/28",
+      "ticker": "US89115KAK60",
+      "weight": 0.21,
+      "value": 2815207,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "TD 4.574 06/02/28",
+      "ticker": "US89115KAD28",
+      "weight": 0.21,
+      "value": 2824107,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "MUFG 3.677 02/22/27",
+      "ticker": "US606822AN45",
+      "weight": 0.21,
+      "value": 2846509,
+      "qty": 2143.62
+    },
+    {
+      "rank": 102,
+      "name": "KORGAS 4.875 07/05/28 REGS",
+      "ticker": "US50066CAU36",
+      "weight": 0.21,
+      "value": 2838673,
       "qty": 2143.62
     },
     {
@@ -928,7 +928,7 @@
       "name": "JOHNSON & JOHNSON",
       "ticker": "JNJ US",
       "weight": 0.2,
-      "value": 2723538,
+      "value": 2726740,
       "qty": 7.91
     },
     {
@@ -936,7 +936,7 @@
       "name": "KOLAHO 4 1/4 05/28/27",
       "ticker": "XS3053429638",
       "weight": 0.2,
-      "value": 2711754,
+      "value": 2700509,
       "qty": 2036.44
     },
     {
@@ -944,7 +944,7 @@
       "name": "MASTERCARD INC-CLASS A",
       "ticker": "MA US",
       "weight": 0.18,
-      "value": 2417388,
+      "value": 2395213,
       "qty": 2.64
     },
     {
@@ -952,7 +952,7 @@
       "name": "WAL-MART STORES INC",
       "ticker": "WMT US",
       "weight": 0.18,
-      "value": 2432179,
+      "value": 2414784,
       "qty": 14.6
     },
     {
@@ -960,7 +960,7 @@
       "name": "ABBVIE INC",
       "ticker": "ABBV US",
       "weight": 0.17,
-      "value": 2271023,
+      "value": 2266232,
       "qty": 5.81
     },
     {
@@ -968,7 +968,7 @@
       "name": "CISCO SYSTEMS INC",
       "ticker": "CSCO US",
       "weight": 0.17,
-      "value": 2302914,
+      "value": 2275701,
       "qty": 12.94
     },
     {
@@ -976,7 +976,7 @@
       "name": "EIBKOR 2 3/8 04/21/27",
       "ticker": "US302154CG20",
       "weight": 0.16,
-      "value": 2130641,
+      "value": 2121961,
       "qty": 1607.72
     },
     {
@@ -984,7 +984,7 @@
       "name": "WOORIB 2 01/20/27",
       "ticker": "US98105GAL68",
       "weight": 0.16,
-      "value": 2143745,
+      "value": 2135064,
       "qty": 1607.72
     },
     {
@@ -992,7 +992,7 @@
       "name": "Palantir Technologies Inc",
       "ticker": "PLTR US",
       "weight": 0.16,
-      "value": 2107695,
+      "value": 2085505,
       "qty": 7.58
     },
     {
@@ -1000,7 +1000,7 @@
       "name": "KEBHNB 5 3/8 04/23/27",
       "ticker": "US48723TAE10",
       "weight": 0.16,
-      "value": 2150477,
+      "value": 2141383,
       "qty": 1607.72
     },
     {
@@ -1008,7 +1008,7 @@
       "name": "COSTCO WHOLESALE CORP",
       "ticker": "COST US",
       "weight": 0.15,
-      "value": 2051311,
+      "value": 2045331,
       "qty": 1.46
     },
     {
@@ -1016,7 +1016,7 @@
       "name": "CHEVRON CORP",
       "ticker": "CVX US",
       "weight": 0.14,
-      "value": 1809816,
+      "value": 1832270,
       "qty": 6.46
     },
     {
@@ -1024,7 +1024,7 @@
       "name": "EIBKOR 4 1/8 10/17/27",
       "ticker": "US302154EG02",
       "weight": 0.13,
-      "value": 1706751,
+      "value": 1699591,
       "qty": 1286.17
     },
     {
@@ -1032,7 +1032,7 @@
       "name": "PROCTER & GAMBLE CO/THE",
       "ticker": "PG US",
       "weight": 0.13,
-      "value": 1796455,
+      "value": 1777502,
       "qty": 7.62
     },
     {
@@ -1040,7 +1040,7 @@
       "name": "PALO ALTO NETWORKS INC",
       "ticker": "PANW US",
       "weight": 0.13,
-      "value": 1800064,
+      "value": 1789647,
       "qty": 2.69
     },
     {
@@ -1048,7 +1048,7 @@
       "name": "COCA-COLA CO/THE",
       "ticker": "KO US",
       "weight": 0.12,
-      "value": 1598378,
+      "value": 1605165,
       "qty": 12.72
     },
     {
@@ -1056,7 +1056,7 @@
       "name": "GENERAL AEROSPACE CO",
       "ticker": "GE US",
       "weight": 0.12,
-      "value": 1635564,
+      "value": 1624804,
       "qty": 3.4
     },
     {
@@ -1064,7 +1064,7 @@
       "name": "HOME DEPOT INC",
       "ticker": "HD US",
       "weight": 0.11,
-      "value": 1456385,
+      "value": 1446679,
       "qty": 3.28
     },
     {
@@ -1072,7 +1072,7 @@
       "name": "DAESEC 5 1/4 03/06/28",
       "ticker": "XS2985211569",
       "weight": 0.11,
-      "value": 1425792,
+      "value": 1419350,
       "qty": 1071.81
     },
     {
@@ -1080,7 +1080,7 @@
       "name": "KOMRMR 4 1/8 04/20/27",
       "ticker": "XS2457676257",
       "weight": 0.11,
-      "value": 1427462,
+      "value": 1421571,
       "qty": 1071.81
     },
     {
@@ -1088,7 +1088,7 @@
       "name": "KOHNPW 3 1/8 07/25/27",
       "ticker": "USY4899GCJ05",
       "weight": 0.11,
-      "value": 1417070,
+      "value": 1411208,
       "qty": 1071.81
     },
     {
@@ -1096,7 +1096,7 @@
       "name": "KIAMTR 3 1/2 10/25/27",
       "ticker": "USY47606AH47",
       "weight": 0.11,
-      "value": 1413156,
+      "value": 1407151,
       "qty": 1071.81
     },
     {
@@ -1104,7 +1104,7 @@
       "name": "CITNAT 4 3/8 05/08/28",
       "ticker": "USY2350DAF34",
       "weight": 0.11,
-      "value": 1417110,
+      "value": 1410783,
       "qty": 1071.81
     },
     {
@@ -1112,7 +1112,7 @@
       "name": "MERCK & CO. INC.",
       "ticker": "MRK US",
       "weight": 0.11,
-      "value": 1502462,
+      "value": 1489379,
       "qty": 8.1
     },
     {
@@ -1120,7 +1120,7 @@
       "name": "HYNMTR 5.3 03/19/27",
       "ticker": "US44891CCX92",
       "weight": 0.11,
-      "value": 1432525,
+      "value": 1426613,
       "qty": 1071.81
     },
     {
@@ -1128,7 +1128,7 @@
       "name": "BANK OF AMERICA CORP",
       "ticker": "BAC US",
       "weight": 0.1,
-      "value": 1336762,
+      "value": 1325086,
       "qty": 21.09
     },
     {
@@ -1136,79 +1136,79 @@
       "name": "UNITEDHEALTH GROUP INC",
       "ticker": "UNH US",
       "weight": 0.1,
-      "value": 1375912,
+      "value": 1389255,
       "qty": 2.94
     },
     {
-      "rank": 143,
-      "name": "CATERPILLAR INC",
-      "ticker": "CAT US",
-      "weight": 0.09,
-      "value": 1179738,
-      "qty": 1.5
-    },
-    {
-      "rank": 143,
-      "name": "THERMO FISHER SCIENTIFIC INC",
-      "ticker": "TMO US",
-      "weight": 0.09,
-      "value": 1186844,
-      "qty": 1.22
-    },
-    {
-      "rank": 143,
-      "name": "TEXAS INSTRUMENTS",
-      "ticker": "TXN US",
-      "weight": 0.09,
-      "value": 1176933,
-      "qty": 3
-    },
-    {
-      "rank": 143,
-      "name": "RTX Corp",
-      "ticker": "RTX US",
-      "weight": 0.09,
-      "value": 1250861,
-      "qty": 4.43
-    },
-    {
-      "rank": 143,
-      "name": "PHILIP MORRIS INTERNATIONAL",
-      "ticker": "PM US",
-      "weight": 0.09,
-      "value": 1260961,
-      "qty": 5.12
-    },
-    {
-      "rank": 143,
-      "name": "NETFLIX",
-      "ticker": "NFLX US",
-      "weight": 0.09,
-      "value": 1181927,
-      "qty": 13.49
-    },
-    {
-      "rank": 143,
-      "name": "INTL BUSINESS MACHINES CORP",
-      "ticker": "IBM US",
-      "weight": 0.09,
-      "value": 1182033,
-      "qty": 3.11
-    },
-    {
-      "rank": 143,
+      "rank": 141,
       "name": "INTEL Corp",
       "ticker": "INTC US",
-      "weight": 0.09,
-      "value": 1251764,
+      "weight": 0.1,
+      "value": 1276535,
       "qty": 16.42
     },
     {
-      "rank": 143,
+      "rank": 144,
+      "name": "CATERPILLAR INC",
+      "ticker": "CAT US",
+      "weight": 0.09,
+      "value": 1169952,
+      "qty": 1.5
+    },
+    {
+      "rank": 144,
+      "name": "THERMO FISHER SCIENTIFIC INC",
+      "ticker": "TMO US",
+      "weight": 0.09,
+      "value": 1180302,
+      "qty": 1.22
+    },
+    {
+      "rank": 144,
+      "name": "TEXAS INSTRUMENTS",
+      "ticker": "TXN US",
+      "weight": 0.09,
+      "value": 1178073,
+      "qty": 3
+    },
+    {
+      "rank": 144,
+      "name": "RTX Corp",
+      "ticker": "RTX US",
+      "weight": 0.09,
+      "value": 1239051,
+      "qty": 4.43
+    },
+    {
+      "rank": 144,
+      "name": "PHILIP MORRIS INTERNATIONAL",
+      "ticker": "PM US",
+      "weight": 0.09,
+      "value": 1264827,
+      "qty": 5.12
+    },
+    {
+      "rank": 144,
+      "name": "NETFLIX",
+      "ticker": "NFLX US",
+      "weight": 0.09,
+      "value": 1159295,
+      "qty": 13.49
+    },
+    {
+      "rank": 144,
+      "name": "INTL BUSINESS MACHINES CORP",
+      "ticker": "IBM US",
+      "weight": 0.09,
+      "value": 1165830,
+      "qty": 3.11
+    },
+    {
+      "rank": 144,
       "name": "CROWDSTRIKE HOLDINGS INC - A",
       "ticker": "CRWD US",
       "weight": 0.09,
-      "value": 1168807,
+      "value": 1162381,
       "qty": 3.37
     },
     {
@@ -1216,7 +1216,7 @@
       "name": "New Linde PLC",
       "ticker": "LIN US",
       "weight": 0.08,
-      "value": 1025169,
+      "value": 1025006,
       "qty": 1.51
     },
     {
@@ -1224,7 +1224,7 @@
       "name": "WELLS FARGO & CO",
       "ticker": "WFC US",
       "weight": 0.08,
-      "value": 1051571,
+      "value": 1044225,
       "qty": 9.86
     },
     {
@@ -1232,15 +1232,23 @@
       "name": "ORACLE",
       "ticker": "ORCL US",
       "weight": 0.08,
-      "value": 1034253,
+      "value": 1010003,
       "qty": 6.45
+    },
+    {
+      "rank": 152,
+      "name": "LAM RESEARCH",
+      "ticker": "LRCX US",
+      "weight": 0.08,
+      "value": 1016578,
+      "qty": 4.11
     },
     {
       "rank": 152,
       "name": "GOLDMAN SACHS GP Equity",
       "ticker": "GS US",
       "weight": 0.08,
-      "value": 1039560,
+      "value": 1032979,
       "qty": 0.95
     },
     {
@@ -1248,7 +1256,7 @@
       "name": "WALT DISNEY CO/THE",
       "ticker": "DIS US",
       "weight": 0.08,
-      "value": 1032107,
+      "value": 1020540,
       "qty": 5.67
     },
     {
@@ -1256,7 +1264,7 @@
       "name": "ARISTA NETWORKS",
       "ticker": "ANET US",
       "weight": 0.08,
-      "value": 1080879,
+      "value": 1077117,
       "qty": 3.45
     },
     {
@@ -1264,7 +1272,7 @@
       "name": "APPLIED MATERIALS INC",
       "ticker": "AMAT US",
       "weight": 0.08,
-      "value": 1037285,
+      "value": 1055478,
       "qty": 2.61
     },
     {
@@ -1272,55 +1280,47 @@
       "name": "AMGEN INC",
       "ticker": "AMGN US",
       "weight": 0.08,
-      "value": 1132842,
+      "value": 1124366,
       "qty": 1.78
     },
     {
-      "rank": 160,
+      "rank": 161,
       "name": "GE Vernova Inc",
       "ticker": "GEV US",
       "weight": 0.07,
-      "value": 945684,
+      "value": 944510,
       "qty": 0.87
     },
     {
-      "rank": 160,
+      "rank": 161,
       "name": "VERIZON COMMUNICATIONS INC",
       "ticker": "VZ US",
       "weight": 0.07,
-      "value": 933149,
+      "value": 930032,
       "qty": 13.62
     },
     {
-      "rank": 160,
+      "rank": 161,
       "name": "MORGAN STANLEY",
       "ticker": "MS US",
       "weight": 0.07,
-      "value": 878654,
+      "value": 871353,
       "qty": 3.9
     },
     {
-      "rank": 160,
+      "rank": 161,
       "name": "MCDONALD'S CORP",
       "ticker": "MCD US",
       "weight": 0.07,
-      "value": 889522,
+      "value": 888266,
       "qty": 2.32
     },
     {
-      "rank": 160,
-      "name": "LAM RESEARCH",
-      "ticker": "LRCX US",
-      "weight": 0.07,
-      "value": 983009,
-      "qty": 4.11
-    },
-    {
-      "rank": 160,
+      "rank": 161,
       "name": "GILEAD SCIENCES INC",
       "ticker": "GILD US",
       "weight": 0.07,
-      "value": 890158,
+      "value": 898814,
       "qty": 4.08
     },
     {
@@ -1328,7 +1328,7 @@
       "name": "ABBOTT LABORATORIES",
       "ticker": "ABT US",
       "weight": 0.06,
-      "value": 821103,
+      "value": 813862,
       "qty": 5.69
     },
     {
@@ -1336,7 +1336,7 @@
       "name": "WELLTOWER INC",
       "ticker": "US95040Q1040",
       "weight": 0.06,
-      "value": 858935,
+      "value": 850557,
       "qty": 2.41
     },
     {
@@ -1344,7 +1344,7 @@
       "name": "UNION PACIFIC CORP",
       "ticker": "UNP US",
       "weight": 0.06,
-      "value": 755655,
+      "value": 759859,
       "qty": 1.95
     },
     {
@@ -1352,7 +1352,7 @@
       "name": "QUALCOMM Inc",
       "ticker": "QCOM US",
       "weight": 0.06,
-      "value": 775174,
+      "value": 769875,
       "qty": 3.52
     },
     {
@@ -1360,7 +1360,7 @@
       "name": "PEPSICO INC",
       "ticker": "PEP US",
       "weight": 0.06,
-      "value": 849363,
+      "value": 842350,
       "qty": 4.48
     },
     {
@@ -1368,7 +1368,7 @@
       "name": "NEXTERA ENERGY INC",
       "ticker": "NEE US",
       "weight": 0.06,
-      "value": 772647,
+      "value": 771207,
       "qty": 6.89
     },
     {
@@ -1376,7 +1376,7 @@
       "name": "KLA Corp",
       "ticker": "KLAC US",
       "weight": 0.06,
-      "value": 792407,
+      "value": 807136,
       "qty": 4.28
     },
     {
@@ -1384,7 +1384,7 @@
       "name": "CITIGROUP INC",
       "ticker": "C US",
       "weight": 0.06,
-      "value": 815474,
+      "value": 810887,
       "qty": 5.44
     },
     {
@@ -1392,7 +1392,7 @@
       "name": "ANALOG DEVICES",
       "ticker": "ADI US",
       "weight": 0.06,
-      "value": 763167,
+      "value": 766603,
       "qty": 1.59
     },
     {
@@ -1400,23 +1400,23 @@
       "name": "AMPHENOL CORP-CL A",
       "ticker": "APH US",
       "weight": 0.06,
-      "value": 850092,
+      "value": 852309,
       "qty": 8.11
     },
     {
       "rank": 176,
-      "name": "AT&T INC",
-      "ticker": "T US",
+      "name": "SEAGATE TECHNOLOGY",
+      "ticker": "STX US",
       "weight": 0.05,
-      "value": 722803,
-      "qty": 22.14
+      "value": 605130,
+      "qty": 0.75
     },
     {
       "rank": 176,
       "name": "TJX COMPANIES INC",
       "ticker": "TJX US",
       "weight": 0.05,
-      "value": 673087,
+      "value": 675887,
       "qty": 3.61
     },
     {
@@ -1424,7 +1424,7 @@
       "name": "SCHWAB (CHARLES) CORP",
       "ticker": "SCHW US",
       "weight": 0.05,
-      "value": 680227,
+      "value": 675015,
       "qty": 5.33
     },
     {
@@ -1432,7 +1432,7 @@
       "name": "S&P GLOBAL INC",
       "ticker": "SPGI US",
       "weight": 0.05,
-      "value": 615465,
+      "value": 613518,
       "qty": 0.98
     },
     {
@@ -1440,7 +1440,7 @@
       "name": "PFIZER INC",
       "ticker": "PFE US",
       "weight": 0.05,
-      "value": 668271,
+      "value": 665769,
       "qty": 18.73
     },
     {
@@ -1448,7 +1448,7 @@
       "name": "MARVELL TECHNOLOGY INC",
       "ticker": "MRVL US",
       "weight": 0.05,
-      "value": 620028,
+      "value": 622473,
       "qty": 2.89
     },
     {
@@ -1456,7 +1456,7 @@
       "name": "Intuitive Surgical Inc",
       "ticker": "ISRG US",
       "weight": 0.05,
-      "value": 667418,
+      "value": 661818,
       "qty": 1.14
     },
     {
@@ -1464,7 +1464,7 @@
       "name": "DEERE & CO",
       "ticker": "DE US",
       "weight": 0.05,
-      "value": 702386,
+      "value": 697356,
       "qty": 0.82
     },
     {
@@ -1472,7 +1472,7 @@
       "name": "DANAHER CORP",
       "ticker": "DHR US",
       "weight": 0.05,
-      "value": 659016,
+      "value": 655233,
       "qty": 2.06
     },
     {
@@ -1480,7 +1480,7 @@
       "name": "CONOCOPHILLIPS",
       "ticker": "COP US",
       "weight": 0.05,
-      "value": 707938,
+      "value": 712216,
       "qty": 3.89
     },
     {
@@ -1488,7 +1488,7 @@
       "name": "Blackrock Inc",
       "ticker": "BLK US",
       "weight": 0.05,
-      "value": 716996,
+      "value": 713731,
       "qty": 0.47
     },
     {
@@ -1496,3423 +1496,3423 @@
       "name": "AMERICAN EXPRESS CO",
       "ticker": "AXP US",
       "weight": 0.05,
-      "value": 704574,
+      "value": 702131,
       "qty": 1.72
     },
     {
-      "rank": 188,
+      "rank": 176,
+      "name": "AT&T INC",
+      "ticker": "T US",
+      "weight": 0.05,
+      "value": 721005,
+      "qty": 22.14
+    },
+    {
+      "rank": 189,
       "name": "CHUBB LTD",
       "ticker": "CB US",
       "weight": 0.04,
-      "value": 552750,
+      "value": 551702,
       "qty": 1.14
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "WESTERN DIGITAL",
       "ticker": "WDC US",
       "weight": 0.04,
-      "value": 591114,
+      "value": 586553,
       "qty": 1.23
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "Vertex Pharmaceuticals Inc",
       "ticker": "VRTX US",
       "weight": 0.04,
-      "value": 582529,
+      "value": 576928,
       "qty": 0.83
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "UBER TECHNOLOGIE",
       "ticker": "UBER US",
       "weight": 0.04,
-      "value": 552761,
+      "value": 543255,
       "qty": 6.71
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "STARBUCKS CORP",
       "ticker": "SBUX US",
       "weight": 0.04,
-      "value": 534286,
+      "value": 538222,
       "qty": 3.75
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "SOUTHERN CO/THE",
       "ticker": "SO US",
       "weight": 0.04,
-      "value": 482858,
+      "value": 481125,
       "qty": 3.83
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "SALESFORCE INC",
       "ticker": "CRM US",
       "weight": 0.04,
-      "value": 565055,
+      "value": 560430,
       "qty": 2.7
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "PROLOGIS INC",
       "ticker": "US74340W1036",
       "weight": 0.04,
-      "value": 554470,
+      "value": 552892,
       "qty": 3.12
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "PROGRESSIVE CORP",
       "ticker": "PGR US",
       "weight": 0.04,
-      "value": 584912,
+      "value": 584121,
       "qty": 1.9
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "PARKER HANNIFIN CORP",
       "ticker": "PH US",
       "weight": 0.04,
-      "value": 523415,
+      "value": 522607,
       "qty": 0.41
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "Newmont Corp",
       "ticker": "NEM US",
       "weight": 0.04,
-      "value": 495091,
+      "value": 489832,
       "qty": 3.41
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "MCKESSON CORP",
       "ticker": "MCK US",
       "weight": 0.04,
-      "value": 554740,
+      "value": 555307,
       "qty": 0.38
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "LOWE'S COS INC",
       "ticker": "LOW US",
       "weight": 0.04,
-      "value": 539257,
+      "value": 537844,
       "qty": 1.84
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "LOCKHEED MARTIN CORP",
       "ticker": "LMT US",
       "weight": 0.04,
-      "value": 559178,
+      "value": 555824,
       "qty": 0.67
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "FORTINET INC",
       "ticker": "FTNT US",
       "weight": 0.04,
-      "value": 548137,
+      "value": 547636,
       "qty": 2.03
     },
     {
-      "rank": 188,
-      "name": "Dell Technologies Inc",
-      "ticker": "DELL US",
-      "weight": 0.04,
-      "value": 474104,
-      "qty": 0.96
-    },
-    {
-      "rank": 188,
+      "rank": 189,
       "name": "CME GROUP INC",
       "ticker": "CME US",
       "weight": 0.04,
-      "value": 507487,
+      "value": 505241,
       "qty": 1.18
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "BRISTOL-MYERS SQUIBB CO",
       "ticker": "BMY US",
       "weight": 0.04,
-      "value": 507445,
+      "value": 508932,
       "qty": 6.72
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "BOOKING HOLDINGS",
       "ticker": "BKNG US",
       "weight": 0.04,
-      "value": 498680,
+      "value": 492018,
       "qty": 2.44
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "BOEING CO/THE",
       "ticker": "BA US",
       "weight": 0.04,
-      "value": 563403,
+      "value": 559423,
       "qty": 2.6
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "AUTOMATIC DATA PROCESSING",
       "ticker": "ADP US",
       "weight": 0.04,
-      "value": 551507,
+      "value": 552107,
       "qty": 1.3
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "AppLovin Corp",
       "ticker": "APP US",
       "weight": 0.04,
-      "value": 594393,
+      "value": 584231,
       "qty": 0.88
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "ALTRIA GROUP INC",
       "ticker": "MO US",
       "weight": 0.04,
-      "value": 565694,
+      "value": 564384,
       "qty": 5.47
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "MEDTRONIC PLC",
       "ticker": "MDT US",
       "weight": 0.04,
-      "value": 506168,
+      "value": 500340,
       "qty": 4.02
     },
     {
-      "rank": 188,
-      "name": "SEAGATE TECHNOLOGY",
-      "ticker": "STX US",
-      "weight": 0.04,
-      "value": 602141,
-      "qty": 0.75
-    },
-    {
-      "rank": 188,
+      "rank": 189,
       "name": "EATON CORP PLC",
       "ticker": "ETN US",
       "weight": 0.04,
-      "value": 573269,
+      "value": 572254,
       "qty": 1.28
     },
     {
-      "rank": 188,
+      "rank": 189,
       "name": "ACCENTURE PLC-CL A",
       "ticker": "ACN US",
       "weight": 0.04,
-      "value": 585046,
+      "value": 586921,
       "qty": 1.94
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "Trane Technologies plc",
       "ticker": "TT US",
       "weight": 0.03,
-      "value": 382142,
+      "value": 377178,
       "qty": 0.72
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "WILLIAMS COS INC",
       "ticker": "WMB US",
       "weight": 0.03,
-      "value": 410717,
+      "value": 405745,
       "qty": 4.11
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "WASTE MANAGEMENT INC",
       "ticker": "WM US",
       "weight": 0.03,
-      "value": 393599,
+      "value": 394348,
       "qty": 1.22
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "VALERO ENERGY CORP",
       "ticker": "VLO US",
       "weight": 0.03,
-      "value": 449200,
+      "value": 448024,
       "qty": 0.92
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "UNITED PARCEL SERVICE-CL B",
       "ticker": "UPS US",
       "weight": 0.03,
-      "value": 379862,
+      "value": 379153,
       "qty": 2.47
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "US BANCORP",
       "ticker": "USB US",
       "weight": 0.03,
-      "value": 366312,
+      "value": 364191,
       "qty": 5.12
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "TRAVELERS COS INC/THE",
       "ticker": "TRV US",
       "weight": 0.03,
-      "value": 345446,
+      "value": 344630,
       "qty": 0.67
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "3M CO",
       "ticker": "MMM US",
       "weight": 0.03,
-      "value": 424628,
+      "value": 428171,
       "qty": 1.7
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "T-MOBILE US INC",
       "ticker": "TMUS US",
       "weight": 0.03,
-      "value": 362585,
+      "value": 357667,
       "qty": 1.57
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "SYNOPSYS INC",
       "ticker": "SNPS US",
       "weight": 0.03,
-      "value": 358274,
+      "value": 352357,
       "qty": 0.63
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "STRYKER CORP",
       "ticker": "SYK US",
       "weight": 0.03,
-      "value": 455290,
+      "value": 453810,
       "qty": 1.14
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "SHERWIN-WILLIAMS CO/THE",
       "ticker": "SHW US",
       "weight": 0.03,
-      "value": 347471,
+      "value": 343985,
       "qty": 0.75
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "SERVICENOW INC",
       "ticker": "NOW US",
       "weight": 0.03,
-      "value": 365590,
+      "value": 361182,
       "qty": 3.41
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "Sandisk Corp/DE",
       "ticker": "SNDK US",
       "weight": 0.03,
-      "value": 436940,
+      "value": 436335,
       "qty": 3.74
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "REGENERON PHARM",
       "ticker": "REGN US",
       "weight": 0.03,
-      "value": 448619,
+      "value": 442723,
       "qty": 0.32
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "Quanta Services Inc",
       "ticker": "PWR US",
       "weight": 0.03,
-      "value": 446057,
+      "value": 445078,
       "qty": 0.5
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "PHILLIPS 66",
       "ticker": "PSX US",
       "weight": 0.03,
-      "value": 432260,
+      "value": 432439,
       "qty": 1.28
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "PNC FINANCIAL SERVICES GROUP",
       "ticker": "PNC US",
       "weight": 0.03,
-      "value": 352517,
+      "value": 351290,
       "qty": 1.3
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "NORTHROP GRUMMAN CORP",
       "ticker": "NOC US",
       "weight": 0.03,
-      "value": 342212,
+      "value": 339644,
       "qty": 0.44
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "MOTOROLA SOLUTIONS INC",
       "ticker": "MSI US",
       "weight": 0.03,
-      "value": 410221,
+      "value": 409322,
       "qty": 0.54
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "MONDELEZ INTERNATIONAL",
       "ticker": "MDLZ US",
       "weight": 0.03,
-      "value": 355032,
+      "value": 355949,
       "qty": 4.16
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "MODERNA INC",
       "ticker": "MRNA US",
       "weight": 0.03,
-      "value": 415522,
+      "value": 387352,
       "qty": 1.24
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "MARRIOTT INTERNATIONAL -CL A",
       "ticker": "MAR US",
       "weight": 0.03,
-      "value": 371860,
+      "value": 372780,
       "qty": 0.69
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "MARSH & MCLENNAN COS",
       "ticker": "MRSH US",
       "weight": 0.03,
-      "value": 446547,
+      "value": 445643,
       "qty": 1.56
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "MARATHON PETROLEUM CORP",
       "ticker": "MPC US",
       "weight": 0.03,
-      "value": 435289,
+      "value": 432597,
       "qty": 0.89
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "INTERCONTINENTAL EXCHANGE IN",
       "ticker": "ICE US",
       "weight": 0.03,
-      "value": 447037,
+      "value": 445588,
       "qty": 1.84
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "HOWMET AEROSPACE INC",
       "ticker": "HWM US",
       "weight": 0.03,
-      "value": 437194,
+      "value": 434662,
       "qty": 1.31
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "HILTON WORLDWIDE HOLDINGS IN",
       "ticker": "HLT US",
       "weight": 0.03,
-      "value": 348395,
+      "value": 348000,
       "qty": 0.73
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "GENERAL MOTORS CO",
       "ticker": "GM US",
       "weight": 0.03,
-      "value": 339194,
+      "value": 334702,
       "qty": 2.77
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "GENERAL DYNAMICS CORP",
       "ticker": "GD US",
       "weight": 0.03,
-      "value": 422774,
+      "value": 420250,
       "qty": 0.83
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "EQUINIX",
       "ticker": "US29444U7000",
       "weight": 0.03,
-      "value": 458643,
+      "value": 458751,
       "qty": 0.32
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "EMERSON ELECTRIC CO",
       "ticker": "EMR US",
       "weight": 0.03,
-      "value": 395265,
+      "value": 394548,
       "qty": 1.8
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "ECOLAB INC",
       "ticker": "ECL US",
       "weight": 0.03,
-      "value": 340175,
+      "value": 338200,
       "qty": 0.83
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "EOG RESOURCES INC",
       "ticker": "EOG US",
       "weight": 0.03,
-      "value": 335451,
+      "value": 335585,
       "qty": 1.7
     },
     {
-      "rank": 215,
+      "rank": 214,
       "name": "DUKE ENERGY CORP",
       "ticker": "DUK US",
       "weight": 0.03,
-      "value": 441613,
+      "value": 439658,
       "qty": 2.56
     },
     {
-      "rank": 215,
-      "name": "CORNING INC",
-      "ticker": "GLW US",
+      "rank": 214,
+      "name": "Dell Technologies Inc",
+      "ticker": "DELL US",
       "weight": 0.03,
-      "value": 372001,
-      "qty": 2.6
-    },
-    {
-      "rank": 215,
-      "name": "CONSTELLATION ENERGY",
-      "ticker": "CEG US",
-      "weight": 0.03,
-      "value": 404890,
-      "qty": 1.08
-    },
-    {
-      "rank": 215,
-      "name": "COMCAST CORP",
-      "ticker": "CMCSA US",
-      "weight": 0.03,
-      "value": 425412,
-      "qty": 11.64
-    },
-    {
-      "rank": 215,
-      "name": "COLGATE-PALMOLIVE CO",
-      "ticker": "CL US",
-      "weight": 0.03,
-      "value": 335778,
-      "qty": 2.61
-    },
-    {
-      "rank": 215,
-      "name": "Cintas Corp",
-      "ticker": "CTAS US",
-      "weight": 0.03,
-      "value": 341588,
-      "qty": 1.12
-    },
-    {
-      "rank": 215,
-      "name": "CAPITAL ONE FINANCIAL CORP",
-      "ticker": "COF US",
-      "weight": 0.03,
-      "value": 454602,
-      "qty": 1.98
-    },
-    {
-      "rank": 215,
-      "name": "Cadence Design Systems Inc",
-      "ticker": "CDNS US",
-      "weight": 0.03,
-      "value": 336164,
-      "qty": 0.9
-    },
-    {
-      "rank": 215,
-      "name": "CVS HEALTH CORP",
-      "ticker": "CVS US",
-      "weight": 0.03,
-      "value": 451241,
-      "qty": 4.2
-    },
-    {
-      "rank": 215,
-      "name": "CSX CORP",
-      "ticker": "CSX US",
-      "weight": 0.03,
-      "value": 400780,
-      "qty": 6.06
-    },
-    {
-      "rank": 215,
-      "name": "Blackstone Inc",
-      "ticker": "BX US",
-      "weight": 0.03,
-      "value": 381644,
-      "qty": 2.47
-    },
-    {
-      "rank": 215,
-      "name": "BANK OF NEW YORK MELLON CORP",
-      "ticker": "BNY US",
-      "weight": 0.03,
-      "value": 419318,
-      "qty": 2.21
-    },
-    {
-      "rank": 215,
-      "name": "ELEVANCE HEALTH",
-      "ticker": "ELV US",
-      "weight": 0.03,
-      "value": 367540,
-      "qty": 0.71
-    },
-    {
-      "rank": 215,
-      "name": "AMERICAN TOWER CORP",
-      "ticker": "US03027X1000",
-      "weight": 0.03,
-      "value": 414793,
-      "qty": 1.52
-    },
-    {
-      "rank": 215,
-      "name": "AIRBNB INC-CLASS A",
-      "ticker": "ABNB US",
-      "weight": 0.03,
-      "value": 345261,
-      "qty": 1.4
-    },
-    {
-      "rank": 215,
-      "name": "Adobe Inc",
-      "ticker": "ADBE US",
-      "weight": 0.03,
-      "value": 357866,
-      "qty": 1.28
-    },
-    {
-      "rank": 215,
-      "name": "ROYAL CARIBBEAN CRUISES LTD",
-      "ticker": "RCL US",
-      "weight": 0.03,
-      "value": 338946,
-      "qty": 0.82
-    },
-    {
-      "rank": 215,
-      "name": "JOHNSON CONTROLS INT",
-      "ticker": "JCI US",
-      "weight": 0.03,
-      "value": 374650,
-      "qty": 1.97
-    },
-    {
-      "rank": 267,
-      "name": "SLB LTD",
-      "ticker": "SLB US",
-      "weight": 0.02,
-      "value": 304689,
-      "qty": 4.85
-    },
-    {
-      "rank": 267,
-      "name": "XCEL ENERGY INC",
-      "ticker": "XEL US",
-      "weight": 0.02,
-      "value": 226103,
-      "qty": 2.11
-    },
-    {
-      "rank": 267,
-      "name": "WATERS CORP",
-      "ticker": "WAT US",
-      "weight": 0.02,
-      "value": 207794,
-      "qty": 0.32
-    },
-    {
-      "rank": 267,
-      "name": "WABTEC CORP",
-      "ticker": "WAB US",
-      "weight": 0.02,
-      "value": 213669,
-      "qty": 0.55
-    },
-    {
-      "rank": 267,
-      "name": "VISTRA ENERGY CORP",
-      "ticker": "VST US",
-      "weight": 0.02,
-      "value": 208621,
-      "qty": 1.05
-    },
-    {
-      "rank": 267,
-      "name": "VERTIV HOLDINGS CL A ORD",
-      "ticker": "VRT US",
-      "weight": 0.02,
-      "value": 314779,
-      "qty": 1.27
-    },
-    {
-      "rank": 267,
-      "name": "VENTAS INC",
-      "ticker": "US92276F1003",
-      "weight": 0.02,
-      "value": 216461,
-      "qty": 1.74
-    },
-    {
-      "rank": 267,
-      "name": "UNITED RENTALS INC",
-      "ticker": "URI US",
-      "weight": 0.02,
-      "value": 304378,
-      "qty": 0.2
-    },
-    {
-      "rank": 267,
-      "name": "TRUIST FINANCIAL CORP",
-      "ticker": "TFC US",
-      "weight": 0.02,
-      "value": 225521,
-      "qty": 3.94
-    },
-    {
-      "rank": 267,
-      "name": "TRANSDIGM GROUP INC",
-      "ticker": "TDG US",
-      "weight": 0.02,
-      "value": 312166,
-      "qty": 0.18
-    },
-    {
-      "rank": 267,
-      "name": "TARGA RESOURCES CORP",
-      "ticker": "TRGP US",
-      "weight": 0.02,
-      "value": 300193,
-      "qty": 0.71
-    },
-    {
-      "rank": 267,
-      "name": "TARGET CORP",
-      "ticker": "TGT US",
-      "weight": 0.02,
-      "value": 314374,
-      "qty": 1.49
-    },
-    {
-      "rank": 267,
-      "name": "SIMON PROPERTY GROUP INC",
-      "ticker": "US8288061091",
-      "weight": 0.02,
-      "value": 316634,
-      "qty": 1.06
-    },
-    {
-      "rank": 267,
-      "name": "SEMPRA ENERGY",
-      "ticker": "SRE US",
-      "weight": 0.02,
-      "value": 227862,
-      "qty": 2.15
-    },
-    {
-      "rank": 267,
-      "name": "ROSS STORES INC",
-      "ticker": "ROST US",
-      "weight": 0.02,
-      "value": 271737,
-      "qty": 1.05
-    },
-    {
-      "rank": 267,
-      "name": "Robinhood Markets Inc",
-      "ticker": "HOOD US",
-      "weight": 0.02,
-      "value": 267200,
-      "qty": 2.61
-    },
-    {
-      "rank": 267,
-      "name": "REPUBLIC SERVICES INC",
-      "ticker": "RSG US",
-      "weight": 0.02,
-      "value": 212394,
-      "qty": 0.64
-    },
-    {
-      "rank": 267,
-      "name": "REALTY INCOME CORP",
-      "ticker": "O US",
-      "weight": 0.02,
-      "value": 250570,
-      "qty": 3.13
-    },
-    {
-      "rank": 267,
-      "name": "Everpure Inc",
-      "ticker": "P US",
-      "weight": 0.02,
-      "value": 206727,
-      "qty": 1.1
-    },
-    {
-      "rank": 267,
-      "name": "PUBLIC STORAGE",
-      "ticker": "US74460D1090",
-      "weight": 0.02,
-      "value": 240375,
-      "qty": 0.55
-    },
-    {
-      "rank": 267,
-      "name": "PAYPAL HOLDINGS INC",
-      "ticker": "PYPL US",
-      "weight": 0.02,
-      "value": 208483,
-      "qty": 2.73
-    },
-    {
-      "rank": 267,
-      "name": "PACCAR Inc",
-      "ticker": "PCAR US",
-      "weight": 0.02,
-      "value": 248494,
-      "qty": 1.73
-    },
-    {
-      "rank": 267,
-      "name": "O'REILLY AUTOMOTIVE",
-      "ticker": "ORLY US",
-      "weight": 0.02,
-      "value": 316222,
-      "qty": 2.64
-    },
-    {
-      "rank": 267,
-      "name": "NUCOR",
-      "ticker": "NUE US",
-      "weight": 0.02,
-      "value": 272586,
-      "qty": 0.74
-    },
-    {
-      "rank": 267,
-      "name": "NORFOLK SOUTHERN CORP",
-      "ticker": "NSC US",
-      "weight": 0.02,
-      "value": 328624,
-      "qty": 0.74
-    },
-    {
-      "rank": 267,
-      "name": "NASDAQ INC",
-      "ticker": "NDAQ US",
-      "weight": 0.02,
-      "value": 221420,
-      "qty": 1.44
-    },
-    {
-      "rank": 267,
-      "name": "MOODY'S CORP",
-      "ticker": "MCO US",
-      "weight": 0.02,
-      "value": 317780,
-      "qty": 0.49
-    },
-    {
-      "rank": 267,
-      "name": "MONSTER BEVERAGE CORP",
-      "ticker": "MNST US",
-      "weight": 0.02,
-      "value": 279508,
-      "qty": 4.7
-    },
-    {
-      "rank": 267,
-      "name": "MONOLITHIC POWER SYSTEMS INC",
-      "ticker": "MPWR US",
-      "weight": 0.02,
-      "value": 306757,
-      "qty": 0.16
-    },
-    {
-      "rank": 267,
-      "name": "METLIFE INC",
-      "ticker": "MET US",
-      "weight": 0.02,
-      "value": 213021,
-      "qty": 1.73
-    },
-    {
-      "rank": 267,
-      "name": "MSCI INC",
-      "ticker": "MSCI US",
-      "weight": 0.02,
-      "value": 200946,
-      "qty": 0.23
-    },
-    {
-      "rank": 267,
-      "name": "Lumentum Holdings Inc",
-      "ticker": "LITE US",
-      "weight": 0.02,
-      "value": 253399,
-      "qty": 0.3
-    },
-    {
-      "rank": 267,
-      "name": "L3HARRIS TECHNOLOGIES",
-      "ticker": "LHX US",
-      "weight": 0.02,
-      "value": 223876,
-      "qty": 0.61
-    },
-    {
-      "rank": 267,
-      "name": "KINDER MORGAN INC",
-      "ticker": "KMI US",
-      "weight": 0.02,
-      "value": 293002,
-      "qty": 6.44
-    },
-    {
-      "rank": 267,
-      "name": "KIMBERLY-CLARK CORP",
-      "ticker": "KMB US",
-      "weight": 0.02,
-      "value": 278870,
-      "qty": 2.02
-    },
-    {
-      "rank": 267,
-      "name": "KEYSIGHT TECH",
-      "ticker": "KEYS US",
-      "weight": 0.02,
-      "value": 230122,
-      "qty": 0.56
-    },
-    {
-      "rank": 267,
-      "name": "KEURIG DR PEPPER",
-      "ticker": "KDP US",
-      "weight": 0.02,
-      "value": 207971,
-      "qty": 4.66
-    },
-    {
-      "rank": 267,
-      "name": "KKR & Co Inc",
-      "ticker": "KKR US",
-      "weight": 0.02,
-      "value": 284320,
-      "qty": 2.26
-    },
-    {
-      "rank": 267,
-      "name": "INTUIT INC",
-      "ticker": "INTU US",
-      "weight": 0.02,
-      "value": 334325,
-      "qty": 0.88
-    },
-    {
-      "rank": 267,
-      "name": "ILLINOIS TOOL WORKS",
-      "ticker": "ITW US",
-      "weight": 0.02,
-      "value": 319180,
-      "qty": 0.85
-    },
-    {
-      "rank": 267,
-      "name": "IDEXX LABORATORIES INC",
-      "ticker": "IDXX US",
-      "weight": 0.02,
-      "value": 254278,
-      "qty": 0.26
-    },
-    {
-      "rank": 267,
-      "name": "HUMANA INC",
-      "ticker": "HUM US",
-      "weight": 0.02,
-      "value": 226675,
-      "qty": 0.39
-    },
-    {
-      "rank": 267,
-      "name": "HONEYWELL INTERNATIONAL INC",
-      "ticker": "HON US",
-      "weight": 0.02,
-      "value": 325747,
-      "qty": 1.04
-    },
-    {
-      "rank": 267,
-      "name": "Honeywell Aerospace Inc",
-      "ticker": "HONA US",
-      "weight": 0.02,
-      "value": 241726,
-      "qty": 1.04
-    },
-    {
-      "rank": 267,
-      "name": "HEWLETT PACKARD ENTERPRIS",
-      "ticker": "HPE US",
-      "weight": 0.02,
-      "value": 296562,
-      "qty": 4.36
-    },
-    {
-      "rank": 267,
-      "name": "HCA HOLDINGS INC",
-      "ticker": "HCA US",
-      "weight": 0.02,
-      "value": 323625,
-      "qty": 0.47
-    },
-    {
-      "rank": 267,
-      "name": "WW GRAINGER INC",
-      "ticker": "GWW US",
-      "weight": 0.02,
-      "value": 268018,
-      "qty": 0.14
-    },
-    {
-      "rank": 267,
-      "name": "ARTHUR J GALLAGHER & CO",
-      "ticker": "AJG US",
-      "weight": 0.02,
-      "value": 321664,
-      "qty": 0.84
-    },
-    {
-      "rank": 267,
-      "name": "FREEPORT-MCMORAN INC",
-      "ticker": "FCX US",
-      "weight": 0.02,
-      "value": 322005,
-      "qty": 4.71
-    },
-    {
-      "rank": 267,
-      "name": "FORD MOTOR CO",
-      "ticker": "F US",
-      "weight": 0.02,
-      "value": 219535,
-      "qty": 12.89
-    },
-    {
-      "rank": 267,
-      "name": "Ferguson Enterprises Inc",
-      "ticker": "FERG US",
-      "weight": 0.02,
-      "value": 206794,
-      "qty": 0.64
-    },
-    {
-      "rank": 267,
-      "name": "FEDEX CORP",
-      "ticker": "FDX US",
-      "weight": 0.02,
-      "value": 299593,
-      "qty": 0.72
-    },
-    {
-      "rank": 267,
-      "name": "FASTENAL CO",
-      "ticker": "FAST US",
-      "weight": 0.02,
-      "value": 264035,
-      "qty": 3.77
-    },
-    {
-      "rank": 267,
-      "name": "ONEOK INC",
-      "ticker": "OKE US",
-      "weight": 0.02,
-      "value": 262408,
-      "qty": 2.07
-    },
-    {
-      "rank": 267,
-      "name": "Vivmark Residential",
-      "ticker": "US29476L1070",
-      "weight": 0.02,
-      "value": 217556,
-      "qty": 2.37
-    },
-    {
-      "rank": 267,
-      "name": "ENTERGY CORP",
-      "ticker": "ETR US",
-      "weight": 0.02,
-      "value": 223834,
-      "qty": 1.57
-    },
-    {
-      "rank": 267,
-      "name": "EDWARDS LIFESCIENCES CORP",
-      "ticker": "EW US",
-      "weight": 0.02,
-      "value": 267917,
-      "qty": 1.89
-    },
-    {
-      "rank": 267,
-      "name": "DoorDash Inc",
-      "ticker": "DASH US",
-      "weight": 0.02,
-      "value": 296113,
-      "qty": 1.25
-    },
-    {
-      "rank": 267,
-      "name": "DOMINION RESOURCES INC/VA",
-      "ticker": "D US",
-      "weight": 0.02,
-      "value": 258573,
-      "qty": 2.89
-    },
-    {
-      "rank": 267,
-      "name": "DIGITAL REALTY TRUST INC",
-      "ticker": "US2538681030",
-      "weight": 0.02,
-      "value": 275291,
-      "qty": 1.18
-    },
-    {
-      "rank": 267,
-      "name": "DEVON ENERGY CORP",
-      "ticker": "DVN US",
-      "weight": 0.02,
-      "value": 217770,
-      "qty": 3.74
-    },
-    {
-      "rank": 267,
-      "name": "DELTA AIR LINES INC",
-      "ticker": "DAL US",
-      "weight": 0.02,
-      "value": 220580,
-      "qty": 1.96
-    },
-    {
-      "rank": 267,
-      "name": "DATADOG INC - CLASS A",
-      "ticker": "DDOG US",
-      "weight": 0.02,
-      "value": 291847,
-      "qty": 1.11
-    },
-    {
-      "rank": 267,
-      "name": "CUMMINS INC",
-      "ticker": "CMI US",
-      "weight": 0.02,
-      "value": 274418,
-      "qty": 0.45
-    },
-    {
-      "rank": 267,
-      "name": "Coherent Corp",
-      "ticker": "COHR US",
-      "weight": 0.02,
-      "value": 223492,
-      "qty": 0.65
-    },
-    {
-      "rank": 267,
-      "name": "CHIPOTLE MEXICAN GRILL INC",
-      "ticker": "CMG US",
-      "weight": 0.02,
-      "value": 206551,
-      "qty": 4.16
-    },
-    {
-      "rank": 267,
-      "name": "CHENIERE ENERGY INC",
-      "ticker": "LNG US",
-      "weight": 0.02,
-      "value": 281562,
-      "qty": 0.67
-    },
-    {
-      "rank": 267,
-      "name": "Carvana Co",
-      "ticker": "CVNA US",
-      "weight": 0.02,
-      "value": 256402,
-      "qty": 2.38
-    },
-    {
-      "rank": 267,
-      "name": "CARDINAL HEALTH INC",
-      "ticker": "CAH US",
-      "weight": 0.02,
-      "value": 283090,
-      "qty": 0.76
-    },
-    {
-      "rank": 267,
-      "name": "CIGNA GROUP/THE",
-      "ticker": "CI US",
-      "weight": 0.02,
-      "value": 307631,
-      "qty": 0.87
-    },
-    {
-      "rank": 267,
-      "name": "BOSTON SCIENTIFIC CORP",
-      "ticker": "BSX US",
-      "weight": 0.02,
-      "value": 299163,
-      "qty": 4.76
-    },
-    {
-      "rank": 267,
-      "name": "BLOOM ENERGY CORPORATION",
-      "ticker": "BE US",
-      "weight": 0.02,
-      "value": 275238,
-      "qty": 0.97
-    },
-    {
-      "rank": 267,
-      "name": "BECTON DICKINSON AND CO",
-      "ticker": "BDX US",
-      "weight": 0.02,
-      "value": 252526,
-      "qty": 0.89
-    },
-    {
-      "rank": 267,
-      "name": "BAKER HUGHES A GE",
-      "ticker": "BKR US",
-      "weight": 0.02,
-      "value": 212596,
-      "qty": 3.26
-    },
-    {
-      "rank": 267,
-      "name": "AUTOZONE INC",
-      "ticker": "AZO US",
-      "weight": 0.02,
-      "value": 204047,
-      "qty": 0.05
-    },
-    {
-      "rank": 267,
-      "name": "AUTODESK Inc",
-      "ticker": "ADSK US",
-      "weight": 0.02,
-      "value": 201548,
-      "qty": 0.69
-    },
-    {
-      "rank": 267,
-      "name": "APOLLO GLOBAL MANAGEMENT INC",
-      "ticker": "APO US",
-      "weight": 0.02,
-      "value": 241646,
-      "qty": 1.55
-    },
-    {
-      "rank": 267,
-      "name": "AMETEK INC",
-      "ticker": "AME US",
-      "weight": 0.02,
-      "value": 241896,
-      "qty": 0.75
-    },
-    {
-      "rank": 267,
-      "name": "Cencora Inc",
-      "ticker": "COR US",
-      "weight": 0.02,
-      "value": 305719,
-      "qty": 0.63
-    },
-    {
-      "rank": 267,
-      "name": "AMERICAN ELECTRIC POWER",
-      "ticker": "AEP US",
-      "weight": 0.02,
-      "value": 303021,
-      "qty": 1.79
-    },
-    {
-      "rank": 267,
-      "name": "ALLSTATE CORP",
-      "ticker": "ALL US",
-      "weight": 0.02,
-      "value": 285939,
-      "qty": 0.81
-    },
-    {
-      "rank": 267,
-      "name": "AIR PRODUCTS & CHEMICALS INC",
-      "ticker": "APD US",
-      "weight": 0.02,
-      "value": 288795,
-      "qty": 0.73
-    },
-    {
-      "rank": 267,
-      "name": "AGILENT TECHNOLOGIES INC",
-      "ticker": "A US",
-      "weight": 0.02,
-      "value": 230259,
-      "qty": 0.93
-    },
-    {
-      "rank": 267,
-      "name": "AFLAC INC",
-      "ticker": "AFL US",
-      "weight": 0.02,
-      "value": 225262,
-      "qty": 1.45
-    },
-    {
-      "rank": 267,
-      "name": "NXP SEMICONDUCTORS NV",
-      "ticker": "NXPI US",
-      "weight": 0.02,
-      "value": 296603,
-      "qty": 0.83
-    },
-    {
-      "rank": 267,
-      "name": "AON PLC",
-      "ticker": "AON US",
-      "weight": 0.02,
-      "value": 307447,
-      "qty": 0.7
-    },
-    {
-      "rank": 267,
-      "name": "TE Connectivity Lt",
-      "ticker": "TEL US",
-      "weight": 0.02,
-      "value": 276695,
-      "qty": 0.94
-    },
-    {
-      "rank": 267,
-      "name": "CRH PLC",
-      "ticker": "IE0001827041",
-      "weight": 0.02,
-      "value": 258898,
-      "qty": 2.19
-    },
-    {
-      "rank": 267,
-      "name": "GARMIN LTD",
-      "ticker": "GRMN US",
-      "weight": 0.02,
-      "value": 206091,
-      "qty": 0.54
-    },
-    {
-      "rank": 356,
-      "name": "Arch Capital Group Ltd",
-      "ticker": "ACGL US",
-      "weight": 0.01,
-      "value": 147675,
-      "qty": 1.07
-    },
-    {
-      "rank": 356,
-      "name": "ZOETIS INC",
-      "ticker": "ZTS US",
-      "weight": 0.01,
-      "value": 150984,
-      "qty": 1.34
-    },
-    {
-      "rank": 356,
-      "name": "ZIMMER BIOMET HOLDINGS INC",
-      "ticker": "ZBH US",
-      "weight": 0.01,
-      "value": 88310,
-      "qty": 0.62
-    },
-    {
-      "rank": 356,
-      "name": "YUM! BRANDS INC",
-      "ticker": "YUM US",
-      "weight": 0.01,
-      "value": 197343,
-      "qty": 0.88
-    },
-    {
-      "rank": 356,
-      "name": "XYLEM INC",
-      "ticker": "XYL US",
-      "weight": 0.01,
-      "value": 98692,
-      "qty": 0.75
-    },
-    {
-      "rank": 356,
-      "name": "WORKDAY INC-CLASS A",
-      "ticker": "WDAY US",
-      "weight": 0.01,
-      "value": 142804,
-      "qty": 0.64
-    },
-    {
-      "rank": 356,
-      "name": "Williams-Sonoma Inc",
-      "ticker": "WSM US",
-      "weight": 0.01,
-      "value": 92251,
-      "qty": 0.39
-    },
-    {
-      "rank": 356,
-      "name": "WEST PHARMACEUTICAL SERVICES",
-      "ticker": "WST US",
-      "weight": 0.01,
-      "value": 117842,
-      "qty": 0.23
-    },
-    {
-      "rank": 356,
-      "name": "WEC ENERGY GROUP INC",
-      "ticker": "WEC US",
-      "weight": 0.01,
-      "value": 170032,
-      "qty": 1.08
-    },
-    {
-      "rank": 356,
-      "name": "VULCAN MATERIALS CO",
-      "ticker": "VMC US",
-      "weight": 0.01,
-      "value": 160590,
-      "qty": 0.42
-    },
-    {
-      "rank": 356,
-      "name": "Vylor Inc",
-      "ticker": "VYLR US",
-      "weight": 0.01,
-      "value": 197991,
-      "qty": 2.19
-    },
-    {
-      "rank": 356,
-      "name": "VICI PROPERTIES INC",
-      "ticker": "VICI US",
-      "weight": 0.01,
-      "value": 116489,
-      "qty": 3.62
-    },
-    {
-      "rank": 356,
-      "name": "VIATRIS Inc.",
-      "ticker": "VTRS US",
-      "weight": 0.01,
-      "value": 98604,
-      "qty": 3.77
-    },
-    {
-      "rank": 356,
-      "name": "VERISK ANALYTI",
-      "ticker": "VRSK US",
-      "weight": 0.01,
-      "value": 120875,
-      "qty": 0.42
-    },
-    {
-      "rank": 356,
-      "name": "VeriSign Inc",
-      "ticker": "VRSN US",
-      "weight": 0.01,
-      "value": 123481,
-      "qty": 0.27
-    },
-    {
-      "rank": 356,
-      "name": "Veralto Corp",
-      "ticker": "VLTO US",
-      "weight": 0.01,
-      "value": 125725,
-      "qty": 0.8
-    },
-    {
-      "rank": 356,
-      "name": "VEEVA SYSTEM-A",
-      "ticker": "VEEV US",
-      "weight": 0.01,
-      "value": 179593,
-      "qty": 0.49
-    },
-    {
-      "rank": 356,
-      "name": "United Airlines Holdings Inc",
-      "ticker": "UAL US",
-      "weight": 0.01,
-      "value": 154779,
-      "qty": 1.07
-    },
-    {
-      "rank": 356,
-      "name": "ULTA SALON COSMETICS & FRAGR",
-      "ticker": "ULTA US",
-      "weight": 0.01,
-      "value": 114537,
-      "qty": 0.14
-    },
-    {
-      "rank": 356,
-      "name": "TYSON FOODS INC-CL A",
-      "ticker": "TSN US",
-      "weight": 0.01,
-      "value": 79109,
-      "qty": 0.93
-    },
-    {
-      "rank": 356,
-      "name": "TWILIO",
-      "ticker": "TWLO US",
-      "weight": 0.01,
-      "value": 120051,
-      "qty": 0.51
-    },
-    {
-      "rank": 356,
-      "name": "TRACTOR SUPPLY COMPANY",
-      "ticker": "TSCO US",
-      "weight": 0.01,
-      "value": 82954,
-      "qty": 1.7
-    },
-    {
-      "rank": 356,
-      "name": "Texas Pacific Land Corp",
-      "ticker": "TPL US",
-      "weight": 0.01,
-      "value": 70853,
-      "qty": 0.19
-    },
-    {
-      "rank": 356,
-      "name": "TERADYNE INC",
-      "ticker": "TER US",
-      "weight": 0.01,
-      "value": 150115,
-      "qty": 0.51
-    },
-    {
-      "rank": 356,
-      "name": "TELEDYNE TECHNOLOGIES INC",
-      "ticker": "TDY US",
-      "weight": 0.01,
-      "value": 133696,
-      "qty": 0.15
-    },
-    {
-      "rank": 356,
-      "name": "TAPESTRY INC",
-      "ticker": "TPR US",
-      "weight": 0.01,
-      "value": 112762,
-      "qty": 0.65
-    },
-    {
-      "rank": 356,
-      "name": "TAKE-TWO INTERACTIVE SOFTWRE",
-      "ticker": "TTWO US",
-      "weight": 0.01,
-      "value": 163668,
-      "qty": 0.58
-    },
-    {
-      "rank": 356,
-      "name": "SYSCO HOLDINGS CORP",
-      "ticker": "SYY US",
-      "weight": 0.01,
-      "value": 170046,
-      "qty": 1.62
-    },
-    {
-      "rank": 356,
-      "name": "SYNCHRONY FINANCIAL",
-      "ticker": "SYF US",
-      "weight": 0.01,
-      "value": 87350,
-      "qty": 1.02
-    },
-    {
-      "rank": 356,
-      "name": "Super Micro Computer Inc",
-      "ticker": "SMCI US",
-      "weight": 0.01,
-      "value": 69512,
-      "qty": 1.88
-    },
-    {
-      "rank": 356,
-      "name": "STEEL DYNAMICS INC",
-      "ticker": "STLD US",
-      "weight": 0.01,
-      "value": 130927,
-      "qty": 0.44
-    },
-    {
-      "rank": 356,
-      "name": "STATE STREET CORP",
-      "ticker": "STT US",
-      "weight": 0.01,
-      "value": 188815,
-      "qty": 0.89
-    },
-    {
-      "rank": 356,
-      "name": "Block Inc",
-      "ticker": "XYZ US",
-      "weight": 0.01,
-      "value": 177776,
-      "qty": 1.79
-    },
-    {
-      "rank": 356,
-      "name": "SOUTHWEST AIRLINES CO",
-      "ticker": "LUV US",
-      "weight": 0.01,
-      "value": 93875,
-      "qty": 1.61
-    },
-    {
-      "rank": 356,
-      "name": "SNAP-ON INC",
-      "ticker": "SNA US",
-      "weight": 0.01,
-      "value": 80004,
-      "qty": 0.17
-    },
-    {
-      "rank": 356,
-      "name": "SKYWORKS SOLUTIONS INC",
-      "ticker": "SWKS US",
-      "weight": 0.01,
-      "value": 78585,
-      "qty": 0.75
-    },
-    {
-      "rank": 356,
-      "name": "SBA COMM",
-      "ticker": "US78410G1040",
-      "weight": 0.01,
-      "value": 87459,
-      "qty": 0.34
-    },
-    {
-      "rank": 356,
-      "name": "ROPER TECHNOLOGIES INC",
-      "ticker": "ROP US",
-      "weight": 0.01,
-      "value": 199305,
-      "qty": 0.33
-    },
-    {
-      "rank": 356,
-      "name": "ROCKWELL AUTOMATION INC",
-      "ticker": "ROK US",
-      "weight": 0.01,
-      "value": 194437,
-      "qty": 0.36
-    },
-    {
-      "rank": 356,
-      "name": "Rocket Cos Inc",
-      "ticker": "RKT US",
-      "weight": 0.01,
-      "value": 67063,
-      "qty": 3.21
-    },
-    {
-      "rank": 356,
-      "name": "RESMED INC",
-      "ticker": "RMD US",
-      "weight": 0.01,
-      "value": 149444,
-      "qty": 0.46
-    },
-    {
-      "rank": 356,
-      "name": "REGIONS FINANCIAL CORP",
-      "ticker": "RF US",
-      "weight": 0.01,
-      "value": 91494,
-      "qty": 2.79
-    },
-    {
-      "rank": 356,
-      "name": "Reddit Inc",
-      "ticker": "RDDT US",
-      "weight": 0.01,
-      "value": 73909,
-      "qty": 0.48
-    },
-    {
-      "rank": 356,
-      "name": "RAYMOND JAMES FINANCIAL INC",
-      "ticker": "RJF US",
-      "weight": 0.01,
-      "value": 117926,
-      "qty": 0.57
-    },
-    {
-      "rank": 356,
-      "name": "QUEST DIAGNOSTICS INC",
-      "ticker": "DGX US",
-      "weight": 0.01,
-      "value": 130421,
-      "qty": 0.36
-    },
-    {
-      "rank": 356,
-      "name": "Qnity Electronics Inc",
-      "ticker": "Q US",
-      "weight": 0.01,
-      "value": 99239,
-      "qty": 0.69
-    },
-    {
-      "rank": 356,
-      "name": "PULTEGROUP INC",
-      "ticker": "PHM US",
-      "weight": 0.01,
-      "value": 91312,
-      "qty": 0.6
-    },
-    {
-      "rank": 356,
-      "name": "PUBLIC SERVICE ENTERPRISE GP",
-      "ticker": "PEG US",
-      "weight": 0.01,
-      "value": 165574,
-      "qty": 1.64
-    },
-    {
-      "rank": 356,
-      "name": "PRUDENTIAL FINANCIAL INC",
-      "ticker": "PRU US",
-      "weight": 0.01,
-      "value": 168002,
-      "qty": 1.13
-    },
-    {
-      "rank": 356,
-      "name": "PRINCIPAL FINANCIAL GROUP",
-      "ticker": "PFG US",
-      "weight": 0.01,
-      "value": 85046,
-      "qty": 0.64
-    },
-    {
-      "rank": 356,
-      "name": "T ROWE PRICE GROUP INC",
-      "ticker": "TROW US",
-      "weight": 0.01,
-      "value": 88942,
-      "qty": 0.7
-    },
-    {
-      "rank": 356,
-      "name": "Revvity inc",
-      "ticker": "RVTY US",
-      "weight": 0.01,
-      "value": 78362,
-      "qty": 0.37
-    },
-    {
-      "rank": 356,
-      "name": "PAYCHEX INC",
-      "ticker": "PAYX US",
-      "weight": 0.01,
-      "value": 158380,
-      "qty": 1.05
-    },
-    {
-      "rank": 356,
-      "name": "PACKAGING CORP OF AMERICA",
-      "ticker": "PKG US",
-      "weight": 0.01,
-      "value": 90217,
-      "qty": 0.29
-    },
-    {
-      "rank": 356,
-      "name": "PTC INC",
-      "ticker": "PTC US",
-      "weight": 0.01,
-      "value": 94706,
-      "qty": 0.36
-    },
-    {
-      "rank": 356,
-      "name": "PPL CORP",
-      "ticker": "PPL US",
-      "weight": 0.01,
-      "value": 110398,
-      "qty": 2.47
-    },
-    {
-      "rank": 356,
-      "name": "PPG INDUSTRIES INC",
-      "ticker": "PPG US",
-      "weight": 0.01,
-      "value": 114071,
-      "qty": 0.73
-    },
-    {
-      "rank": 356,
-      "name": "P G & E CORP",
-      "ticker": "PCG US",
-      "weight": 0.01,
-      "value": 145164,
-      "qty": 7.24
-    },
-    {
-      "rank": 356,
-      "name": "OTIS WORLDWIDE CORP",
-      "ticker": "OTIS US",
-      "weight": 0.01,
-      "value": 119119,
-      "qty": 1.25
-    },
-    {
-      "rank": 356,
-      "name": "ON SEMICONDUCTOR",
-      "ticker": "ON US",
-      "weight": 0.01,
-      "value": 117960,
-      "qty": 1.28
-    },
-    {
-      "rank": 356,
-      "name": "OMNICOM GROUP",
-      "ticker": "OMC US",
-      "weight": 0.01,
-      "value": 109702,
-      "qty": 0.9
-    },
-    {
-      "rank": 356,
-      "name": "OLD DOMINION FREIGHT LINE",
-      "ticker": "ODFL US",
-      "weight": 0.01,
-      "value": 140315,
-      "qty": 0.61
-    },
-    {
-      "rank": 356,
-      "name": "OKTA INC",
-      "ticker": "OKTA US",
-      "weight": 0.01,
-      "value": 169324,
-      "qty": 0.55
-    },
-    {
-      "rank": 356,
-      "name": "OCCIDENTAL PETROLEUM CORP",
-      "ticker": "OXY US",
-      "weight": 0.01,
-      "value": 168439,
-      "qty": 2.4
-    },
-    {
-      "rank": 356,
-      "name": "Gen Digital Inc",
-      "ticker": "GEN US",
-      "weight": 0.01,
-      "value": 76721,
-      "qty": 1.75
-    },
-    {
-      "rank": 356,
-      "name": "NORTHERN TRUST CORP",
-      "ticker": "NTRS US",
-      "weight": 0.01,
-      "value": 123372,
-      "qty": 0.59
-    },
-    {
-      "rank": 356,
-      "name": "NORDSON CORP",
-      "ticker": "NDSN US",
-      "weight": 0.01,
-      "value": 74132,
-      "qty": 0.17
-    },
-    {
-      "rank": 356,
-      "name": "NISOURCE INC",
-      "ticker": "NI US",
-      "weight": 0.01,
-      "value": 92126,
-      "qty": 1.58
-    },
-    {
-      "rank": 356,
-      "name": "NIKE INC -CL B",
-      "ticker": "NKE US",
-      "weight": 0.01,
-      "value": 176096,
-      "qty": 3.96
-    },
-    {
-      "rank": 356,
-      "name": "NETAPP INC",
-      "ticker": "NTAP US",
-      "weight": 0.01,
-      "value": 179019,
-      "qty": 0.65
-    },
-    {
-      "rank": 356,
-      "name": "NRG ENERGY INC",
-      "ticker": "NRG US",
-      "weight": 0.01,
-      "value": 100880,
-      "qty": 0.69
-    },
-    {
-      "rank": 356,
-      "name": "MICROCHIP TECHNOLOGY INC",
-      "ticker": "MCHP US",
-      "weight": 0.01,
-      "value": 160919,
-      "qty": 1.79
-    },
-    {
-      "rank": 356,
-      "name": "METTLER-TOLEDO INTERNATIONAL",
-      "ticker": "MTD US",
-      "weight": 0.01,
-      "value": 158260,
-      "qty": 0.07
-    },
-    {
-      "rank": 356,
-      "name": "MARTIN MARIETTA MATERIALS",
-      "ticker": "MLM US",
-      "weight": 0.01,
-      "value": 151220,
-      "qty": 0.2
-    },
-    {
-      "rank": 356,
-      "name": "M & T BANK CORP",
-      "ticker": "MTB US",
-      "weight": 0.01,
-      "value": 120586,
-      "qty": 0.47
-    },
-    {
-      "rank": 356,
-      "name": "LOEWS CORP",
-      "ticker": "L US",
-      "weight": 0.01,
-      "value": 76720,
-      "qty": 0.54
-    },
-    {
-      "rank": 356,
-      "name": "LIVE NATION ENTERTAINMENT IN",
-      "ticker": "LYV US",
-      "weight": 0.01,
-      "value": 137186,
-      "qty": 0.52
-    },
-    {
-      "rank": 356,
-      "name": "LEIDOS HOLDINGS",
-      "ticker": "LDOS US",
-      "weight": 0.01,
-      "value": 74607,
-      "qty": 0.4
-    },
-    {
-      "rank": 356,
-      "name": "ESTEE LAUDER COMPANIES-CL A",
-      "ticker": "EL US",
-      "weight": 0.01,
-      "value": 112603,
-      "qty": 0.81
-    },
-    {
-      "rank": 356,
-      "name": "LABCORP HOLDINGS INC",
-      "ticker": "LH US",
-      "weight": 0.01,
-      "value": 137511,
-      "qty": 0.27
-    },
-    {
-      "rank": 356,
-      "name": "KROGER CO",
-      "ticker": "KR US",
-      "weight": 0.01,
-      "value": 166315,
-      "qty": 1.8
-    },
-    {
-      "rank": 356,
-      "name": "KRAFT HEINZ CO/THE",
-      "ticker": "KHC US",
-      "weight": 0.01,
-      "value": 93210,
-      "qty": 2.84
-    },
-    {
-      "rank": 356,
-      "name": "KIMCO REALTY CORP",
-      "ticker": "US49446R1095",
-      "weight": 0.01,
-      "value": 72917,
-      "qty": 2.18
-    },
-    {
-      "rank": 356,
-      "name": "KEYCORP",
-      "ticker": "KEY US",
-      "weight": 0.01,
-      "value": 71600,
-      "qty": 2.95
-    },
-    {
-      "rank": 356,
-      "name": "JACOBS SOLUTIONS INC",
-      "ticker": "J US",
-      "weight": 0.01,
-      "value": 74907,
-      "qty": 0.38
-    },
-    {
-      "rank": 356,
-      "name": "Jabil Inc",
-      "ticker": "JBL US",
-      "weight": 0.01,
-      "value": 136678,
-      "qty": 0.34
-    },
-    {
-      "rank": 356,
-      "name": "IRON MOUNTAIN INC",
-      "ticker": "US46284V1017",
-      "weight": 0.01,
-      "value": 151277,
-      "qty": 0.98
-    },
-    {
-      "rank": 356,
-      "name": "IQVIA HOLDINGS",
-      "ticker": "IQV US",
-      "weight": 0.01,
-      "value": 199570,
-      "qty": 0.54
-    },
-    {
-      "rank": 356,
-      "name": "INTERNATIONAL PAPER CO",
-      "ticker": "IP US",
-      "weight": 0.01,
-      "value": 69961,
-      "qty": 1.74
-    },
-    {
-      "rank": 356,
-      "name": "INTL FLAVORS & FRAGRANCES",
-      "ticker": "IFF US",
-      "weight": 0.01,
-      "value": 86325,
-      "qty": 0.82
-    },
-    {
-      "rank": 356,
-      "name": "Interactive Brokers Group Inc",
-      "ticker": "IBKR US",
-      "weight": 0.01,
-      "value": 164939,
-      "qty": 1.49
-    },
-    {
-      "rank": 356,
-      "name": "INGERSOLL-RAND Inc",
-      "ticker": "IR US",
-      "weight": 0.01,
-      "value": 127781,
-      "qty": 1.12
-    },
-    {
-      "rank": 356,
-      "name": "INCYTE CORP",
-      "ticker": "INCY US",
-      "weight": 0.01,
-      "value": 85980,
-      "qty": 0.56
-    },
-    {
-      "rank": 356,
-      "name": "ILLUMINA INC",
-      "ticker": "ILMN US",
-      "weight": 0.01,
-      "value": 155453,
-      "qty": 0.5
-    },
-    {
-      "rank": 356,
-      "name": "IDEX",
-      "ticker": "IEX US",
-      "weight": 0.01,
-      "value": 74191,
-      "qty": 0.24
-    },
-    {
-      "rank": 356,
-      "name": "HUNTINGTON BANCSHARES INC",
-      "ticker": "HBAN US",
-      "weight": 0.01,
-      "value": 120176,
-      "qty": 6.62
-    },
-    {
-      "rank": 356,
-      "name": "HUNT (JB) TRANSPRT SVCS INC",
-      "ticker": "JBHT US",
-      "weight": 0.01,
-      "value": 71915,
-      "qty": 0.24
-    },
-    {
-      "rank": 356,
-      "name": "Hubbell Inc",
-      "ticker": "HUBB US",
-      "weight": 0.01,
-      "value": 101012,
-      "qty": 0.17
-    },
-    {
-      "rank": 356,
-      "name": "HOST HOTELS & RESORTS INC",
-      "ticker": "US44107P1049",
-      "weight": 0.01,
-      "value": 72103,
-      "qty": 2.25
-    },
-    {
-      "rank": 356,
-      "name": "HERSHEY CO/THE",
-      "ticker": "HSY US",
-      "weight": 0.01,
-      "value": 112040,
-      "qty": 0.48
-    },
-    {
-      "rank": 356,
-      "name": "Hartford Insurance Group Inc/The",
-      "ticker": "HIG US",
-      "weight": 0.01,
-      "value": 151969,
-      "qty": 0.88
-    },
-    {
-      "rank": 356,
-      "name": "HALLIBURTON CO",
-      "ticker": "HAL US",
-      "weight": 0.01,
-      "value": 112670,
-      "qty": 2.72
-    },
-    {
-      "rank": 356,
-      "name": "HP INC",
-      "ticker": "HPQ US",
-      "weight": 0.01,
-      "value": 130243,
-      "qty": 2.96
-    },
-    {
-      "rank": 356,
-      "name": "GLOBAL PAYMENTS INC",
-      "ticker": "GPN US",
-      "weight": 0.01,
-      "value": 88083,
-      "qty": 0.73
-    },
-    {
-      "rank": 356,
-      "name": "GENUINE PARTS CO",
-      "ticker": "GPC US",
-      "weight": 0.01,
-      "value": 71838,
-      "qty": 0.45
-    },
-    {
-      "rank": 356,
-      "name": "GENERAL MILLS INC",
-      "ticker": "GIS US",
-      "weight": 0.01,
-      "value": 72716,
-      "qty": 1.76
-    },
-    {
-      "rank": 356,
-      "name": "GE HealthCare Technologies Inc",
-      "ticker": "GEHC US",
-      "weight": 0.01,
-      "value": 158490,
-      "qty": 1.49
-    },
-    {
-      "rank": 356,
-      "name": "FOX Corp Class A",
-      "ticker": "FOXA US",
-      "weight": 0.01,
-      "value": 112886,
-      "qty": 1.14
-    },
-    {
-      "rank": 356,
-      "name": "FORTIVE CORP",
-      "ticker": "FTV US",
-      "weight": 0.01,
-      "value": 85155,
-      "qty": 0.98
-    },
-    {
-      "rank": 356,
-      "name": "FIRSTENERGY CORP",
-      "ticker": "FE US",
-      "weight": 0.01,
-      "value": 104617,
-      "qty": 1.71
-    },
-    {
-      "rank": 356,
-      "name": "Fiserv Inc",
-      "ticker": "FISV US",
-      "weight": 0.01,
-      "value": 118401,
-      "qty": 1.75
-    },
-    {
-      "rank": 356,
-      "name": "FIRST SOLAR INC",
-      "ticker": "FSLR US",
-      "weight": 0.01,
-      "value": 70026,
-      "qty": 0.35
-    },
-    {
-      "rank": 356,
-      "name": "FIFTH THIRD BANCORP",
-      "ticker": "FITB US",
-      "weight": 0.01,
-      "value": 187535,
-      "qty": 2.97
-    },
-    {
-      "rank": 356,
-      "name": "F5 INC",
-      "ticker": "FFIV US",
-      "weight": 0.01,
-      "value": 114236,
-      "qty": 0.19
-    },
-    {
-      "rank": 356,
-      "name": "EXTRA SPACE STORAGE INC",
-      "ticker": "US30225T1025",
-      "weight": 0.01,
-      "value": 146670,
-      "qty": 0.69
-    },
-    {
-      "rank": 356,
-      "name": "EXPEDITORS INTL WASH INC",
-      "ticker": "EXPD US",
-      "weight": 0.01,
-      "value": 113839,
-      "qty": 0.42
-    },
-    {
-      "rank": 356,
-      "name": "EXPEDIA INC",
-      "ticker": "EXPE US",
-      "weight": 0.01,
-      "value": 116582,
-      "qty": 0.37
-    },
-    {
-      "rank": 356,
-      "name": "EXELON CORP",
-      "ticker": "EXC US",
-      "weight": 0.01,
-      "value": 200062,
-      "qty": 3.4
-    },
-    {
-      "rank": 356,
-      "name": "EVERSOURCE ENERGY",
-      "ticker": "ES US",
-      "weight": 0.01,
-      "value": 116460,
-      "qty": 1.24
-    },
-    {
-      "rank": 356,
-      "name": "EVERGY INC",
-      "ticker": "EVRG US",
-      "weight": 0.01,
-      "value": 87037,
-      "qty": 0.77
-    },
-    {
-      "rank": 356,
-      "name": "ESSEX PROPERTY TRUST INC",
-      "ticker": "ESS US",
-      "weight": 0.01,
-      "value": 79134,
-      "qty": 0.21
-    },
-    {
-      "rank": 356,
-      "name": "EQUIFAX INC",
-      "ticker": "EFX US",
-      "weight": 0.01,
-      "value": 87896,
-      "qty": 0.38
-    },
-    {
-      "rank": 356,
-      "name": "EMCOR Group Inc",
-      "ticker": "EME US",
-      "weight": 0.01,
-      "value": 129055,
-      "qty": 0.14
-    },
-    {
-      "rank": 356,
-      "name": "EDISON INTERNATIONAL",
-      "ticker": "EIX US",
-      "weight": 0.01,
-      "value": 109132,
-      "qty": 1.26
-    },
-    {
-      "rank": 356,
-      "name": "EBAY INC",
-      "ticker": "EBAY US",
-      "weight": 0.01,
-      "value": 171118,
-      "qty": 1.3
-    },
-    {
-      "rank": 356,
-      "name": "EQT CORP",
-      "ticker": "EQT US",
-      "weight": 0.01,
-      "value": 134147,
-      "qty": 2.06
-    },
-    {
-      "rank": 356,
-      "name": "DUPONT DE NEMOURS",
-      "ticker": "DD US",
-      "weight": 0.01,
-      "value": 89261,
-      "qty": 0.44
-    },
-    {
-      "rank": 356,
-      "name": "DOW Inc",
-      "ticker": "DOW US",
-      "weight": 0.01,
-      "value": 82850,
-      "qty": 2.38
-    },
-    {
-      "rank": 356,
-      "name": "DOVER CORP",
-      "ticker": "DOV US",
-      "weight": 0.01,
-      "value": 115311,
-      "qty": 0.44
-    },
-    {
-      "rank": 356,
-      "name": "DOLLAR TREE INC",
-      "ticker": "DLTR US",
-      "weight": 0.01,
-      "value": 122001,
-      "qty": 0.62
-    },
-    {
-      "rank": 356,
-      "name": "DOLLAR GENERAL CORP",
-      "ticker": "DG US",
-      "weight": 0.01,
-      "value": 134177,
-      "qty": 0.72
-    },
-    {
-      "rank": 356,
-      "name": "DIAMONDBACK ENERGY INC",
-      "ticker": "FANG US",
-      "weight": 0.01,
-      "value": 156577,
-      "qty": 0.67
-    },
-    {
-      "rank": 356,
-      "name": "DEXCOM",
-      "ticker": "DXCM US",
-      "weight": 0.01,
-      "value": 134104,
-      "qty": 1.23
-    },
-    {
-      "rank": 356,
-      "name": "DARDEN RESTAURANTS INC",
-      "ticker": "DRI US",
-      "weight": 0.01,
-      "value": 121021,
-      "qty": 0.37
-    },
-    {
-      "rank": 356,
-      "name": "DTE ENERGY COMPANY",
-      "ticker": "DTE US",
-      "weight": 0.01,
-      "value": 125160,
-      "qty": 0.68
-    },
-    {
-      "rank": 356,
-      "name": "DR HORTON INC",
-      "ticker": "DHI US",
-      "weight": 0.01,
-      "value": 142271,
-      "qty": 0.81
-    },
-    {
-      "rank": 356,
-      "name": "CROWN CASTLE Inc",
-      "ticker": "US22822V1017",
-      "weight": 0.01,
-      "value": 171845,
-      "qty": 1.4
-    },
-    {
-      "rank": 356,
-      "name": "CORPAY INC",
-      "ticker": "CPAY US",
-      "weight": 0.01,
-      "value": 132081,
-      "qty": 0.21
-    },
-    {
-      "rank": 356,
-      "name": "COPART",
-      "ticker": "CPRT US",
-      "weight": 0.01,
-      "value": 126323,
-      "qty": 2.77
-    },
-    {
-      "rank": 356,
-      "name": "CONSTELLATION BRANDS INC-A",
-      "ticker": "STZ US",
-      "weight": 0.01,
-      "value": 87636,
-      "qty": 0.49
-    },
-    {
-      "rank": 356,
-      "name": "CONSOLIDATED EDISON INC",
-      "ticker": "ED US",
-      "weight": 0.01,
-      "value": 192448,
-      "qty": 1.22
-    },
-    {
-      "rank": 356,
-      "name": "Comfort Systems USA Inc",
-      "ticker": "FIX US",
-      "weight": 0.01,
-      "value": 175051,
-      "qty": 0.11
-    },
-    {
-      "rank": 356,
-      "name": "Coinbase Global Inc",
-      "ticker": "COIN US",
-      "weight": 0.01,
-      "value": 100549,
-      "qty": 0.74
-    },
-    {
-      "rank": 356,
-      "name": "COGNIZANT TECH SOLUTIONS-A",
-      "ticker": "CTSH US",
-      "weight": 0.01,
-      "value": 119074,
-      "qty": 1.47
-    },
-    {
-      "rank": 356,
-      "name": "CITIZENS FINANCIAL GROUP",
-      "ticker": "CFG US",
-      "weight": 0.01,
-      "value": 103083,
-      "qty": 1.38
-    },
-    {
-      "rank": 356,
-      "name": "CINCINNATI FINANCIAL CORP",
-      "ticker": "CINF US",
-      "weight": 0.01,
-      "value": 120589,
-      "qty": 0.5
-    },
-    {
-      "rank": 356,
-      "name": "Ciena Corp",
-      "ticker": "CIEN US",
-      "weight": 0.01,
-      "value": 167849,
-      "qty": 0.47
-    },
-    {
-      "rank": 356,
-      "name": "CHURCH & DWIGHT CO INC",
-      "ticker": "CHD US",
-      "weight": 0.01,
-      "value": 115393,
-      "qty": 0.78
-    },
-    {
-      "rank": 356,
-      "name": "Expand Energy Corp",
-      "ticker": "EXE US",
-      "weight": 0.01,
-      "value": 87450,
-      "qty": 0.76
-    },
-    {
-      "rank": 356,
-      "name": "CHARTER COMMUNICATIONS INC-A",
-      "ticker": "CHTR US",
-      "weight": 0.01,
-      "value": 93637,
-      "qty": 0.38
-    },
-    {
-      "rank": 356,
-      "name": "CHARLES RIVER LABORATORIES",
-      "ticker": "CRL US",
-      "weight": 0.01,
-      "value": 77001,
-      "qty": 0.16
-    },
-    {
-      "rank": 356,
-      "name": "CENTERPOINT ENERGY INC",
-      "ticker": "CNP US",
-      "weight": 0.01,
-      "value": 118927,
-      "qty": 2.18
-    },
-    {
-      "rank": 356,
-      "name": "CENTENE CORP",
-      "ticker": "CNC US",
-      "weight": 0.01,
-      "value": 140112,
-      "qty": 1.63
-    },
-    {
-      "rank": 356,
-      "name": "Casey's General Stores Inc",
-      "ticker": "CASY US",
-      "weight": 0.01,
-      "value": 125628,
-      "qty": 0.12
-    },
-    {
-      "rank": 356,
-      "name": "CARRIER GLOBAL CORP",
-      "ticker": "CARR US",
-      "weight": 0.01,
-      "value": 183186,
-      "qty": 2.69
-    },
-    {
-      "rank": 356,
-      "name": "CMS ENERGY CORP",
-      "ticker": "CMS US",
-      "weight": 0.01,
-      "value": 97618,
-      "qty": 1.03
-    },
-    {
-      "rank": 356,
-      "name": "CH Robinson Worldwide Inc",
-      "ticker": "CHRW US",
-      "weight": 0.01,
-      "value": 74785,
-      "qty": 0.38
-    },
-    {
-      "rank": 356,
-      "name": "CF INDUSTRIES HOLDINGS INC",
-      "ticker": "CF US",
-      "weight": 0.01,
-      "value": 70991,
-      "qty": 0.48
-    },
-    {
-      "rank": 356,
-      "name": "CDW CORP/DE",
-      "ticker": "CDW US",
-      "weight": 0.01,
-      "value": 102996,
-      "qty": 0.41
-    },
-    {
-      "rank": 356,
-      "name": "CBRE GROUP INC - A",
-      "ticker": "CBRE US",
-      "weight": 0.01,
-      "value": 173672,
-      "qty": 0.93
-    },
-    {
-      "rank": 356,
-      "name": "CBOE Holdings Inc",
-      "ticker": "CBOE US",
-      "weight": 0.01,
-      "value": 169574,
-      "qty": 0.34
-    },
-    {
-      "rank": 356,
-      "name": "BROWN & BROWN INC",
-      "ticker": "BRO US",
-      "weight": 0.01,
-      "value": 93169,
-      "qty": 0.94
-    },
-    {
-      "rank": 356,
-      "name": "BROADRIDGE FINANCIAL SOLUTIO",
-      "ticker": "BR US",
-      "weight": 0.01,
-      "value": 98008,
-      "qty": 0.37
-    },
-    {
-      "rank": 356,
-      "name": "BIOGEN",
-      "ticker": "BIIB US",
-      "weight": 0.01,
-      "value": 199262,
-      "qty": 0.49
-    },
-    {
-      "rank": 356,
-      "name": "BEST BUY CO INC",
-      "ticker": "BBY US",
-      "weight": 0.01,
-      "value": 80445,
-      "qty": 0.65
-    },
-    {
-      "rank": 356,
-      "name": "WR BERKLEY CORP",
-      "ticker": "WRB US",
-      "weight": 0.01,
-      "value": 73998,
-      "qty": 0.74
-    },
-    {
-      "rank": 356,
-      "name": "BALL CORP",
-      "ticker": "BALL US",
-      "weight": 0.01,
-      "value": 74418,
-      "qty": 0.86
-    },
-    {
-      "rank": 356,
-      "name": "AXON ENTERPRISE INC",
-      "ticker": "AXON US",
-      "weight": 0.01,
-      "value": 158884,
-      "qty": 0.27
-    },
-    {
-      "rank": 356,
-      "name": "ATMOS ENERGY CORP",
-      "ticker": "ATO US",
-      "weight": 0.01,
-      "value": 124886,
-      "qty": 0.56
-    },
-    {
-      "rank": 356,
-      "name": "Ares Management Corp",
-      "ticker": "ARES US",
-      "weight": 0.01,
-      "value": 130787,
-      "qty": 0.74
-    },
-    {
-      "rank": 356,
-      "name": "ARCHER-DANIELS-MIDLAND CO",
-      "ticker": "ADM US",
-      "weight": 0.01,
-      "value": 128969,
-      "qty": 1.56
-    },
-    {
-      "rank": 356,
-      "name": "AMERIPRISE FINANCIAL INC",
-      "ticker": "AMP US",
-      "weight": 0.01,
-      "value": 187872,
-      "qty": 0.29
-    },
-    {
-      "rank": 356,
-      "name": "AMERICAN WATER WORKS CO INC",
-      "ticker": "AWK US",
-      "weight": 0.01,
-      "value": 133531,
-      "qty": 0.65
-    },
-    {
-      "rank": 356,
-      "name": "AMERICAN INTERNATIONAL GROUP",
-      "ticker": "AIG US",
-      "weight": 0.01,
-      "value": 175832,
-      "qty": 1.7
-    },
-    {
-      "rank": 356,
-      "name": "AMEREN CORPORATION",
-      "ticker": "AEE US",
-      "weight": 0.01,
-      "value": 133385,
-      "qty": 0.91
-    },
-    {
-      "rank": 356,
-      "name": "ALLIANT ENERGY CORP",
-      "ticker": "LNT US",
-      "weight": 0.01,
-      "value": 80967,
-      "qty": 0.85
-    },
-    {
-      "rank": 356,
-      "name": "Akamai Technologies Inc",
-      "ticker": "AKAM US",
-      "weight": 0.01,
-      "value": 74453,
-      "qty": 0.47
-    },
-    {
-      "rank": 356,
-      "name": "Flex Ltd",
-      "ticker": "FLEX US",
-      "weight": 0.01,
-      "value": 137888,
-      "qty": 1.21
-    },
-    {
-      "rank": 356,
-      "name": "SharkNinja Inc",
-      "ticker": "SN US",
-      "weight": 0.01,
-      "value": 88698,
-      "qty": 0.27
-    },
-    {
-      "rank": 356,
-      "name": "AMCOR PLC",
-      "ticker": "AMCR US",
-      "weight": 0.01,
-      "value": 84038,
-      "qty": 1.52
-    },
-    {
-      "rank": 356,
-      "name": "STERIS PLC",
-      "ticker": "STE US",
-      "weight": 0.01,
-      "value": 107889,
-      "qty": 0.32
-    },
-    {
-      "rank": 356,
-      "name": "ALLEGION PLC",
-      "ticker": "ALLE US",
-      "weight": 0.01,
-      "value": 68356,
-      "qty": 0.28
-    },
-    {
-      "rank": 356,
-      "name": "WILLIS TOWERS WATSON PLC",
-      "ticker": "WTW US",
-      "weight": 0.01,
-      "value": 142539,
-      "qty": 0.3
-    },
-    {
-      "rank": 356,
-      "name": "Smurfit WestRock PLC",
-      "ticker": "SW US",
-      "weight": 0.01,
-      "value": 89996,
-      "qty": 1.72
-    },
-    {
-      "rank": 356,
-      "name": "ROIVANT SCIENCES Ltd",
-      "ticker": "ROIV US",
-      "weight": 0.01,
-      "value": 104298,
-      "qty": 1.79
-    },
-    {
-      "rank": 356,
-      "name": "CARNIVAL CORP LTD",
-      "ticker": "CCL US",
-      "weight": 0.01,
-      "value": 167504,
-      "qty": 4.11
-    },
-    {
-      "rank": 542,
-      "name": "Everest Group Ltd.",
-      "ticker": "EG US",
-      "weight": 0,
-      "value": 59252,
-      "qty": 0.11
-    },
-    {
-      "rank": 542,
-      "name": "INVESCO LTD",
-      "ticker": "IVZ US",
-      "weight": 0,
-      "value": 54436,
-      "qty": 1.44
-    },
-    {
-      "rank": 542,
-      "name": "NORWEGIAN CRUISE LINE HOLDIN",
-      "ticker": "NCLH US",
-      "weight": 0,
-      "value": 37214,
-      "qty": 1.51
-    },
-    {
-      "rank": 542,
-      "name": "설정현금액",
-      "ticker": "CASH00000001",
-      "weight": 0,
-      "value": 1314583976,
-      "qty": 0
-    },
-    {
-      "rank": 542,
-      "name": "BUNGE GLOBAL SA",
-      "ticker": "BG US",
-      "weight": 0,
-      "value": 60994,
-      "qty": 0.52
-    },
-    {
-      "rank": 542,
-      "name": "PENTAIR PLC",
-      "ticker": "PNR US",
-      "weight": 0,
-      "value": 46240,
-      "qty": 0.52
-    },
-    {
-      "rank": 542,
-      "name": "APTIV PLC",
-      "ticker": "APTV US",
-      "weight": 0,
-      "value": 33633,
-      "qty": 0.67
-    },
-    {
-      "rank": 542,
-      "name": "LYONDELLBASELL INDU-CL A",
-      "ticker": "LYB US",
-      "weight": 0,
-      "value": 53512,
-      "qty": 0.85
-    },
-    {
-      "rank": 542,
-      "name": "ALBEMARLE CORP",
-      "ticker": "ALB US",
-      "weight": 0,
-      "value": 43088,
-      "qty": 0.39
-    },
-    {
-      "rank": 542,
-      "name": "ALIGN TECHNOLOGY",
-      "ticker": "ALGN US",
-      "weight": 0,
-      "value": 43267,
-      "qty": 0.22
-    },
-    {
-      "rank": 542,
-      "name": "APA CORPORATION",
-      "ticker": "APA US",
-      "weight": 0,
-      "value": 61581,
-      "qty": 1.1
-    },
-    {
-      "rank": 542,
-      "name": "ASSURANT INC",
-      "ticker": "AIZ US",
-      "weight": 0,
-      "value": 65274,
-      "qty": 0.16
-    },
-    {
-      "rank": 542,
-      "name": "AVERY DENNISON CORP",
-      "ticker": "AVY US",
-      "weight": 0,
-      "value": 58788,
-      "qty": 0.25
-    },
-    {
-      "rank": 542,
-      "name": "BAXTER INTERNATIONAL INC",
-      "ticker": "BAX US",
-      "weight": 0,
-      "value": 60018,
-      "qty": 1.7
-    },
-    {
-      "rank": 542,
-      "name": "BXP Inc",
-      "ticker": "US1011211018",
-      "weight": 0,
-      "value": 45204,
-      "qty": 0.53
-    },
-    {
-      "rank": 542,
-      "name": "BROWN FORMAN CL B ORD.",
-      "ticker": "BF/B US",
-      "weight": 0,
-      "value": 21499,
-      "qty": 0.58
-    },
-    {
-      "rank": 542,
-      "name": "CAMDEN PROPERTY TRUST",
-      "ticker": "US1331311027",
-      "weight": 0,
-      "value": 44857,
-      "qty": 0.33
-    },
-    {
-      "rank": 542,
-      "name": "CLOROX COMPANY",
-      "ticker": "CLX US",
-      "weight": 0,
-      "value": 56552,
-      "qty": 0.4
-    },
-    {
-      "rank": 542,
-      "name": "COOPER COMPANIES INC",
-      "ticker": "COO US",
-      "weight": 0,
-      "value": 48921,
-      "qty": 0.62
-    },
-    {
-      "rank": 542,
-      "name": "COSTAR GROUP",
-      "ticker": "CSGP US",
-      "weight": 0,
-      "value": 56706,
-      "qty": 1.32
-    },
-    {
-      "rank": 542,
-      "name": "DAVITA HEALTHCARE PARTNERS I",
-      "ticker": "DVA US",
-      "weight": 0,
-      "value": 24269,
-      "qty": 0.11
-    },
-    {
-      "rank": 542,
-      "name": "Deckers Outdoor Corp",
-      "ticker": "DECK US",
-      "weight": 0,
-      "value": 44886,
-      "qty": 0.44
-    },
-    {
-      "rank": 542,
-      "name": "DOMINO'S PIZZA INC",
-      "ticker": "DPZ US",
-      "weight": 0,
-      "value": 55632,
-      "qty": 0.11
-    },
-    {
-      "rank": 542,
-      "name": "EchoStar Corp",
-      "ticker": "ECHO US",
-      "weight": 0,
-      "value": 63222,
-      "qty": 0.46
-    },
-    {
-      "rank": 542,
-      "name": "Erie Indemnity Co",
-      "ticker": "ERIE US",
-      "weight": 0,
-      "value": 27147,
-      "qty": 0.08
-    },
-    {
-      "rank": 542,
-      "name": "FACTSET RESEARCH SYSTEMS",
-      "ticker": "FDS US",
-      "weight": 0,
-      "value": 49762,
-      "qty": 0.12
-    },
-    {
-      "rank": 542,
-      "name": "Fair Isaac Corp",
-      "ticker": "FICO US",
-      "weight": 0,
-      "value": 59392,
-      "qty": 0.07
-    },
-    {
-      "rank": 542,
-      "name": "FEDERAL REALTY INVS TRUST",
-      "ticker": "FRT US",
-      "weight": 0,
-      "value": 30969,
-      "qty": 0.21
-    },
-    {
-      "rank": 542,
-      "name": "Fedex Freight Holding Co Inc",
-      "ticker": "FDXF US",
-      "weight": 0,
-      "value": 64984,
-      "qty": 0.39
-    },
-    {
-      "rank": 542,
-      "name": "FIDELITY NATIONAL INFO SERV",
-      "ticker": "FIS US",
-      "weight": 0,
-      "value": 56460,
-      "qty": 1.69
-    },
-    {
-      "rank": 542,
-      "name": "FOX Corp Class B",
-      "ticker": "FOX US",
-      "weight": 0,
-      "value": 38891,
-      "qty": 0.44
-    },
-    {
-      "rank": 542,
-      "name": "Franklin Templeton Inc",
-      "ticker": "BEN US",
-      "weight": 0,
-      "value": 40672,
-      "qty": 0.97
-    },
-    {
-      "rank": 542,
-      "name": "GARTNER INC",
-      "ticker": "IT US",
-      "weight": 0,
-      "value": 49160,
-      "qty": 0.21
-    },
-    {
-      "rank": 542,
-      "name": "GENERAC HOLDINGS INC",
-      "ticker": "GNRC US",
-      "weight": 0,
-      "value": 60798,
-      "qty": 0.19
-    },
-    {
-      "rank": 542,
-      "name": "GLOBE LIFE",
-      "ticker": "GL US",
-      "weight": 0,
-      "value": 47714,
-      "qty": 0.25
-    },
-    {
-      "rank": 542,
-      "name": "GoDaddy Inc",
-      "ticker": "GDDY US",
-      "weight": 0,
-      "value": 56189,
-      "qty": 0.4
-    },
-    {
-      "rank": 542,
-      "name": "HASBRO INC",
-      "ticker": "HAS US",
-      "weight": 0,
-      "value": 66073,
-      "qty": 0.46
-    },
-    {
-      "rank": 542,
-      "name": "HEALTHPEAK PROPERTIES INC",
-      "ticker": "US42250P1030",
-      "weight": 0,
-      "value": 63647,
-      "qty": 2.27
-    },
-    {
-      "rank": 542,
-      "name": "JACK HENRY & ASSOCIATES",
-      "ticker": "JKHY US",
-      "weight": 0,
-      "value": 48788,
-      "qty": 0.23
-    },
-    {
-      "rank": 542,
-      "name": "HORMEL FOODS CORP",
-      "ticker": "HRL US",
-      "weight": 0,
-      "value": 24018,
+      "value": 456724,
       "qty": 0.96
     },
     {
-      "rank": 542,
-      "name": "HUNTINGTON INGALLS INDUSTRIE",
-      "ticker": "HII US",
-      "weight": 0,
-      "value": 55947,
-      "qty": 0.13
+      "rank": 214,
+      "name": "CORNING INC",
+      "ticker": "GLW US",
+      "weight": 0.03,
+      "value": 370331,
+      "qty": 2.6
     },
     {
-      "rank": 542,
-      "name": "Insulet Corp",
-      "ticker": "PODD US",
-      "weight": 0,
-      "value": 44210,
-      "qty": 0.23
+      "rank": 214,
+      "name": "CONSTELLATION ENERGY",
+      "ticker": "CEG US",
+      "weight": 0.03,
+      "value": 395185,
+      "qty": 1.08
     },
     {
-      "rank": 542,
-      "name": "INVITATION HOMES",
-      "ticker": "US46187W1071",
-      "weight": 0,
-      "value": 64998,
-      "qty": 1.72
+      "rank": 214,
+      "name": "COMCAST CORP",
+      "ticker": "CMCSA US",
+      "weight": 0.03,
+      "value": 426293,
+      "qty": 11.64
     },
     {
-      "rank": 542,
-      "name": "LAS VEGAS SANDS CORP",
-      "ticker": "LVS US",
-      "weight": 0,
-      "value": 40100,
-      "qty": 0.82
+      "rank": 214,
+      "name": "Cintas Corp",
+      "ticker": "CTAS US",
+      "weight": 0.03,
+      "value": 341940,
+      "qty": 1.12
     },
     {
-      "rank": 542,
-      "name": "LENNAR CORP-A",
-      "ticker": "LEN US",
-      "weight": 0,
-      "value": 53152,
-      "qty": 0.63
+      "rank": 214,
+      "name": "CAPITAL ONE FINANCIAL CORP",
+      "ticker": "COF US",
+      "weight": 0.03,
+      "value": 451282,
+      "qty": 1.98
     },
     {
-      "rank": 542,
-      "name": "LENNOX INTERNATIONAL INC",
-      "ticker": "LII US",
-      "weight": 0,
-      "value": 47631,
-      "qty": 0.1
+      "rank": 214,
+      "name": "CVS HEALTH CORP",
+      "ticker": "CVS US",
+      "weight": 0.03,
+      "value": 446924,
+      "qty": 4.2
     },
     {
-      "rank": 542,
-      "name": "LULULEMON ATHLETICA INC",
-      "ticker": "LULU US",
-      "weight": 0,
-      "value": 42397,
-      "qty": 0.33
+      "rank": 214,
+      "name": "CSX CORP",
+      "ticker": "CSX US",
+      "weight": 0.03,
+      "value": 401629,
+      "qty": 6.06
     },
     {
-      "rank": 542,
-      "name": "MGM RESORTS INTE EQUITY",
-      "ticker": "MGM US",
-      "weight": 0,
-      "value": 25768,
-      "qty": 0.58
+      "rank": 214,
+      "name": "Blackstone Inc",
+      "ticker": "BX US",
+      "weight": 0.03,
+      "value": 378693,
+      "qty": 2.47
     },
     {
-      "rank": 542,
-      "name": "MASCO CORP",
-      "ticker": "MAS US",
-      "weight": 0,
-      "value": 65321,
-      "qty": 0.63
+      "rank": 214,
+      "name": "BANK OF NEW YORK MELLON CORP",
+      "ticker": "BNY US",
+      "weight": 0.03,
+      "value": 417621,
+      "qty": 2.21
     },
     {
-      "rank": 542,
-      "name": "MCCORMICK & CO-NON VTG SHRS",
-      "ticker": "MKC US",
-      "weight": 0,
-      "value": 53960,
-      "qty": 0.84
+      "rank": 214,
+      "name": "ELEVANCE HEALTH",
+      "ticker": "ELV US",
+      "weight": 0.03,
+      "value": 368492,
+      "qty": 0.71
     },
     {
-      "rank": 542,
-      "name": "MID-AMERICA APARTMENT COMM",
-      "ticker": "US59522J1034",
-      "weight": 0,
-      "value": 62709,
-      "qty": 0.38
+      "rank": 214,
+      "name": "AMERICAN TOWER CORP",
+      "ticker": "US03027X1000",
+      "weight": 0.03,
+      "value": 413186,
+      "qty": 1.52
     },
     {
-      "rank": 542,
-      "name": "NVR INC",
-      "ticker": "NVR US",
-      "weight": 0,
-      "value": 64882,
-      "qty": 0.01
+      "rank": 214,
+      "name": "AIRBNB INC-CLASS A",
+      "ticker": "ABNB US",
+      "weight": 0.03,
+      "value": 339779,
+      "qty": 1.4
     },
     {
-      "rank": 542,
-      "name": "NEWS CORP-CL A",
-      "ticker": "NWSA US",
-      "weight": 0,
-      "value": 42353,
-      "qty": 1.18
+      "rank": 214,
+      "name": "Adobe Inc",
+      "ticker": "ADBE US",
+      "weight": 0.03,
+      "value": 352901,
+      "qty": 1.28
     },
     {
-      "rank": 542,
-      "name": "News Corp",
-      "ticker": "NWS US",
-      "weight": 0,
-      "value": 15847,
-      "qty": 0.39
+      "rank": 214,
+      "name": "JOHNSON CONTROLS INT",
+      "ticker": "JCI US",
+      "weight": 0.03,
+      "value": 372216,
+      "qty": 1.97
     },
     {
-      "rank": 542,
-      "name": "Skydance Corp",
-      "ticker": "SKYD US",
-      "weight": 0,
-      "value": 21204,
-      "qty": 1.81
+      "rank": 264,
+      "name": "SLB LTD",
+      "ticker": "SLB US",
+      "weight": 0.02,
+      "value": 305822,
+      "qty": 4.85
     },
     {
-      "rank": 542,
-      "name": "PINNACLE WEST CAPITAL",
-      "ticker": "PNW US",
-      "weight": 0,
-      "value": 53309,
-      "qty": 0.4
+      "rank": 264,
+      "name": "XCEL ENERGY INC",
+      "ticker": "XEL US",
+      "weight": 0.02,
+      "value": 223544,
+      "qty": 2.11
     },
     {
-      "rank": 542,
-      "name": "RALPH LAUREN CORP",
-      "ticker": "RL US",
-      "weight": 0,
-      "value": 61043,
-      "qty": 0.12
+      "rank": 264,
+      "name": "WATERS CORP",
+      "ticker": "WAT US",
+      "weight": 0.02,
+      "value": 206488,
+      "qty": 0.32
     },
     {
-      "rank": 542,
-      "name": "REGENCY CENTERS CORP",
-      "ticker": "US7588491032",
-      "weight": 0,
-      "value": 54051,
+      "rank": 264,
+      "name": "WABTEC CORP",
+      "ticker": "WAB US",
+      "weight": 0.02,
+      "value": 212226,
       "qty": 0.55
     },
     {
-      "rank": 542,
-      "name": "ROLLINS",
-      "ticker": "ROL US",
-      "weight": 0,
-      "value": 50105,
-      "qty": 0.97
+      "rank": 264,
+      "name": "VISTRA ENERGY CORP",
+      "ticker": "VST US",
+      "weight": 0.02,
+      "value": 206714,
+      "qty": 1.05
     },
     {
-      "rank": 542,
-      "name": "Henry Schein Inc",
-      "ticker": "HSIC US",
-      "weight": 0,
-      "value": 35831,
-      "qty": 0.31
+      "rank": 264,
+      "name": "VERTIV HOLDINGS CL A ORD",
+      "ticker": "VRT US",
+      "weight": 0.02,
+      "value": 316912,
+      "qty": 1.27
     },
     {
-      "rank": 542,
-      "name": "SMITH (A.O.) CORP",
-      "ticker": "AOS US",
-      "weight": 0,
-      "value": 29641,
-      "qty": 0.36
+      "rank": 264,
+      "name": "VENTAS INC",
+      "ticker": "US92276F1003",
+      "weight": 0.02,
+      "value": 213903,
+      "qty": 1.74
     },
     {
-      "rank": 542,
-      "name": "SJM",
-      "ticker": "SJM US",
-      "weight": 0,
-      "value": 60746,
-      "qty": 0.35
-    },
-    {
-      "rank": 542,
-      "name": "Solventum Corp",
-      "ticker": "SOLV US",
-      "weight": 0,
-      "value": 56648,
-      "qty": 0.47
-    },
-    {
-      "rank": 542,
-      "name": "STANLEY BLACK & DECKER INC",
-      "ticker": "SWK US",
-      "weight": 0,
-      "value": 66874,
-      "qty": 0.49
-    },
-    {
-      "rank": 542,
-      "name": "TKO Group Holdings Inc",
-      "ticker": "TKO US",
-      "weight": 0,
-      "value": 60658,
+      "rank": 264,
+      "name": "UNITED RENTALS INC",
+      "ticker": "URI US",
+      "weight": 0.02,
+      "value": 302510,
       "qty": 0.2
     },
     {
-      "rank": 542,
-      "name": "TEXTRON INC",
-      "ticker": "TXT US",
-      "weight": 0,
-      "value": 61646,
+      "rank": 264,
+      "name": "TRUIST FINANCIAL CORP",
+      "ticker": "TFC US",
+      "weight": 0.02,
+      "value": 224278,
+      "qty": 3.94
+    },
+    {
+      "rank": 264,
+      "name": "TRANSDIGM GROUP INC",
+      "ticker": "TDG US",
+      "weight": 0.02,
+      "value": 312293,
+      "qty": 0.18
+    },
+    {
+      "rank": 264,
+      "name": "TARGA RESOURCES CORP",
+      "ticker": "TRGP US",
+      "weight": 0.02,
+      "value": 298097,
+      "qty": 0.71
+    },
+    {
+      "rank": 264,
+      "name": "TARGET CORP",
+      "ticker": "TGT US",
+      "weight": 0.02,
+      "value": 321444,
+      "qty": 1.49
+    },
+    {
+      "rank": 264,
+      "name": "SIMON PROPERTY GROUP INC",
+      "ticker": "US8288061091",
+      "weight": 0.02,
+      "value": 315993,
+      "qty": 1.06
+    },
+    {
+      "rank": 264,
+      "name": "SEMPRA ENERGY",
+      "ticker": "SRE US",
+      "weight": 0.02,
+      "value": 226437,
+      "qty": 2.15
+    },
+    {
+      "rank": 264,
+      "name": "ROSS STORES INC",
+      "ticker": "ROST US",
+      "weight": 0.02,
+      "value": 274851,
+      "qty": 1.05
+    },
+    {
+      "rank": 264,
+      "name": "Robinhood Markets Inc",
+      "ticker": "HOOD US",
+      "weight": 0.02,
+      "value": 256343,
+      "qty": 2.61
+    },
+    {
+      "rank": 264,
+      "name": "REPUBLIC SERVICES INC",
+      "ticker": "RSG US",
+      "weight": 0.02,
+      "value": 213537,
+      "qty": 0.64
+    },
+    {
+      "rank": 264,
+      "name": "REALTY INCOME CORP",
+      "ticker": "O US",
+      "weight": 0.02,
+      "value": 250246,
+      "qty": 3.13
+    },
+    {
+      "rank": 264,
+      "name": "Everpure Inc",
+      "ticker": "P US",
+      "weight": 0.02,
+      "value": 201588,
+      "qty": 1.1
+    },
+    {
+      "rank": 264,
+      "name": "PUBLIC STORAGE",
+      "ticker": "US74460D1090",
+      "weight": 0.02,
+      "value": 238252,
+      "qty": 0.55
+    },
+    {
+      "rank": 264,
+      "name": "PAYPAL HOLDINGS INC",
+      "ticker": "PYPL US",
+      "weight": 0.02,
+      "value": 206317,
+      "qty": 2.73
+    },
+    {
+      "rank": 264,
+      "name": "PACCAR Inc",
+      "ticker": "PCAR US",
+      "weight": 0.02,
+      "value": 247310,
+      "qty": 1.73
+    },
+    {
+      "rank": 264,
+      "name": "O'REILLY AUTOMOTIVE",
+      "ticker": "ORLY US",
+      "weight": 0.02,
+      "value": 318291,
+      "qty": 2.64
+    },
+    {
+      "rank": 264,
+      "name": "NUCOR",
+      "ticker": "NUE US",
+      "weight": 0.02,
+      "value": 274319,
+      "qty": 0.74
+    },
+    {
+      "rank": 264,
+      "name": "NORFOLK SOUTHERN CORP",
+      "ticker": "NSC US",
+      "weight": 0.02,
+      "value": 329417,
+      "qty": 0.74
+    },
+    {
+      "rank": 264,
+      "name": "NASDAQ INC",
+      "ticker": "NDAQ US",
+      "weight": 0.02,
+      "value": 219359,
+      "qty": 1.44
+    },
+    {
+      "rank": 264,
+      "name": "MOODY'S CORP",
+      "ticker": "MCO US",
+      "weight": 0.02,
+      "value": 316862,
+      "qty": 0.49
+    },
+    {
+      "rank": 264,
+      "name": "MONSTER BEVERAGE CORP",
+      "ticker": "MNST US",
+      "weight": 0.02,
+      "value": 277294,
+      "qty": 4.7
+    },
+    {
+      "rank": 264,
+      "name": "MONOLITHIC POWER SYSTEMS INC",
+      "ticker": "MPWR US",
+      "weight": 0.02,
+      "value": 307497,
+      "qty": 0.16
+    },
+    {
+      "rank": 264,
+      "name": "METLIFE INC",
+      "ticker": "MET US",
+      "weight": 0.02,
+      "value": 213479,
+      "qty": 1.73
+    },
+    {
+      "rank": 264,
+      "name": "Lumentum Holdings Inc",
+      "ticker": "LITE US",
+      "weight": 0.02,
+      "value": 252839,
+      "qty": 0.3
+    },
+    {
+      "rank": 264,
+      "name": "L3HARRIS TECHNOLOGIES",
+      "ticker": "LHX US",
+      "weight": 0.02,
+      "value": 221786,
+      "qty": 0.61
+    },
+    {
+      "rank": 264,
+      "name": "KINDER MORGAN INC",
+      "ticker": "KMI US",
+      "weight": 0.02,
+      "value": 289226,
+      "qty": 6.44
+    },
+    {
+      "rank": 264,
+      "name": "KIMBERLY-CLARK CORP",
+      "ticker": "KMB US",
+      "weight": 0.02,
+      "value": 276486,
+      "qty": 2.02
+    },
+    {
+      "rank": 264,
+      "name": "KEYSIGHT TECH",
+      "ticker": "KEYS US",
+      "weight": 0.02,
+      "value": 228943,
       "qty": 0.56
     },
     {
-      "rank": 542,
-      "name": "TRIMBLE NAVIGATION LTD",
-      "ticker": "TRMB US",
-      "weight": 0,
-      "value": 58397,
-      "qty": 0.75
+      "rank": 264,
+      "name": "KEURIG DR PEPPER",
+      "ticker": "KDP US",
+      "weight": 0.02,
+      "value": 206743,
+      "qty": 4.66
     },
     {
-      "rank": 542,
-      "name": "TYLER TECHNOLOGIES INC",
-      "ticker": "TYL US",
-      "weight": 0,
-      "value": 65601,
-      "qty": 0.12
+      "rank": 264,
+      "name": "KKR & Co Inc",
+      "ticker": "KKR US",
+      "weight": 0.02,
+      "value": 282428,
+      "qty": 2.26
     },
     {
-      "rank": 542,
-      "name": "UDR INC",
-      "ticker": "US9026531049",
-      "weight": 0,
-      "value": 49123,
-      "qty": 0.95
+      "rank": 264,
+      "name": "INTUIT INC",
+      "ticker": "INTU US",
+      "weight": 0.02,
+      "value": 327692,
+      "qty": 0.88
     },
     {
-      "rank": 542,
-      "name": "UNIVERSAL HEALTH SERVICES-B",
-      "ticker": "UHS US",
-      "weight": 0,
-      "value": 44974,
-      "qty": 0.17
+      "rank": 264,
+      "name": "ILLINOIS TOOL WORKS",
+      "ticker": "ITW US",
+      "weight": 0.02,
+      "value": 319483,
+      "qty": 0.85
     },
     {
-      "rank": 542,
-      "name": "WEYERHAEUSER CO",
-      "ticker": "US9621661043",
-      "weight": 0,
-      "value": 61290,
+      "rank": 264,
+      "name": "IDEXX LABORATORIES INC",
+      "ticker": "IDXX US",
+      "weight": 0.02,
+      "value": 252525,
+      "qty": 0.26
+    },
+    {
+      "rank": 264,
+      "name": "HUMANA INC",
+      "ticker": "HUM US",
+      "weight": 0.02,
+      "value": 228232,
+      "qty": 0.39
+    },
+    {
+      "rank": 264,
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "ticker": "HON US",
+      "weight": 0.02,
+      "value": 324986,
+      "qty": 1.04
+    },
+    {
+      "rank": 264,
+      "name": "Honeywell Aerospace Inc",
+      "ticker": "HONA US",
+      "weight": 0.02,
+      "value": 241159,
+      "qty": 1.04
+    },
+    {
+      "rank": 264,
+      "name": "HEWLETT PACKARD ENTERPRIS",
+      "ticker": "HPE US",
+      "weight": 0.02,
+      "value": 289541,
+      "qty": 4.36
+    },
+    {
+      "rank": 264,
+      "name": "HCA HOLDINGS INC",
+      "ticker": "HCA US",
+      "weight": 0.02,
+      "value": 321261,
+      "qty": 0.47
+    },
+    {
+      "rank": 264,
+      "name": "WW GRAINGER INC",
+      "ticker": "GWW US",
+      "weight": 0.02,
+      "value": 265055,
+      "qty": 0.14
+    },
+    {
+      "rank": 264,
+      "name": "ARTHUR J GALLAGHER & CO",
+      "ticker": "AJG US",
+      "weight": 0.02,
+      "value": 321557,
+      "qty": 0.84
+    },
+    {
+      "rank": 264,
+      "name": "FREEPORT-MCMORAN INC",
+      "ticker": "FCX US",
+      "weight": 0.02,
+      "value": 322496,
+      "qty": 4.71
+    },
+    {
+      "rank": 264,
+      "name": "FORD MOTOR CO",
+      "ticker": "F US",
+      "weight": 0.02,
+      "value": 215201,
+      "qty": 12.89
+    },
+    {
+      "rank": 264,
+      "name": "Ferguson Enterprises Inc",
+      "ticker": "FERG US",
+      "weight": 0.02,
+      "value": 206905,
+      "qty": 0.64
+    },
+    {
+      "rank": 264,
+      "name": "FEDEX CORP",
+      "ticker": "FDX US",
+      "weight": 0.02,
+      "value": 302631,
+      "qty": 0.72
+    },
+    {
+      "rank": 264,
+      "name": "FASTENAL CO",
+      "ticker": "FAST US",
+      "weight": 0.02,
+      "value": 263399,
+      "qty": 3.77
+    },
+    {
+      "rank": 264,
+      "name": "ONEOK INC",
+      "ticker": "OKE US",
+      "weight": 0.02,
+      "value": 260419,
+      "qty": 2.07
+    },
+    {
+      "rank": 264,
+      "name": "Vivmark Residential",
+      "ticker": "US29476L1070",
+      "weight": 0.02,
+      "value": 215872,
       "qty": 2.37
     },
     {
-      "rank": 542,
-      "name": "WYNN RESORTS LTD",
-      "ticker": "WYNN US",
-      "weight": 0,
-      "value": 25926,
+      "rank": 264,
+      "name": "ENTERGY CORP",
+      "ticker": "ETR US",
+      "weight": 0.02,
+      "value": 222432,
+      "qty": 1.57
+    },
+    {
+      "rank": 264,
+      "name": "EDWARDS LIFESCIENCES CORP",
+      "ticker": "EW US",
+      "weight": 0.02,
+      "value": 264978,
+      "qty": 1.89
+    },
+    {
+      "rank": 264,
+      "name": "DoorDash Inc",
+      "ticker": "DASH US",
+      "weight": 0.02,
+      "value": 291368,
+      "qty": 1.25
+    },
+    {
+      "rank": 264,
+      "name": "DOMINION RESOURCES INC/VA",
+      "ticker": "D US",
+      "weight": 0.02,
+      "value": 258278,
+      "qty": 2.89
+    },
+    {
+      "rank": 264,
+      "name": "DIGITAL REALTY TRUST INC",
+      "ticker": "US2538681030",
+      "weight": 0.02,
+      "value": 275758,
+      "qty": 1.18
+    },
+    {
+      "rank": 264,
+      "name": "DEVON ENERGY CORP",
+      "ticker": "DVN US",
+      "weight": 0.02,
+      "value": 215978,
+      "qty": 3.74
+    },
+    {
+      "rank": 264,
+      "name": "DELTA AIR LINES INC",
+      "ticker": "DAL US",
+      "weight": 0.02,
+      "value": 217925,
+      "qty": 1.96
+    },
+    {
+      "rank": 264,
+      "name": "DATADOG INC - CLASS A",
+      "ticker": "DDOG US",
+      "weight": 0.02,
+      "value": 287249,
+      "qty": 1.11
+    },
+    {
+      "rank": 264,
+      "name": "CUMMINS INC",
+      "ticker": "CMI US",
+      "weight": 0.02,
+      "value": 271271,
+      "qty": 0.45
+    },
+    {
+      "rank": 264,
+      "name": "COLGATE-PALMOLIVE CO",
+      "ticker": "CL US",
+      "weight": 0.02,
+      "value": 332347,
+      "qty": 2.61
+    },
+    {
+      "rank": 264,
+      "name": "Coherent Corp",
+      "ticker": "COHR US",
+      "weight": 0.02,
+      "value": 217903,
+      "qty": 0.65
+    },
+    {
+      "rank": 264,
+      "name": "CHIPOTLE MEXICAN GRILL INC",
+      "ticker": "CMG US",
+      "weight": 0.02,
+      "value": 203874,
+      "qty": 4.16
+    },
+    {
+      "rank": 264,
+      "name": "CHENIERE ENERGY INC",
+      "ticker": "LNG US",
+      "weight": 0.02,
+      "value": 280011,
+      "qty": 0.67
+    },
+    {
+      "rank": 264,
+      "name": "Carvana Co",
+      "ticker": "CVNA US",
+      "weight": 0.02,
+      "value": 253035,
+      "qty": 2.38
+    },
+    {
+      "rank": 264,
+      "name": "CARDINAL HEALTH INC",
+      "ticker": "CAH US",
+      "weight": 0.02,
+      "value": 282855,
+      "qty": 0.76
+    },
+    {
+      "rank": 264,
+      "name": "Cadence Design Systems Inc",
+      "ticker": "CDNS US",
+      "weight": 0.02,
+      "value": 333343,
+      "qty": 0.9
+    },
+    {
+      "rank": 264,
+      "name": "CIGNA GROUP/THE",
+      "ticker": "CI US",
+      "weight": 0.02,
+      "value": 307221,
+      "qty": 0.87
+    },
+    {
+      "rank": 264,
+      "name": "BOSTON SCIENTIFIC CORP",
+      "ticker": "BSX US",
+      "weight": 0.02,
+      "value": 297868,
+      "qty": 4.76
+    },
+    {
+      "rank": 264,
+      "name": "BLOOM ENERGY CORPORATION",
+      "ticker": "BE US",
+      "weight": 0.02,
+      "value": 276324,
+      "qty": 0.97
+    },
+    {
+      "rank": 264,
+      "name": "BECTON DICKINSON AND CO",
+      "ticker": "BDX US",
+      "weight": 0.02,
+      "value": 252244,
+      "qty": 0.89
+    },
+    {
+      "rank": 264,
+      "name": "BAKER HUGHES A GE",
+      "ticker": "BKR US",
+      "weight": 0.02,
+      "value": 211157,
+      "qty": 3.26
+    },
+    {
+      "rank": 264,
+      "name": "AUTOZONE INC",
+      "ticker": "AZO US",
+      "weight": 0.02,
+      "value": 203203,
+      "qty": 0.05
+    },
+    {
+      "rank": 264,
+      "name": "APOLLO GLOBAL MANAGEMENT INC",
+      "ticker": "APO US",
+      "weight": 0.02,
+      "value": 243332,
+      "qty": 1.55
+    },
+    {
+      "rank": 264,
+      "name": "AMETEK INC",
+      "ticker": "AME US",
+      "weight": 0.02,
+      "value": 241778,
+      "qty": 0.75
+    },
+    {
+      "rank": 264,
+      "name": "Cencora Inc",
+      "ticker": "COR US",
+      "weight": 0.02,
+      "value": 306204,
+      "qty": 0.63
+    },
+    {
+      "rank": 264,
+      "name": "AMERICAN ELECTRIC POWER",
+      "ticker": "AEP US",
+      "weight": 0.02,
+      "value": 302178,
+      "qty": 1.79
+    },
+    {
+      "rank": 264,
+      "name": "ALLSTATE CORP",
+      "ticker": "ALL US",
+      "weight": 0.02,
+      "value": 284191,
+      "qty": 0.81
+    },
+    {
+      "rank": 264,
+      "name": "AIR PRODUCTS & CHEMICALS INC",
+      "ticker": "APD US",
+      "weight": 0.02,
+      "value": 288121,
+      "qty": 0.73
+    },
+    {
+      "rank": 264,
+      "name": "AGILENT TECHNOLOGIES INC",
+      "ticker": "A US",
+      "weight": 0.02,
+      "value": 228680,
+      "qty": 0.93
+    },
+    {
+      "rank": 264,
+      "name": "AFLAC INC",
+      "ticker": "AFL US",
+      "weight": 0.02,
+      "value": 225473,
+      "qty": 1.45
+    },
+    {
+      "rank": 264,
+      "name": "NXP SEMICONDUCTORS NV",
+      "ticker": "NXPI US",
+      "weight": 0.02,
+      "value": 300273,
+      "qty": 0.83
+    },
+    {
+      "rank": 264,
+      "name": "ROYAL CARIBBEAN CRUISES LTD",
+      "ticker": "RCL US",
+      "weight": 0.02,
+      "value": 329795,
+      "qty": 0.82
+    },
+    {
+      "rank": 264,
+      "name": "AON PLC",
+      "ticker": "AON US",
+      "weight": 0.02,
+      "value": 307541,
+      "qty": 0.7
+    },
+    {
+      "rank": 264,
+      "name": "TE Connectivity Lt",
+      "ticker": "TEL US",
+      "weight": 0.02,
+      "value": 276694,
+      "qty": 0.94
+    },
+    {
+      "rank": 264,
+      "name": "CRH PLC",
+      "ticker": "IE0001827041",
+      "weight": 0.02,
+      "value": 258560,
+      "qty": 2.19
+    },
+    {
+      "rank": 264,
+      "name": "GARMIN LTD",
+      "ticker": "GRMN US",
+      "weight": 0.02,
+      "value": 205760,
+      "qty": 0.54
+    },
+    {
+      "rank": 354,
+      "name": "Arch Capital Group Ltd",
+      "ticker": "ACGL US",
+      "weight": 0.01,
+      "value": 147622,
+      "qty": 1.07
+    },
+    {
+      "rank": 354,
+      "name": "ZOETIS INC",
+      "ticker": "ZTS US",
+      "weight": 0.01,
+      "value": 150326,
+      "qty": 1.34
+    },
+    {
+      "rank": 354,
+      "name": "ZIMMER BIOMET HOLDINGS INC",
+      "ticker": "ZBH US",
+      "weight": 0.01,
+      "value": 87452,
+      "qty": 0.62
+    },
+    {
+      "rank": 354,
+      "name": "YUM! BRANDS INC",
+      "ticker": "YUM US",
+      "weight": 0.01,
+      "value": 194002,
+      "qty": 0.88
+    },
+    {
+      "rank": 354,
+      "name": "XYLEM INC",
+      "ticker": "XYL US",
+      "weight": 0.01,
+      "value": 98136,
+      "qty": 0.75
+    },
+    {
+      "rank": 354,
+      "name": "WORKDAY INC-CLASS A",
+      "ticker": "WDAY US",
+      "weight": 0.01,
+      "value": 141629,
+      "qty": 0.64
+    },
+    {
+      "rank": 354,
+      "name": "Williams-Sonoma Inc",
+      "ticker": "WSM US",
+      "weight": 0.01,
+      "value": 90995,
+      "qty": 0.39
+    },
+    {
+      "rank": 354,
+      "name": "WEST PHARMACEUTICAL SERVICES",
+      "ticker": "WST US",
+      "weight": 0.01,
+      "value": 116378,
+      "qty": 0.23
+    },
+    {
+      "rank": 354,
+      "name": "WEC ENERGY GROUP INC",
+      "ticker": "WEC US",
+      "weight": 0.01,
+      "value": 169389,
+      "qty": 1.08
+    },
+    {
+      "rank": 354,
+      "name": "VULCAN MATERIALS CO",
+      "ticker": "VMC US",
+      "weight": 0.01,
+      "value": 160985,
+      "qty": 0.42
+    },
+    {
+      "rank": 354,
+      "name": "Vylor Inc",
+      "ticker": "VYLR US",
+      "weight": 0.01,
+      "value": 196913,
+      "qty": 2.19
+    },
+    {
+      "rank": 354,
+      "name": "VICI PROPERTIES INC",
+      "ticker": "VICI US",
+      "weight": 0.01,
+      "value": 116780,
+      "qty": 3.62
+    },
+    {
+      "rank": 354,
+      "name": "VIATRIS Inc.",
+      "ticker": "VTRS US",
+      "weight": 0.01,
+      "value": 97195,
+      "qty": 3.77
+    },
+    {
+      "rank": 354,
+      "name": "VERISK ANALYTI",
+      "ticker": "VRSK US",
+      "weight": 0.01,
+      "value": 120126,
+      "qty": 0.42
+    },
+    {
+      "rank": 354,
+      "name": "VeriSign Inc",
+      "ticker": "VRSN US",
+      "weight": 0.01,
+      "value": 123331,
+      "qty": 0.27
+    },
+    {
+      "rank": 354,
+      "name": "Veralto Corp",
+      "ticker": "VLTO US",
+      "weight": 0.01,
+      "value": 125452,
+      "qty": 0.8
+    },
+    {
+      "rank": 354,
+      "name": "VEEVA SYSTEM-A",
+      "ticker": "VEEV US",
+      "weight": 0.01,
+      "value": 180991,
+      "qty": 0.49
+    },
+    {
+      "rank": 354,
+      "name": "United Airlines Holdings Inc",
+      "ticker": "UAL US",
+      "weight": 0.01,
+      "value": 153871,
+      "qty": 1.07
+    },
+    {
+      "rank": 354,
+      "name": "ULTA SALON COSMETICS & FRAGR",
+      "ticker": "ULTA US",
+      "weight": 0.01,
+      "value": 112495,
+      "qty": 0.14
+    },
+    {
+      "rank": 354,
+      "name": "TYSON FOODS INC-CL A",
+      "ticker": "TSN US",
+      "weight": 0.01,
+      "value": 79278,
+      "qty": 0.93
+    },
+    {
+      "rank": 354,
+      "name": "TWILIO",
+      "ticker": "TWLO US",
+      "weight": 0.01,
+      "value": 118206,
+      "qty": 0.51
+    },
+    {
+      "rank": 354,
+      "name": "TRACTOR SUPPLY COMPANY",
+      "ticker": "TSCO US",
+      "weight": 0.01,
+      "value": 83630,
+      "qty": 1.7
+    },
+    {
+      "rank": 354,
+      "name": "Texas Pacific Land Corp",
+      "ticker": "TPL US",
+      "weight": 0.01,
+      "value": 71310,
+      "qty": 0.19
+    },
+    {
+      "rank": 354,
+      "name": "TERADYNE INC",
+      "ticker": "TER US",
+      "weight": 0.01,
+      "value": 154727,
+      "qty": 0.51
+    },
+    {
+      "rank": 354,
+      "name": "TELEDYNE TECHNOLOGIES INC",
+      "ticker": "TDY US",
+      "weight": 0.01,
+      "value": 133036,
+      "qty": 0.15
+    },
+    {
+      "rank": 354,
+      "name": "TAPESTRY INC",
+      "ticker": "TPR US",
+      "weight": 0.01,
+      "value": 113136,
+      "qty": 0.65
+    },
+    {
+      "rank": 354,
+      "name": "TAKE-TWO INTERACTIVE SOFTWRE",
+      "ticker": "TTWO US",
+      "weight": 0.01,
+      "value": 162184,
+      "qty": 0.58
+    },
+    {
+      "rank": 354,
+      "name": "SYSCO HOLDINGS CORP",
+      "ticker": "SYY US",
+      "weight": 0.01,
+      "value": 171178,
+      "qty": 1.62
+    },
+    {
+      "rank": 354,
+      "name": "SYNCHRONY FINANCIAL",
+      "ticker": "SYF US",
+      "weight": 0.01,
+      "value": 86543,
+      "qty": 1.02
+    },
+    {
+      "rank": 354,
+      "name": "STEEL DYNAMICS INC",
+      "ticker": "STLD US",
+      "weight": 0.01,
+      "value": 131892,
+      "qty": 0.44
+    },
+    {
+      "rank": 354,
+      "name": "STATE STREET CORP",
+      "ticker": "STT US",
+      "weight": 0.01,
+      "value": 187954,
+      "qty": 0.89
+    },
+    {
+      "rank": 354,
+      "name": "Block Inc",
+      "ticker": "XYZ US",
+      "weight": 0.01,
+      "value": 178092,
+      "qty": 1.79
+    },
+    {
+      "rank": 354,
+      "name": "SOUTHWEST AIRLINES CO",
+      "ticker": "LUV US",
+      "weight": 0.01,
+      "value": 92674,
+      "qty": 1.61
+    },
+    {
+      "rank": 354,
+      "name": "SNAP-ON INC",
+      "ticker": "SNA US",
+      "weight": 0.01,
+      "value": 79976,
+      "qty": 0.17
+    },
+    {
+      "rank": 354,
+      "name": "SKYWORKS SOLUTIONS INC",
+      "ticker": "SWKS US",
+      "weight": 0.01,
+      "value": 78840,
+      "qty": 0.75
+    },
+    {
+      "rank": 354,
+      "name": "SBA COMM",
+      "ticker": "US78410G1040",
+      "weight": 0.01,
+      "value": 87240,
+      "qty": 0.34
+    },
+    {
+      "rank": 354,
+      "name": "ROPER TECHNOLOGIES INC",
+      "ticker": "ROP US",
+      "weight": 0.01,
+      "value": 199634,
+      "qty": 0.33
+    },
+    {
+      "rank": 354,
+      "name": "ROCKWELL AUTOMATION INC",
+      "ticker": "ROK US",
+      "weight": 0.01,
+      "value": 193929,
+      "qty": 0.36
+    },
+    {
+      "rank": 354,
+      "name": "RESMED INC",
+      "ticker": "RMD US",
+      "weight": 0.01,
+      "value": 147623,
+      "qty": 0.46
+    },
+    {
+      "rank": 354,
+      "name": "REGIONS FINANCIAL CORP",
+      "ticker": "RF US",
+      "weight": 0.01,
+      "value": 91155,
+      "qty": 2.79
+    },
+    {
+      "rank": 354,
+      "name": "Reddit Inc",
+      "ticker": "RDDT US",
+      "weight": 0.01,
+      "value": 71568,
+      "qty": 0.48
+    },
+    {
+      "rank": 354,
+      "name": "RAYMOND JAMES FINANCIAL INC",
+      "ticker": "RJF US",
+      "weight": 0.01,
+      "value": 116940,
+      "qty": 0.57
+    },
+    {
+      "rank": 354,
+      "name": "QUEST DIAGNOSTICS INC",
+      "ticker": "DGX US",
+      "weight": 0.01,
+      "value": 129985,
+      "qty": 0.36
+    },
+    {
+      "rank": 354,
+      "name": "Qnity Electronics Inc",
+      "ticker": "Q US",
+      "weight": 0.01,
+      "value": 100694,
+      "qty": 0.69
+    },
+    {
+      "rank": 354,
+      "name": "PULTEGROUP INC",
+      "ticker": "PHM US",
+      "weight": 0.01,
+      "value": 90840,
+      "qty": 0.6
+    },
+    {
+      "rank": 354,
+      "name": "PUBLIC SERVICE ENTERPRISE GP",
+      "ticker": "PEG US",
+      "weight": 0.01,
+      "value": 164717,
+      "qty": 1.64
+    },
+    {
+      "rank": 354,
+      "name": "PRUDENTIAL FINANCIAL INC",
+      "ticker": "PRU US",
+      "weight": 0.01,
+      "value": 168302,
+      "qty": 1.13
+    },
+    {
+      "rank": 354,
+      "name": "PRINCIPAL FINANCIAL GROUP",
+      "ticker": "PFG US",
+      "weight": 0.01,
+      "value": 84611,
+      "qty": 0.64
+    },
+    {
+      "rank": 354,
+      "name": "T ROWE PRICE GROUP INC",
+      "ticker": "TROW US",
+      "weight": 0.01,
+      "value": 88362,
+      "qty": 0.7
+    },
+    {
+      "rank": 354,
+      "name": "Revvity inc",
+      "ticker": "RVTY US",
+      "weight": 0.01,
+      "value": 77808,
+      "qty": 0.37
+    },
+    {
+      "rank": 354,
+      "name": "PAYCHEX INC",
+      "ticker": "PAYX US",
+      "weight": 0.01,
+      "value": 159125,
+      "qty": 1.05
+    },
+    {
+      "rank": 354,
+      "name": "PACKAGING CORP OF AMERICA",
+      "ticker": "PKG US",
+      "weight": 0.01,
+      "value": 89788,
+      "qty": 0.29
+    },
+    {
+      "rank": 354,
+      "name": "PTC INC",
+      "ticker": "PTC US",
+      "weight": 0.01,
+      "value": 94320,
+      "qty": 0.36
+    },
+    {
+      "rank": 354,
+      "name": "PPL CORP",
+      "ticker": "PPL US",
+      "weight": 0.01,
+      "value": 110075,
+      "qty": 2.47
+    },
+    {
+      "rank": 354,
+      "name": "PPG INDUSTRIES INC",
+      "ticker": "PPG US",
+      "weight": 0.01,
+      "value": 113853,
+      "qty": 0.73
+    },
+    {
+      "rank": 354,
+      "name": "P G & E CORP",
+      "ticker": "PCG US",
+      "weight": 0.01,
+      "value": 144277,
+      "qty": 7.24
+    },
+    {
+      "rank": 354,
+      "name": "OTIS WORLDWIDE CORP",
+      "ticker": "OTIS US",
+      "weight": 0.01,
+      "value": 118662,
+      "qty": 1.25
+    },
+    {
+      "rank": 354,
+      "name": "ON SEMICONDUCTOR",
+      "ticker": "ON US",
+      "weight": 0.01,
+      "value": 117815,
+      "qty": 1.28
+    },
+    {
+      "rank": 354,
+      "name": "OMNICOM GROUP",
+      "ticker": "OMC US",
+      "weight": 0.01,
+      "value": 108472,
+      "qty": 0.9
+    },
+    {
+      "rank": 354,
+      "name": "OLD DOMINION FREIGHT LINE",
+      "ticker": "ODFL US",
+      "weight": 0.01,
+      "value": 140070,
+      "qty": 0.61
+    },
+    {
+      "rank": 354,
+      "name": "OKTA INC",
+      "ticker": "OKTA US",
+      "weight": 0.01,
+      "value": 168992,
+      "qty": 0.55
+    },
+    {
+      "rank": 354,
+      "name": "OCCIDENTAL PETROLEUM CORP",
+      "ticker": "OXY US",
+      "weight": 0.01,
+      "value": 169405,
+      "qty": 2.4
+    },
+    {
+      "rank": 354,
+      "name": "Gen Digital Inc",
+      "ticker": "GEN US",
+      "weight": 0.01,
+      "value": 75800,
+      "qty": 1.75
+    },
+    {
+      "rank": 354,
+      "name": "NORTHERN TRUST CORP",
+      "ticker": "NTRS US",
+      "weight": 0.01,
+      "value": 122841,
+      "qty": 0.59
+    },
+    {
+      "rank": 354,
+      "name": "NORDSON CORP",
+      "ticker": "NDSN US",
+      "weight": 0.01,
+      "value": 73177,
+      "qty": 0.17
+    },
+    {
+      "rank": 354,
+      "name": "NISOURCE INC",
+      "ticker": "NI US",
+      "weight": 0.01,
+      "value": 91914,
+      "qty": 1.58
+    },
+    {
+      "rank": 354,
+      "name": "NIKE INC -CL B",
+      "ticker": "NKE US",
+      "weight": 0.01,
+      "value": 177478,
+      "qty": 3.96
+    },
+    {
+      "rank": 354,
+      "name": "NETAPP INC",
+      "ticker": "NTAP US",
+      "weight": 0.01,
+      "value": 173570,
+      "qty": 0.65
+    },
+    {
+      "rank": 354,
+      "name": "NRG ENERGY INC",
+      "ticker": "NRG US",
+      "weight": 0.01,
+      "value": 98876,
+      "qty": 0.69
+    },
+    {
+      "rank": 354,
+      "name": "MICROCHIP TECHNOLOGY INC",
+      "ticker": "MCHP US",
+      "weight": 0.01,
+      "value": 162019,
+      "qty": 1.79
+    },
+    {
+      "rank": 354,
+      "name": "METTLER-TOLEDO INTERNATIONAL",
+      "ticker": "MTD US",
+      "weight": 0.01,
+      "value": 157082,
+      "qty": 0.07
+    },
+    {
+      "rank": 354,
+      "name": "MARTIN MARIETTA MATERIALS",
+      "ticker": "MLM US",
+      "weight": 0.01,
+      "value": 150722,
+      "qty": 0.2
+    },
+    {
+      "rank": 354,
+      "name": "MSCI INC",
+      "ticker": "MSCI US",
+      "weight": 0.01,
+      "value": 199580,
+      "qty": 0.23
+    },
+    {
+      "rank": 354,
+      "name": "M & T BANK CORP",
+      "ticker": "MTB US",
+      "weight": 0.01,
+      "value": 119946,
+      "qty": 0.47
+    },
+    {
+      "rank": 354,
+      "name": "LOEWS CORP",
+      "ticker": "L US",
+      "weight": 0.01,
+      "value": 76340,
+      "qty": 0.54
+    },
+    {
+      "rank": 354,
+      "name": "LIVE NATION ENTERTAINMENT IN",
+      "ticker": "LYV US",
+      "weight": 0.01,
+      "value": 135120,
+      "qty": 0.52
+    },
+    {
+      "rank": 354,
+      "name": "LEIDOS HOLDINGS",
+      "ticker": "LDOS US",
+      "weight": 0.01,
+      "value": 73698,
+      "qty": 0.4
+    },
+    {
+      "rank": 354,
+      "name": "ESTEE LAUDER COMPANIES-CL A",
+      "ticker": "EL US",
+      "weight": 0.01,
+      "value": 110232,
+      "qty": 0.81
+    },
+    {
+      "rank": 354,
+      "name": "LABCORP HOLDINGS INC",
+      "ticker": "LH US",
+      "weight": 0.01,
+      "value": 137426,
+      "qty": 0.27
+    },
+    {
+      "rank": 354,
+      "name": "KROGER CO",
+      "ticker": "KR US",
+      "weight": 0.01,
+      "value": 166420,
+      "qty": 1.8
+    },
+    {
+      "rank": 354,
+      "name": "KRAFT HEINZ CO/THE",
+      "ticker": "KHC US",
+      "weight": 0.01,
+      "value": 92977,
+      "qty": 2.84
+    },
+    {
+      "rank": 354,
+      "name": "KIMCO REALTY CORP",
+      "ticker": "US49446R1095",
+      "weight": 0.01,
+      "value": 72936,
+      "qty": 2.18
+    },
+    {
+      "rank": 354,
+      "name": "KEYCORP",
+      "ticker": "KEY US",
+      "weight": 0.01,
+      "value": 71227,
+      "qty": 2.95
+    },
+    {
+      "rank": 354,
+      "name": "JACOBS SOLUTIONS INC",
+      "ticker": "J US",
+      "weight": 0.01,
+      "value": 74209,
+      "qty": 0.38
+    },
+    {
+      "rank": 354,
+      "name": "Jabil Inc",
+      "ticker": "JBL US",
+      "weight": 0.01,
+      "value": 134740,
+      "qty": 0.34
+    },
+    {
+      "rank": 354,
+      "name": "IRON MOUNTAIN INC",
+      "ticker": "US46284V1017",
+      "weight": 0.01,
+      "value": 151059,
+      "qty": 0.98
+    },
+    {
+      "rank": 354,
+      "name": "IQVIA HOLDINGS",
+      "ticker": "IQV US",
+      "weight": 0.01,
+      "value": 197836,
+      "qty": 0.54
+    },
+    {
+      "rank": 354,
+      "name": "INTERNATIONAL PAPER CO",
+      "ticker": "IP US",
+      "weight": 0.01,
+      "value": 70714,
+      "qty": 1.74
+    },
+    {
+      "rank": 354,
+      "name": "INTL FLAVORS & FRAGRANCES",
+      "ticker": "IFF US",
+      "weight": 0.01,
+      "value": 85784,
+      "qty": 0.82
+    },
+    {
+      "rank": 354,
+      "name": "Interactive Brokers Group Inc",
+      "ticker": "IBKR US",
+      "weight": 0.01,
+      "value": 162179,
+      "qty": 1.49
+    },
+    {
+      "rank": 354,
+      "name": "INGERSOLL-RAND Inc",
+      "ticker": "IR US",
+      "weight": 0.01,
+      "value": 127106,
+      "qty": 1.12
+    },
+    {
+      "rank": 354,
+      "name": "INCYTE CORP",
+      "ticker": "INCY US",
+      "weight": 0.01,
+      "value": 84971,
+      "qty": 0.56
+    },
+    {
+      "rank": 354,
+      "name": "ILLUMINA INC",
+      "ticker": "ILMN US",
+      "weight": 0.01,
+      "value": 155764,
+      "qty": 0.5
+    },
+    {
+      "rank": 354,
+      "name": "IDEX",
+      "ticker": "IEX US",
+      "weight": 0.01,
+      "value": 73742,
       "qty": 0.24
     },
     {
-      "rank": 542,
+      "rank": 354,
+      "name": "HUNTINGTON BANCSHARES INC",
+      "ticker": "HBAN US",
+      "weight": 0.01,
+      "value": 118712,
+      "qty": 6.62
+    },
+    {
+      "rank": 354,
+      "name": "HUNT (JB) TRANSPRT SVCS INC",
+      "ticker": "JBHT US",
+      "weight": 0.01,
+      "value": 72264,
+      "qty": 0.24
+    },
+    {
+      "rank": 354,
+      "name": "Hubbell Inc",
+      "ticker": "HUBB US",
+      "weight": 0.01,
+      "value": 101198,
+      "qty": 0.17
+    },
+    {
+      "rank": 354,
+      "name": "HOST HOTELS & RESORTS INC",
+      "ticker": "US44107P1049",
+      "weight": 0.01,
+      "value": 72464,
+      "qty": 2.25
+    },
+    {
+      "rank": 354,
+      "name": "HERSHEY CO/THE",
+      "ticker": "HSY US",
+      "weight": 0.01,
+      "value": 115097,
+      "qty": 0.48
+    },
+    {
+      "rank": 354,
+      "name": "Hartford Insurance Group Inc/The",
+      "ticker": "HIG US",
+      "weight": 0.01,
+      "value": 152045,
+      "qty": 0.88
+    },
+    {
+      "rank": 354,
+      "name": "HALLIBURTON CO",
+      "ticker": "HAL US",
+      "weight": 0.01,
+      "value": 112786,
+      "qty": 2.72
+    },
+    {
+      "rank": 354,
+      "name": "HP INC",
+      "ticker": "HPQ US",
+      "weight": 0.01,
+      "value": 128762,
+      "qty": 2.96
+    },
+    {
+      "rank": 354,
+      "name": "GLOBAL PAYMENTS INC",
+      "ticker": "GPN US",
+      "weight": 0.01,
+      "value": 87371,
+      "qty": 0.73
+    },
+    {
+      "rank": 354,
+      "name": "GENUINE PARTS CO",
+      "ticker": "GPC US",
+      "weight": 0.01,
+      "value": 71051,
+      "qty": 0.45
+    },
+    {
+      "rank": 354,
+      "name": "GENERAL MILLS INC",
+      "ticker": "GIS US",
+      "weight": 0.01,
+      "value": 73424,
+      "qty": 1.76
+    },
+    {
+      "rank": 354,
+      "name": "GE HealthCare Technologies Inc",
+      "ticker": "GEHC US",
+      "weight": 0.01,
+      "value": 159364,
+      "qty": 1.49
+    },
+    {
+      "rank": 354,
+      "name": "FOX Corp Class A",
+      "ticker": "FOXA US",
+      "weight": 0.01,
+      "value": 111981,
+      "qty": 1.14
+    },
+    {
+      "rank": 354,
+      "name": "FORTIVE CORP",
+      "ticker": "FTV US",
+      "weight": 0.01,
+      "value": 84792,
+      "qty": 0.98
+    },
+    {
+      "rank": 354,
+      "name": "FIRSTENERGY CORP",
+      "ticker": "FE US",
+      "weight": 0.01,
+      "value": 104504,
+      "qty": 1.71
+    },
+    {
+      "rank": 354,
+      "name": "Fiserv Inc",
+      "ticker": "FISV US",
+      "weight": 0.01,
+      "value": 118799,
+      "qty": 1.75
+    },
+    {
+      "rank": 354,
+      "name": "FIRST SOLAR INC",
+      "ticker": "FSLR US",
+      "weight": 0.01,
+      "value": 69826,
+      "qty": 0.35
+    },
+    {
+      "rank": 354,
+      "name": "FIFTH THIRD BANCORP",
+      "ticker": "FITB US",
+      "weight": 0.01,
+      "value": 186526,
+      "qty": 2.97
+    },
+    {
+      "rank": 354,
+      "name": "F5 INC",
+      "ticker": "FFIV US",
+      "weight": 0.01,
+      "value": 113422,
+      "qty": 0.19
+    },
+    {
+      "rank": 354,
+      "name": "EXTRA SPACE STORAGE INC",
+      "ticker": "US30225T1025",
+      "weight": 0.01,
+      "value": 145947,
+      "qty": 0.69
+    },
+    {
+      "rank": 354,
+      "name": "EXPEDITORS INTL WASH INC",
+      "ticker": "EXPD US",
+      "weight": 0.01,
+      "value": 113818,
+      "qty": 0.42
+    },
+    {
+      "rank": 354,
+      "name": "EXPEDIA INC",
+      "ticker": "EXPE US",
+      "weight": 0.01,
+      "value": 114857,
+      "qty": 0.37
+    },
+    {
+      "rank": 354,
+      "name": "EXELON CORP",
+      "ticker": "EXC US",
+      "weight": 0.01,
+      "value": 199736,
+      "qty": 3.4
+    },
+    {
+      "rank": 354,
+      "name": "EVERSOURCE ENERGY",
+      "ticker": "ES US",
+      "weight": 0.01,
+      "value": 116146,
+      "qty": 1.24
+    },
+    {
+      "rank": 354,
+      "name": "EVERGY INC",
+      "ticker": "EVRG US",
+      "weight": 0.01,
+      "value": 86555,
+      "qty": 0.77
+    },
+    {
+      "rank": 354,
+      "name": "ESSEX PROPERTY TRUST INC",
+      "ticker": "ESS US",
+      "weight": 0.01,
+      "value": 78788,
+      "qty": 0.21
+    },
+    {
+      "rank": 354,
+      "name": "EQUIFAX INC",
+      "ticker": "EFX US",
+      "weight": 0.01,
+      "value": 88121,
+      "qty": 0.38
+    },
+    {
+      "rank": 354,
+      "name": "EMCOR Group Inc",
+      "ticker": "EME US",
+      "weight": 0.01,
+      "value": 128931,
+      "qty": 0.14
+    },
+    {
+      "rank": 354,
+      "name": "EDISON INTERNATIONAL",
+      "ticker": "EIX US",
+      "weight": 0.01,
+      "value": 108918,
+      "qty": 1.26
+    },
+    {
+      "rank": 354,
+      "name": "EBAY INC",
+      "ticker": "EBAY US",
+      "weight": 0.01,
+      "value": 168563,
+      "qty": 1.3
+    },
+    {
+      "rank": 354,
+      "name": "EQT CORP",
+      "ticker": "EQT US",
+      "weight": 0.01,
+      "value": 128772,
+      "qty": 2.06
+    },
+    {
+      "rank": 354,
+      "name": "DUPONT DE NEMOURS",
+      "ticker": "DD US",
+      "weight": 0.01,
+      "value": 89836,
+      "qty": 0.44
+    },
+    {
+      "rank": 354,
+      "name": "DOW Inc",
+      "ticker": "DOW US",
+      "weight": 0.01,
+      "value": 84345,
+      "qty": 2.38
+    },
+    {
+      "rank": 354,
+      "name": "DOVER CORP",
+      "ticker": "DOV US",
+      "weight": 0.01,
+      "value": 115415,
+      "qty": 0.44
+    },
+    {
+      "rank": 354,
+      "name": "DOLLAR TREE INC",
+      "ticker": "DLTR US",
+      "weight": 0.01,
+      "value": 126670,
+      "qty": 0.62
+    },
+    {
+      "rank": 354,
+      "name": "DOLLAR GENERAL CORP",
+      "ticker": "DG US",
+      "weight": 0.01,
+      "value": 138327,
+      "qty": 0.72
+    },
+    {
+      "rank": 354,
+      "name": "DIAMONDBACK ENERGY INC",
+      "ticker": "FANG US",
+      "weight": 0.01,
+      "value": 155986,
+      "qty": 0.67
+    },
+    {
+      "rank": 354,
+      "name": "DEXCOM",
+      "ticker": "DXCM US",
+      "weight": 0.01,
+      "value": 133781,
+      "qty": 1.23
+    },
+    {
+      "rank": 354,
+      "name": "DARDEN RESTAURANTS INC",
+      "ticker": "DRI US",
+      "weight": 0.01,
+      "value": 121074,
+      "qty": 0.37
+    },
+    {
+      "rank": 354,
+      "name": "DTE ENERGY COMPANY",
+      "ticker": "DTE US",
+      "weight": 0.01,
+      "value": 124310,
+      "qty": 0.68
+    },
+    {
+      "rank": 354,
+      "name": "DR HORTON INC",
+      "ticker": "DHI US",
+      "weight": 0.01,
+      "value": 141384,
+      "qty": 0.81
+    },
+    {
+      "rank": 354,
+      "name": "CROWN CASTLE Inc",
+      "ticker": "US22822V1017",
+      "weight": 0.01,
+      "value": 171026,
+      "qty": 1.4
+    },
+    {
+      "rank": 354,
+      "name": "CORPAY INC",
+      "ticker": "CPAY US",
+      "weight": 0.01,
+      "value": 131339,
+      "qty": 0.21
+    },
+    {
+      "rank": 354,
+      "name": "COPART",
+      "ticker": "CPRT US",
+      "weight": 0.01,
+      "value": 125140,
+      "qty": 2.77
+    },
+    {
+      "rank": 354,
+      "name": "CONSTELLATION BRANDS INC-A",
+      "ticker": "STZ US",
+      "weight": 0.01,
+      "value": 85339,
+      "qty": 0.49
+    },
+    {
+      "rank": 354,
+      "name": "CONSOLIDATED EDISON INC",
+      "ticker": "ED US",
+      "weight": 0.01,
+      "value": 191152,
+      "qty": 1.22
+    },
+    {
+      "rank": 354,
+      "name": "Comfort Systems USA Inc",
+      "ticker": "FIX US",
+      "weight": 0.01,
+      "value": 173555,
+      "qty": 0.11
+    },
+    {
+      "rank": 354,
+      "name": "Coinbase Global Inc",
+      "ticker": "COIN US",
+      "weight": 0.01,
+      "value": 96552,
+      "qty": 0.74
+    },
+    {
+      "rank": 354,
+      "name": "COGNIZANT TECH SOLUTIONS-A",
+      "ticker": "CTSH US",
+      "weight": 0.01,
+      "value": 119405,
+      "qty": 1.47
+    },
+    {
+      "rank": 354,
+      "name": "CITIZENS FINANCIAL GROUP",
+      "ticker": "CFG US",
+      "weight": 0.01,
+      "value": 102456,
+      "qty": 1.38
+    },
+    {
+      "rank": 354,
+      "name": "CINCINNATI FINANCIAL CORP",
+      "ticker": "CINF US",
+      "weight": 0.01,
+      "value": 120511,
+      "qty": 0.5
+    },
+    {
+      "rank": 354,
+      "name": "Ciena Corp",
+      "ticker": "CIEN US",
+      "weight": 0.01,
+      "value": 166507,
+      "qty": 0.47
+    },
+    {
+      "rank": 354,
+      "name": "CHURCH & DWIGHT CO INC",
+      "ticker": "CHD US",
+      "weight": 0.01,
+      "value": 112510,
+      "qty": 0.78
+    },
+    {
+      "rank": 354,
+      "name": "Expand Energy Corp",
+      "ticker": "EXE US",
+      "weight": 0.01,
+      "value": 83268,
+      "qty": 0.76
+    },
+    {
+      "rank": 354,
+      "name": "CHARTER COMMUNICATIONS INC-A",
+      "ticker": "CHTR US",
+      "weight": 0.01,
+      "value": 93777,
+      "qty": 0.38
+    },
+    {
+      "rank": 354,
+      "name": "CHARLES RIVER LABORATORIES",
+      "ticker": "CRL US",
+      "weight": 0.01,
+      "value": 76923,
+      "qty": 0.16
+    },
+    {
+      "rank": 354,
+      "name": "CENTERPOINT ENERGY INC",
+      "ticker": "CNP US",
+      "weight": 0.01,
+      "value": 118322,
+      "qty": 2.18
+    },
+    {
+      "rank": 354,
+      "name": "CENTENE CORP",
+      "ticker": "CNC US",
+      "weight": 0.01,
+      "value": 139535,
+      "qty": 1.63
+    },
+    {
+      "rank": 354,
+      "name": "Casey's General Stores Inc",
+      "ticker": "CASY US",
+      "weight": 0.01,
+      "value": 123840,
+      "qty": 0.12
+    },
+    {
+      "rank": 354,
+      "name": "CARRIER GLOBAL CORP",
+      "ticker": "CARR US",
+      "weight": 0.01,
+      "value": 181215,
+      "qty": 2.69
+    },
+    {
+      "rank": 354,
+      "name": "CMS ENERGY CORP",
+      "ticker": "CMS US",
+      "weight": 0.01,
+      "value": 97271,
+      "qty": 1.03
+    },
+    {
+      "rank": 354,
+      "name": "CH Robinson Worldwide Inc",
+      "ticker": "CHRW US",
+      "weight": 0.01,
+      "value": 74532,
+      "qty": 0.38
+    },
+    {
+      "rank": 354,
+      "name": "CF INDUSTRIES HOLDINGS INC",
+      "ticker": "CF US",
+      "weight": 0.01,
+      "value": 71235,
+      "qty": 0.48
+    },
+    {
+      "rank": 354,
+      "name": "CDW CORP/DE",
+      "ticker": "CDW US",
+      "weight": 0.01,
+      "value": 102910,
+      "qty": 0.41
+    },
+    {
+      "rank": 354,
+      "name": "CBRE GROUP INC - A",
+      "ticker": "CBRE US",
+      "weight": 0.01,
+      "value": 173180,
+      "qty": 0.93
+    },
+    {
+      "rank": 354,
+      "name": "CBOE Holdings Inc",
+      "ticker": "CBOE US",
+      "weight": 0.01,
+      "value": 169839,
+      "qty": 0.34
+    },
+    {
+      "rank": 354,
+      "name": "BROWN & BROWN INC",
+      "ticker": "BRO US",
+      "weight": 0.01,
+      "value": 92948,
+      "qty": 0.94
+    },
+    {
+      "rank": 354,
+      "name": "BROADRIDGE FINANCIAL SOLUTIO",
+      "ticker": "BR US",
+      "weight": 0.01,
+      "value": 97172,
+      "qty": 0.37
+    },
+    {
+      "rank": 354,
+      "name": "BIOGEN",
+      "ticker": "BIIB US",
+      "weight": 0.01,
+      "value": 197913,
+      "qty": 0.49
+    },
+    {
+      "rank": 354,
+      "name": "BEST BUY CO INC",
+      "ticker": "BBY US",
+      "weight": 0.01,
+      "value": 82128,
+      "qty": 0.65
+    },
+    {
+      "rank": 354,
+      "name": "WR BERKLEY CORP",
+      "ticker": "WRB US",
+      "weight": 0.01,
+      "value": 73733,
+      "qty": 0.74
+    },
+    {
+      "rank": 354,
+      "name": "BALL CORP",
+      "ticker": "BALL US",
+      "weight": 0.01,
+      "value": 74706,
+      "qty": 0.86
+    },
+    {
+      "rank": 354,
+      "name": "AXON ENTERPRISE INC",
+      "ticker": "AXON US",
+      "weight": 0.01,
+      "value": 155166,
+      "qty": 0.27
+    },
+    {
+      "rank": 354,
+      "name": "AUTODESK Inc",
+      "ticker": "ADSK US",
+      "weight": 0.01,
+      "value": 199084,
+      "qty": 0.69
+    },
+    {
+      "rank": 354,
+      "name": "ATMOS ENERGY CORP",
+      "ticker": "ATO US",
+      "weight": 0.01,
+      "value": 124260,
+      "qty": 0.56
+    },
+    {
+      "rank": 354,
+      "name": "Ares Management Corp",
+      "ticker": "ARES US",
+      "weight": 0.01,
+      "value": 129087,
+      "qty": 0.74
+    },
+    {
+      "rank": 354,
+      "name": "ARCHER-DANIELS-MIDLAND CO",
+      "ticker": "ADM US",
+      "weight": 0.01,
+      "value": 130202,
+      "qty": 1.56
+    },
+    {
+      "rank": 354,
+      "name": "AMERIPRISE FINANCIAL INC",
+      "ticker": "AMP US",
+      "weight": 0.01,
+      "value": 186126,
+      "qty": 0.29
+    },
+    {
+      "rank": 354,
+      "name": "AMERICAN WATER WORKS CO INC",
+      "ticker": "AWK US",
+      "weight": 0.01,
+      "value": 132929,
+      "qty": 0.65
+    },
+    {
+      "rank": 354,
+      "name": "AMERICAN INTERNATIONAL GROUP",
+      "ticker": "AIG US",
+      "weight": 0.01,
+      "value": 176013,
+      "qty": 1.7
+    },
+    {
+      "rank": 354,
+      "name": "AMEREN CORPORATION",
+      "ticker": "AEE US",
+      "weight": 0.01,
+      "value": 132521,
+      "qty": 0.91
+    },
+    {
+      "rank": 354,
+      "name": "ALLIANT ENERGY CORP",
+      "ticker": "LNT US",
+      "weight": 0.01,
+      "value": 80532,
+      "qty": 0.85
+    },
+    {
+      "rank": 354,
+      "name": "Akamai Technologies Inc",
+      "ticker": "AKAM US",
+      "weight": 0.01,
+      "value": 73334,
+      "qty": 0.47
+    },
+    {
+      "rank": 354,
+      "name": "Flex Ltd",
+      "ticker": "FLEX US",
+      "weight": 0.01,
+      "value": 137384,
+      "qty": 1.21
+    },
+    {
+      "rank": 354,
+      "name": "SharkNinja Inc",
+      "ticker": "SN US",
+      "weight": 0.01,
+      "value": 89267,
+      "qty": 0.27
+    },
+    {
+      "rank": 354,
+      "name": "AMCOR PLC",
+      "ticker": "AMCR US",
+      "weight": 0.01,
+      "value": 83389,
+      "qty": 1.52
+    },
+    {
+      "rank": 354,
+      "name": "STERIS PLC",
+      "ticker": "STE US",
+      "weight": 0.01,
+      "value": 106930,
+      "qty": 0.32
+    },
+    {
+      "rank": 354,
+      "name": "ALLEGION PLC",
+      "ticker": "ALLE US",
+      "weight": 0.01,
+      "value": 67851,
+      "qty": 0.28
+    },
+    {
+      "rank": 354,
+      "name": "WILLIS TOWERS WATSON PLC",
+      "ticker": "WTW US",
+      "weight": 0.01,
+      "value": 142187,
+      "qty": 0.3
+    },
+    {
+      "rank": 354,
+      "name": "Smurfit WestRock PLC",
+      "ticker": "SW US",
+      "weight": 0.01,
+      "value": 89968,
+      "qty": 1.72
+    },
+    {
+      "rank": 354,
+      "name": "ROIVANT SCIENCES Ltd",
+      "ticker": "ROIV US",
+      "weight": 0.01,
+      "value": 104417,
+      "qty": 1.79
+    },
+    {
+      "rank": 354,
+      "name": "CARNIVAL CORP LTD",
+      "ticker": "CCL US",
+      "weight": 0.01,
+      "value": 163588,
+      "qty": 4.11
+    },
+    {
+      "rank": 540,
+      "name": "Everest Group Ltd.",
+      "ticker": "EG US",
+      "weight": 0,
+      "value": 59368,
+      "qty": 0.11
+    },
+    {
+      "rank": 540,
+      "name": "INVESCO LTD",
+      "ticker": "IVZ US",
+      "weight": 0,
+      "value": 53829,
+      "qty": 1.44
+    },
+    {
+      "rank": 540,
+      "name": "NORWEGIAN CRUISE LINE HOLDIN",
+      "ticker": "NCLH US",
+      "weight": 0,
+      "value": 35956,
+      "qty": 1.51
+    },
+    {
+      "rank": 540,
+      "name": "설정현금액",
+      "ticker": "CASH00000001",
+      "weight": 0,
+      "value": 1309695625,
+      "qty": 0
+    },
+    {
+      "rank": 540,
+      "name": "BUNGE GLOBAL SA",
+      "ticker": "BG US",
+      "weight": 0,
+      "value": 61628,
+      "qty": 0.52
+    },
+    {
+      "rank": 540,
+      "name": "PENTAIR PLC",
+      "ticker": "PNR US",
+      "weight": 0,
+      "value": 46057,
+      "qty": 0.52
+    },
+    {
+      "rank": 540,
+      "name": "APTIV PLC",
+      "ticker": "APTV US",
+      "weight": 0,
+      "value": 33628,
+      "qty": 0.67
+    },
+    {
+      "rank": 540,
+      "name": "LYONDELLBASELL INDU-CL A",
+      "ticker": "LYB US",
+      "weight": 0,
+      "value": 53688,
+      "qty": 0.85
+    },
+    {
+      "rank": 540,
+      "name": "ALBEMARLE CORP",
+      "ticker": "ALB US",
+      "weight": 0,
+      "value": 42859,
+      "qty": 0.39
+    },
+    {
+      "rank": 540,
+      "name": "ALIGN TECHNOLOGY",
+      "ticker": "ALGN US",
+      "weight": 0,
+      "value": 42708,
+      "qty": 0.22
+    },
+    {
+      "rank": 540,
+      "name": "APA CORPORATION",
+      "ticker": "APA US",
+      "weight": 0,
+      "value": 62045,
+      "qty": 1.1
+    },
+    {
+      "rank": 540,
+      "name": "ASSURANT INC",
+      "ticker": "AIZ US",
+      "weight": 0,
+      "value": 65063,
+      "qty": 0.16
+    },
+    {
+      "rank": 540,
+      "name": "AVERY DENNISON CORP",
+      "ticker": "AVY US",
+      "weight": 0,
+      "value": 58446,
+      "qty": 0.25
+    },
+    {
+      "rank": 540,
+      "name": "BAXTER INTERNATIONAL INC",
+      "ticker": "BAX US",
+      "weight": 0,
+      "value": 59477,
+      "qty": 1.7
+    },
+    {
+      "rank": 540,
+      "name": "BXP Inc",
+      "ticker": "US1011211018",
+      "weight": 0,
+      "value": 45321,
+      "qty": 0.53
+    },
+    {
+      "rank": 540,
+      "name": "BROWN FORMAN CL B ORD.",
+      "ticker": "BF/B US",
+      "weight": 0,
+      "value": 21226,
+      "qty": 0.58
+    },
+    {
+      "rank": 540,
+      "name": "CAMDEN PROPERTY TRUST",
+      "ticker": "US1331311027",
+      "weight": 0,
+      "value": 44764,
+      "qty": 0.33
+    },
+    {
+      "rank": 540,
+      "name": "CLOROX COMPANY",
+      "ticker": "CLX US",
+      "weight": 0,
+      "value": 55276,
+      "qty": 0.4
+    },
+    {
+      "rank": 540,
+      "name": "COOPER COMPANIES INC",
+      "ticker": "COO US",
+      "weight": 0,
+      "value": 48291,
+      "qty": 0.62
+    },
+    {
+      "rank": 540,
+      "name": "COSTAR GROUP",
+      "ticker": "CSGP US",
+      "weight": 0,
+      "value": 55910,
+      "qty": 1.32
+    },
+    {
+      "rank": 540,
+      "name": "DAVITA HEALTHCARE PARTNERS I",
+      "ticker": "DVA US",
+      "weight": 0,
+      "value": 24212,
+      "qty": 0.11
+    },
+    {
+      "rank": 540,
+      "name": "Deckers Outdoor Corp",
+      "ticker": "DECK US",
+      "weight": 0,
+      "value": 43853,
+      "qty": 0.44
+    },
+    {
+      "rank": 540,
+      "name": "DOMINO'S PIZZA INC",
+      "ticker": "DPZ US",
+      "weight": 0,
+      "value": 55665,
+      "qty": 0.11
+    },
+    {
+      "rank": 540,
+      "name": "EchoStar Corp",
+      "ticker": "ECHO US",
+      "weight": 0,
+      "value": 61144,
+      "qty": 0.46
+    },
+    {
+      "rank": 540,
+      "name": "Erie Indemnity Co",
+      "ticker": "ERIE US",
+      "weight": 0,
+      "value": 27107,
+      "qty": 0.08
+    },
+    {
+      "rank": 540,
+      "name": "FACTSET RESEARCH SYSTEMS",
+      "ticker": "FDS US",
+      "weight": 0,
+      "value": 49930,
+      "qty": 0.12
+    },
+    {
+      "rank": 540,
+      "name": "Fair Isaac Corp",
+      "ticker": "FICO US",
+      "weight": 0,
+      "value": 59634,
+      "qty": 0.07
+    },
+    {
+      "rank": 540,
+      "name": "FEDERAL REALTY INVS TRUST",
+      "ticker": "FRT US",
+      "weight": 0,
+      "value": 30989,
+      "qty": 0.21
+    },
+    {
+      "rank": 540,
+      "name": "Fedex Freight Holding Co Inc",
+      "ticker": "FDXF US",
+      "weight": 0,
+      "value": 65059,
+      "qty": 0.39
+    },
+    {
+      "rank": 540,
+      "name": "FIDELITY NATIONAL INFO SERV",
+      "ticker": "FIS US",
+      "weight": 0,
+      "value": 56564,
+      "qty": 1.69
+    },
+    {
+      "rank": 540,
+      "name": "FOX Corp Class B",
+      "ticker": "FOX US",
+      "weight": 0,
+      "value": 38549,
+      "qty": 0.44
+    },
+    {
+      "rank": 540,
+      "name": "Franklin Templeton Inc",
+      "ticker": "BEN US",
+      "weight": 0,
+      "value": 40582,
+      "qty": 0.97
+    },
+    {
+      "rank": 540,
+      "name": "GARTNER INC",
+      "ticker": "IT US",
+      "weight": 0,
+      "value": 48787,
+      "qty": 0.21
+    },
+    {
+      "rank": 540,
+      "name": "GENERAC HOLDINGS INC",
+      "ticker": "GNRC US",
+      "weight": 0,
+      "value": 61220,
+      "qty": 0.19
+    },
+    {
+      "rank": 540,
+      "name": "GLOBE LIFE",
+      "ticker": "GL US",
+      "weight": 0,
+      "value": 47531,
+      "qty": 0.25
+    },
+    {
+      "rank": 540,
+      "name": "GoDaddy Inc",
+      "ticker": "GDDY US",
+      "weight": 0,
+      "value": 55537,
+      "qty": 0.4
+    },
+    {
+      "rank": 540,
+      "name": "HASBRO INC",
+      "ticker": "HAS US",
+      "weight": 0,
+      "value": 66291,
+      "qty": 0.46
+    },
+    {
+      "rank": 540,
+      "name": "HEALTHPEAK PROPERTIES INC",
+      "ticker": "US42250P1030",
+      "weight": 0,
+      "value": 63204,
+      "qty": 2.27
+    },
+    {
+      "rank": 540,
+      "name": "JACK HENRY & ASSOCIATES",
+      "ticker": "JKHY US",
+      "weight": 0,
+      "value": 48811,
+      "qty": 0.23
+    },
+    {
+      "rank": 540,
+      "name": "HORMEL FOODS CORP",
+      "ticker": "HRL US",
+      "weight": 0,
+      "value": 24175,
+      "qty": 0.96
+    },
+    {
+      "rank": 540,
+      "name": "HUNTINGTON INGALLS INDUSTRIE",
+      "ticker": "HII US",
+      "weight": 0,
+      "value": 55316,
+      "qty": 0.13
+    },
+    {
+      "rank": 540,
+      "name": "Insulet Corp",
+      "ticker": "PODD US",
+      "weight": 0,
+      "value": 44016,
+      "qty": 0.23
+    },
+    {
+      "rank": 540,
+      "name": "INVITATION HOMES",
+      "ticker": "US46187W1071",
+      "weight": 0,
+      "value": 64364,
+      "qty": 1.72
+    },
+    {
+      "rank": 540,
+      "name": "LAS VEGAS SANDS CORP",
+      "ticker": "LVS US",
+      "weight": 0,
+      "value": 40066,
+      "qty": 0.82
+    },
+    {
+      "rank": 540,
+      "name": "LENNAR CORP-A",
+      "ticker": "LEN US",
+      "weight": 0,
+      "value": 53604,
+      "qty": 0.63
+    },
+    {
+      "rank": 540,
+      "name": "LENNOX INTERNATIONAL INC",
+      "ticker": "LII US",
+      "weight": 0,
+      "value": 47367,
+      "qty": 0.1
+    },
+    {
+      "rank": 540,
+      "name": "LULULEMON ATHLETICA INC",
+      "ticker": "LULU US",
+      "weight": 0,
+      "value": 43496,
+      "qty": 0.33
+    },
+    {
+      "rank": 540,
+      "name": "MGM RESORTS INTE EQUITY",
+      "ticker": "MGM US",
+      "weight": 0,
+      "value": 25716,
+      "qty": 0.58
+    },
+    {
+      "rank": 540,
+      "name": "MASCO CORP",
+      "ticker": "MAS US",
+      "weight": 0,
+      "value": 64616,
+      "qty": 0.63
+    },
+    {
+      "rank": 540,
+      "name": "MCCORMICK & CO-NON VTG SHRS",
+      "ticker": "MKC US",
+      "weight": 0,
+      "value": 53838,
+      "qty": 0.84
+    },
+    {
+      "rank": 540,
+      "name": "MID-AMERICA APARTMENT COMM",
+      "ticker": "US59522J1034",
+      "weight": 0,
+      "value": 62243,
+      "qty": 0.38
+    },
+    {
+      "rank": 540,
+      "name": "NVR INC",
+      "ticker": "NVR US",
+      "weight": 0,
+      "value": 64457,
+      "qty": 0.01
+    },
+    {
+      "rank": 540,
+      "name": "NEWS CORP-CL A",
+      "ticker": "NWSA US",
+      "weight": 0,
+      "value": 42069,
+      "qty": 1.18
+    },
+    {
+      "rank": 540,
+      "name": "News Corp",
+      "ticker": "NWS US",
+      "weight": 0,
+      "value": 15746,
+      "qty": 0.39
+    },
+    {
+      "rank": 540,
+      "name": "Skydance Corp",
+      "ticker": "SKYD US",
+      "weight": 0,
+      "value": 21477,
+      "qty": 1.81
+    },
+    {
+      "rank": 540,
+      "name": "PINNACLE WEST CAPITAL",
+      "ticker": "PNW US",
+      "weight": 0,
+      "value": 53212,
+      "qty": 0.4
+    },
+    {
+      "rank": 540,
+      "name": "RALPH LAUREN CORP",
+      "ticker": "RL US",
+      "weight": 0,
+      "value": 61293,
+      "qty": 0.12
+    },
+    {
+      "rank": 540,
+      "name": "REGENCY CENTERS CORP",
+      "ticker": "US7588491032",
+      "weight": 0,
+      "value": 54026,
+      "qty": 0.55
+    },
+    {
+      "rank": 540,
+      "name": "Rocket Cos Inc",
+      "ticker": "RKT US",
+      "weight": 0,
+      "value": 66744,
+      "qty": 3.21
+    },
+    {
+      "rank": 540,
+      "name": "ROLLINS",
+      "ticker": "ROL US",
+      "weight": 0,
+      "value": 49951,
+      "qty": 0.97
+    },
+    {
+      "rank": 540,
+      "name": "Henry Schein Inc",
+      "ticker": "HSIC US",
+      "weight": 0,
+      "value": 35465,
+      "qty": 0.31
+    },
+    {
+      "rank": 540,
+      "name": "SMITH (A.O.) CORP",
+      "ticker": "AOS US",
+      "weight": 0,
+      "value": 29529,
+      "qty": 0.36
+    },
+    {
+      "rank": 540,
+      "name": "SJM",
+      "ticker": "SJM US",
+      "weight": 0,
+      "value": 60863,
+      "qty": 0.35
+    },
+    {
+      "rank": 540,
+      "name": "Solventum Corp",
+      "ticker": "SOLV US",
+      "weight": 0,
+      "value": 55790,
+      "qty": 0.47
+    },
+    {
+      "rank": 540,
+      "name": "STANLEY BLACK & DECKER INC",
+      "ticker": "SWK US",
+      "weight": 0,
+      "value": 66807,
+      "qty": 0.49
+    },
+    {
+      "rank": 540,
+      "name": "Super Micro Computer Inc",
+      "ticker": "SMCI US",
+      "weight": 0,
+      "value": 66850,
+      "qty": 1.88
+    },
+    {
+      "rank": 540,
+      "name": "TKO Group Holdings Inc",
+      "ticker": "TKO US",
+      "weight": 0,
+      "value": 59961,
+      "qty": 0.2
+    },
+    {
+      "rank": 540,
+      "name": "TEXTRON INC",
+      "ticker": "TXT US",
+      "weight": 0,
+      "value": 61355,
+      "qty": 0.56
+    },
+    {
+      "rank": 540,
+      "name": "TRIMBLE NAVIGATION LTD",
+      "ticker": "TRMB US",
+      "weight": 0,
+      "value": 57633,
+      "qty": 0.75
+    },
+    {
+      "rank": 540,
+      "name": "TYLER TECHNOLOGIES INC",
+      "ticker": "TYL US",
+      "weight": 0,
+      "value": 65795,
+      "qty": 0.12
+    },
+    {
+      "rank": 540,
+      "name": "UDR INC",
+      "ticker": "US9026531049",
+      "weight": 0,
+      "value": 48807,
+      "qty": 0.95
+    },
+    {
+      "rank": 540,
+      "name": "UNIVERSAL HEALTH SERVICES-B",
+      "ticker": "UHS US",
+      "weight": 0,
+      "value": 44870,
+      "qty": 0.17
+    },
+    {
+      "rank": 540,
+      "name": "WEYERHAEUSER CO",
+      "ticker": "US9621661043",
+      "weight": 0,
+      "value": 61448,
+      "qty": 2.37
+    },
+    {
+      "rank": 540,
+      "name": "WYNN RESORTS LTD",
+      "ticker": "WYNN US",
+      "weight": 0,
+      "value": 25902,
+      "qty": 0.24
+    },
+    {
+      "rank": 540,
       "name": "ZEBRA TECHNOLOGIES",
       "ticker": "ZBRA US",
       "weight": 0,
-      "value": 65304,
+      "value": 66749,
       "qty": 0.15
     }
   ],
@@ -4920,42 +4920,42 @@
     {
       "rank": 1,
       "name": "IT",
-      "weight": 35.24
+      "weight": 35.25
     },
     {
       "rank": 2,
       "name": "금융",
-      "weight": 12.29
+      "weight": 12.3
     },
     {
       "rank": 3,
       "name": "헬스케어",
-      "weight": 10.28
+      "weight": 10.3
     },
     {
       "rank": 4,
       "name": "경기소비재",
-      "weight": 9.75
+      "weight": 9.73
     },
     {
       "rank": 5,
       "name": "커뮤니케이션서비스",
-      "weight": 9.61
+      "weight": 9.54
     },
     {
       "rank": 6,
       "name": "산업재",
-      "weight": 8.39
+      "weight": 8.4
     },
     {
       "rank": 7,
       "name": "필수소비재",
-      "weight": 5.1
+      "weight": 5.11
     },
     {
       "rank": 8,
       "name": "에너지",
-      "weight": 3.6
+      "weight": 3.62
     },
     {
       "rank": 9,
@@ -4965,7 +4965,7 @@
     {
       "rank": 10,
       "name": "부동산",
-      "weight": 1.92
+      "weight": 1.93
     }
   ]
 }
